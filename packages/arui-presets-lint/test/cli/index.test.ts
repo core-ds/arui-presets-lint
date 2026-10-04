@@ -6,9 +6,10 @@ import path from 'node:path';
 import { stripVTControlCharacters } from 'node:util';
 import { afterEach, beforeEach, describe, expect, it, onTestFinished, vi } from 'vitest';
 
-const { runProcess, getLintArgs } = vi.hoisted(() => ({
+const { runProcess, getLintArgs, setupProject } = vi.hoisted(() => ({
     runProcess: vi.fn(),
     getLintArgs: vi.fn(),
+    setupProject: vi.fn(),
 }));
 
 vi.mock(import('execa'), async (importOriginal) => ({
@@ -16,6 +17,7 @@ vi.mock(import('execa'), async (importOriginal) => ({
     execa: runProcess,
 }));
 vi.mock(import('../../cli/get-lint-args.js'), () => ({ getLintArgs }));
+vi.mock(import('../../cli/setup.js'), () => ({ setupProject }));
 
 const packageRoot = path.resolve(import.meta.dirname, '../..');
 const processOptions = {
@@ -38,20 +40,25 @@ describe('CLI: разбор аргументов и запуск команд', 
         vi.resetModules();
         runProcess.mockReset();
         getLintArgs.mockReset();
+        setupProject.mockReset();
+
         vi.spyOn(console, 'error').mockImplementation(() => {});
         vi.spyOn(console, 'log').mockImplementation(() => {});
         vi.spyOn(process, 'exit').mockImplementation(exitProcess);
+
         process.exitCode = undefined;
     });
 
     afterEach(() => {
         process.argv = originalArgv;
         process.exitCode = originalExitCode;
+
         vi.restoreAllMocks();
     });
 
     async function runCli(...args: string[]): Promise<void> {
         process.argv = [...originalArgv.slice(0, 2), ...args];
+
         await import('../../cli/index.mjs');
     }
 
@@ -69,10 +76,33 @@ describe('CLI: разбор аргументов и запуск команд', 
         await expect(runCli(...args)).rejects.toBe(exit);
 
         expect(stderr()).toEqual([
-            'Please specify one of available commands: styles scripts format format:check knip secretlint lint lint:sequential',
+            'Please specify one of available commands: styles scripts format format:check knip secretlint lint lint:sequential init',
         ]);
         expect(exitProcess).toHaveBeenCalledExactlyOnceWith(-1);
         expect(runProcess).not.toHaveBeenCalled();
+    });
+
+    it('передает опции init без запуска линтеров и вывода их статусов', async () => {
+        await runCli('init', '--json');
+
+        expect(setupProject).toHaveBeenCalledExactlyOnceWith(process.cwd(), ['--json']);
+        expect(runProcess).not.toHaveBeenCalled();
+        expect(getLintArgs).not.toHaveBeenCalled();
+        expect(stderr()).toEqual([]);
+        expect(process.exitCode).toBeUndefined();
+    });
+
+    it('возвращает JSON-ошибку init без сообщений о статусе линтеров', async () => {
+        setupProject.mockRejectedValueOnce(new Error('Ошибка настройки'));
+
+        await runCli('init', '--json');
+
+        expect(console.log).toHaveBeenCalledExactlyOnceWith(
+            JSON.stringify({ exitCode: 1, error: 'Ошибка настройки', results: [] }),
+        );
+        expect(stderr()).toEqual([]);
+        expect(runProcess).not.toHaveBeenCalled();
+        expect(process.exitCode).toBe(1);
     });
 
     it.each([
@@ -204,12 +234,16 @@ describe('CLI: запуск в проекте', () => {
         '$alias запускает пять скриптов проекта',
         async ({ alias, exitCode, status, sequential }) => {
             const cwd = await mkdtemp(path.join(os.tmpdir(), 'arui lint-'));
+
             onTestFinished(() => rm(cwd, { recursive: true, force: true }));
+
             const printScript = 'node -p "process.env.NODE_RUN_SCRIPT_NAME"';
             const scripts = Object.fromEntries(scriptNames.map((name) => [name, printScript]));
+
             if (exitCode > 0) {
                 scripts['lint:scripts'] += ' && node -e "process.exit(7)"';
             }
+
             await writeFile(path.join(cwd, 'package.json'), JSON.stringify({ scripts }));
 
             const result = spawnSync(process.execPath, ['--import', tsxLoader, cliPath, alias], {
@@ -217,6 +251,7 @@ describe('CLI: запуск в проекте', () => {
                 encoding: 'utf8',
                 timeout: 10_000,
             });
+
             expect(result.error).toBeUndefined();
             expect(result.status, `${result.stdout}\n${result.stderr}`).toBe(exitCode);
             expect(stripVTControlCharacters(result.stderr).trimEnd().split('\n').at(-1)).toMatch(
@@ -226,6 +261,7 @@ describe('CLI: запуск в проекте', () => {
             const reportedScripts = [
                 ...stripVTControlCharacters(result.stdout).matchAll(/^\[\w+\] ([\w:]+)$/gmu),
             ].map((match) => match[1]);
+
             expect(sequential ? reportedScripts : reportedScripts.toSorted()).toEqual(
                 sequential ? scriptNames : scriptNames.toSorted(),
             );
