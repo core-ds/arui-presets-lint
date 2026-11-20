@@ -16,6 +16,10 @@ export const bestPracticesConfig: Linter.Config = {
         // https://github.com/sindresorhus/eslint-plugin-unicorn/tree/main?tab=readme-ov-file#rules
         ...unicornPlugin.configs.unopinionated.rules,
 
+        // Сохраняем проверку async-обработчиков finally после её исключения из unopinionated.
+        // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/main/docs/rules/no-async-promise-finally.md
+        'unicorn/no-async-promise-finally': 'error',
+
         // Положение декораторов определяется соглашениями проекта и его транспилятором.
         // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/main/docs/rules/consistent-export-decorator-position.md
         'unicorn/consistent-export-decorator-position': 'off',

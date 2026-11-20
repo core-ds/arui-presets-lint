@@ -29,7 +29,7 @@ if (!command || !commands.includes(command)) {
     process.exit(-1);
 }
 
-const args = enableEcho ? process.argv.slice(4) : process.argv.slice(3);
+const args = process.argv.slice(enableEcho ? 4 : 3);
 
 const exec = [commandsMap[command as keyof typeof commandsMap], ...args].join(' ');
 

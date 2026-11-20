@@ -77,9 +77,5 @@ export const markdownConfig: Linter.Config = {
         // Требует alt-текст для изображений
         // https://github.com/eslint/markdown/blob/main/docs/rules/require-alt-text.md
         'markdown/require-alt-text': 'warn',
-
-        // Количество ячеек в строке таблицы должно совпадать с количеством колонок в заголовке
-        // https://github.com/eslint/markdown/blob/main/docs/rules/table-column-count.md
-        'markdown/table-column-count': 'warn',
     },
 };

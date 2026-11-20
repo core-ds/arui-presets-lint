@@ -205,12 +205,6 @@ exports[`итоговый резолв конфига eslint > docs/guide.md > r
   "markdown/require-alt-text": [
     1,
   ],
-  "markdown/table-column-count": [
-    1,
-    {
-      "checkMissingCells": false,
-    },
-  ],
 }
 `;
 
@@ -1796,6 +1790,7 @@ exports[`итоговый резолв конфига eslint > scripts/build.mjs
   "unicorn/no-immediate-mutation": [
     0,
     {
+      "checkCollections": true,
       "checkConditionals": false,
     },
   ],
@@ -2560,6 +2555,12 @@ exports[`итоговый резолв конфига eslint > scripts/build.mjs
   "unicorn/prefer-optional-catch-binding": [
     2,
   ],
+  "unicorn/prefer-options-parameter": [
+    0,
+    {
+      "checkWithoutOptionsObject": false,
+    },
+  ],
   "unicorn/prefer-path2d": [
     2,
   ],
@@ -2595,6 +2596,9 @@ exports[`итоговый резолв конфига eslint > scripts/build.mjs
     2,
   ],
   "unicorn/prefer-regexp-escape": [
+    0,
+  ],
+  "unicorn/prefer-regexp-exec": [
     0,
   ],
   "unicorn/prefer-regexp-test": [
@@ -2654,6 +2658,9 @@ exports[`итоговый резолв конфига eslint > scripts/build.mjs
   ],
   "unicorn/prefer-smaller-scope": [
     0,
+    {
+      "checkTypeAliases": true,
+    },
   ],
   "unicorn/prefer-split-limit": [
     2,
@@ -2717,6 +2724,7 @@ exports[`итоговый резолв конфига eslint > scripts/build.mjs
     "always",
     {
       "checkComputedMemberAccess": false,
+      "checkNestedTernaries": false,
       "checkVaryingBase": false,
     },
   ],
@@ -2737,9 +2745,15 @@ exports[`итоговый резолв конфига eslint > scripts/build.mjs
   ],
   "unicorn/prefer-uint8array-base64": [
     0,
+    {
+      "checkBufferDecoding": true,
+    },
   ],
   "unicorn/prefer-uint8array-hex": [
     0,
+    {
+      "checkBufferDecoding": true,
+    },
   ],
   "unicorn/prefer-unary-minus": [
     2,
@@ -2798,6 +2812,9 @@ exports[`итоговый резолв конфига eslint > scripts/build.mjs
   ],
   "unicorn/require-proxy-trap-boolean-return": [
     2,
+  ],
+  "unicorn/require-spread-parentheses": [
+    0,
   ],
   "unicorn/require-text-decoder-streaming": [
     2,
@@ -4609,16 +4626,11 @@ exports[`итоговый резолв конфига eslint > src/components/so
   ],
   "react-dom/no-unknown-property": [
     2,
-    {
-      "ignore": [],
-      "requireDataLowercase": false,
-    },
+    {},
   ],
   "react-dom/no-unsafe-target-blank": [
     2,
-    {
-      "allowReferrer": false,
-    },
+    {},
   ],
   "react-dom/no-void-elements-with-children": [
     2,
@@ -4635,7 +4647,6 @@ exports[`итоговый резолв конфига eslint > src/components/so
   "react-jsx/no-useless-fragment": [
     2,
     {
-      "allowEmptyFragment": false,
       "allowExpressions": true,
     },
   ],
@@ -5200,6 +5211,7 @@ exports[`итоговый резолв конфига eslint > src/components/so
   "unicorn/no-immediate-mutation": [
     0,
     {
+      "checkCollections": true,
       "checkConditionals": false,
     },
   ],
@@ -5964,6 +5976,12 @@ exports[`итоговый резолв конфига eslint > src/components/so
   "unicorn/prefer-optional-catch-binding": [
     2,
   ],
+  "unicorn/prefer-options-parameter": [
+    0,
+    {
+      "checkWithoutOptionsObject": false,
+    },
+  ],
   "unicorn/prefer-path2d": [
     2,
   ],
@@ -5999,6 +6017,9 @@ exports[`итоговый резолв конфига eslint > src/components/so
     2,
   ],
   "unicorn/prefer-regexp-escape": [
+    0,
+  ],
+  "unicorn/prefer-regexp-exec": [
     0,
   ],
   "unicorn/prefer-regexp-test": [
@@ -6058,6 +6079,9 @@ exports[`итоговый резолв конфига eslint > src/components/so
   ],
   "unicorn/prefer-smaller-scope": [
     0,
+    {
+      "checkTypeAliases": true,
+    },
   ],
   "unicorn/prefer-split-limit": [
     2,
@@ -6121,6 +6145,7 @@ exports[`итоговый резолв конфига eslint > src/components/so
     "always",
     {
       "checkComputedMemberAccess": false,
+      "checkNestedTernaries": false,
       "checkVaryingBase": false,
     },
   ],
@@ -6141,9 +6166,15 @@ exports[`итоговый резолв конфига eslint > src/components/so
   ],
   "unicorn/prefer-uint8array-base64": [
     0,
+    {
+      "checkBufferDecoding": true,
+    },
   ],
   "unicorn/prefer-uint8array-hex": [
     0,
+    {
+      "checkBufferDecoding": true,
+    },
   ],
   "unicorn/prefer-unary-minus": [
     2,
@@ -6202,6 +6233,9 @@ exports[`итоговый резолв конфига eslint > src/components/so
   ],
   "unicorn/require-proxy-trap-boolean-return": [
     2,
+  ],
+  "unicorn/require-spread-parentheses": [
+    0,
   ],
   "unicorn/require-text-decoder-streaming": [
     2,
@@ -8162,6 +8196,7 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
   "unicorn/no-immediate-mutation": [
     0,
     {
+      "checkCollections": true,
       "checkConditionals": false,
     },
   ],
@@ -8926,6 +8961,12 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
   "unicorn/prefer-optional-catch-binding": [
     2,
   ],
+  "unicorn/prefer-options-parameter": [
+    0,
+    {
+      "checkWithoutOptionsObject": false,
+    },
+  ],
   "unicorn/prefer-path2d": [
     2,
   ],
@@ -8961,6 +9002,9 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
     2,
   ],
   "unicorn/prefer-regexp-escape": [
+    0,
+  ],
+  "unicorn/prefer-regexp-exec": [
     0,
   ],
   "unicorn/prefer-regexp-test": [
@@ -9020,6 +9064,9 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
   ],
   "unicorn/prefer-smaller-scope": [
     0,
+    {
+      "checkTypeAliases": true,
+    },
   ],
   "unicorn/prefer-split-limit": [
     2,
@@ -9083,6 +9130,7 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
     "always",
     {
       "checkComputedMemberAccess": false,
+      "checkNestedTernaries": false,
       "checkVaryingBase": false,
     },
   ],
@@ -9103,9 +9151,15 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
   ],
   "unicorn/prefer-uint8array-base64": [
     0,
+    {
+      "checkBufferDecoding": true,
+    },
   ],
   "unicorn/prefer-uint8array-hex": [
     0,
+    {
+      "checkBufferDecoding": true,
+    },
   ],
   "unicorn/prefer-unary-minus": [
     2,
@@ -9164,6 +9218,9 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
   ],
   "unicorn/require-proxy-trap-boolean-return": [
     2,
+  ],
+  "unicorn/require-spread-parentheses": [
+    0,
   ],
   "unicorn/require-text-decoder-streaming": [
     2,
@@ -11152,6 +11209,7 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
   "unicorn/no-immediate-mutation": [
     0,
     {
+      "checkCollections": true,
       "checkConditionals": false,
     },
   ],
@@ -11916,6 +11974,12 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
   "unicorn/prefer-optional-catch-binding": [
     2,
   ],
+  "unicorn/prefer-options-parameter": [
+    0,
+    {
+      "checkWithoutOptionsObject": false,
+    },
+  ],
   "unicorn/prefer-path2d": [
     2,
   ],
@@ -11951,6 +12015,9 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
     2,
   ],
   "unicorn/prefer-regexp-escape": [
+    0,
+  ],
+  "unicorn/prefer-regexp-exec": [
     0,
   ],
   "unicorn/prefer-regexp-test": [
@@ -12010,6 +12077,9 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
   ],
   "unicorn/prefer-smaller-scope": [
     0,
+    {
+      "checkTypeAliases": true,
+    },
   ],
   "unicorn/prefer-split-limit": [
     2,
@@ -12073,6 +12143,7 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
     "always",
     {
       "checkComputedMemberAccess": false,
+      "checkNestedTernaries": false,
       "checkVaryingBase": false,
     },
   ],
@@ -12093,9 +12164,15 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
   ],
   "unicorn/prefer-uint8array-base64": [
     0,
+    {
+      "checkBufferDecoding": true,
+    },
   ],
   "unicorn/prefer-uint8array-hex": [
     0,
+    {
+      "checkBufferDecoding": true,
+    },
   ],
   "unicorn/prefer-unary-minus": [
     2,
@@ -12154,6 +12231,9 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
   ],
   "unicorn/require-proxy-trap-boolean-return": [
     2,
+  ],
+  "unicorn/require-spread-parentheses": [
+    0,
   ],
   "unicorn/require-text-decoder-streaming": [
     2,
