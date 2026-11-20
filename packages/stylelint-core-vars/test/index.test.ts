@@ -106,30 +106,30 @@ testRule({
     reject: [
         {
             code: `.class {\n    padding-top: 8px;\n}`,
-            fixed: `.class {\n    padding-top: var(--gap-xs);\n}`,
+            fixed: `.class {\n    padding-top: var(--gap-8);\n}`,
             description: 'hardcode single gap',
-            message: messages[RULE_USE_VARS].expected(['--gap-xs'], '8px'),
+            message: messages[RULE_USE_VARS].expected(['--gap-8'], '8px'),
             line: 2,
         },
         {
             code: `.class {\n    padding: 8px 12px 4px 16px;\n}`,
-            fixed: `.class {\n    padding: var(--gap-xs) var(--gap-s) var(--gap-2xs) var(--gap-m);\n}`,
+            fixed: `.class {\n    padding: var(--gap-8) var(--gap-12) var(--gap-4) var(--gap-16);\n}`,
             description: 'hardcode multiple gaps',
             warnings: [
                 {
-                    message: messages[RULE_USE_VARS].expected(['--gap-2xs'], '4px'),
+                    message: messages[RULE_USE_VARS].expected(['--gap-4'], '4px'),
                     line: 2,
                 },
                 {
-                    message: messages[RULE_USE_VARS].expected(['--gap-xs'], '8px'),
+                    message: messages[RULE_USE_VARS].expected(['--gap-8'], '8px'),
                     line: 2,
                 },
                 {
-                    message: messages[RULE_USE_VARS].expected(['--gap-s'], '12px'),
+                    message: messages[RULE_USE_VARS].expected(['--gap-12'], '12px'),
                     line: 2,
                 },
                 {
-                    message: messages[RULE_USE_VARS].expected(['--gap-m'], '16px'),
+                    message: messages[RULE_USE_VARS].expected(['--gap-16'], '16px'),
                     line: 2,
                 },
             ],
@@ -142,25 +142,25 @@ testRule({
             }`,
             fixed: `.class {
                 .inner {
-                    padding: var(--gap-xs) var(--gap-s) var(--gap-2xs) var(--gap-m);
+                    padding: var(--gap-8) var(--gap-12) var(--gap-4) var(--gap-16);
                 }
             }`,
             description: 'hardcode nested rule',
             warnings: [
                 {
-                    message: messages[RULE_USE_VARS].expected(['--gap-2xs'], '4px'),
+                    message: messages[RULE_USE_VARS].expected(['--gap-4'], '4px'),
                     line: 3,
                 },
                 {
-                    message: messages[RULE_USE_VARS].expected(['--gap-xs'], '8px'),
+                    message: messages[RULE_USE_VARS].expected(['--gap-8'], '8px'),
                     line: 3,
                 },
                 {
-                    message: messages[RULE_USE_VARS].expected(['--gap-s'], '12px'),
+                    message: messages[RULE_USE_VARS].expected(['--gap-12'], '12px'),
                     line: 3,
                 },
                 {
-                    message: messages[RULE_USE_VARS].expected(['--gap-m'], '16px'),
+                    message: messages[RULE_USE_VARS].expected(['--gap-16'], '16px'),
                     line: 3,
                 },
             ],
@@ -195,11 +195,11 @@ testRule({
         },
         {
             code: `.class {\n    padding-top: 8px;\n    box-shadow: 0 0 4px rgba(11, 31, 53, 0.02), 0 2px 4px rgba(11, 31, 53, 0.04);\n}`,
-            fixed: `.class {\n    padding-top: var(--gap-xs);\n    box-shadow: var(--shadow-xs);\n}`,
+            fixed: `.class {\n    padding-top: var(--gap-8);\n    box-shadow: var(--shadow-xs);\n}`,
             description: 'hardcode multiple props',
             warnings: [
                 {
-                    message: messages[RULE_USE_VARS].expected(['--gap-xs'], '8px'),
+                    message: messages[RULE_USE_VARS].expected(['--gap-8'], '8px'),
                     line: 2,
                 },
                 {
@@ -213,15 +213,15 @@ testRule({
         },
         {
             code: `.class {\n    border-radius: 8px;\n    border-top-left-radius: 4px;\n}`,
-            fixed: `.class {\n    border-radius: var(--border-radius-m);\n    border-top-left-radius: var(--border-radius-s);\n}`,
+            fixed: `.class {\n    border-radius: var(--border-radius-8);\n    border-top-left-radius: var(--border-radius-4);\n}`,
             description: 'hardcode border-radius',
             warnings: [
                 {
-                    message: messages[RULE_USE_VARS].expected(['--border-radius-m'], '8px'),
+                    message: messages[RULE_USE_VARS].expected(['--border-radius-8'], '8px'),
                     line: 2,
                 },
                 {
-                    message: messages[RULE_USE_VARS].expected(['--border-radius-s'], '4px'),
+                    message: messages[RULE_USE_VARS].expected(['--border-radius-4'], '4px'),
                     line: 3,
                 },
             ],
@@ -408,6 +408,7 @@ testRule({
                     message: messages[RULE_USE_ONE_OF_VARS].expected(
                         [
                             '--color-light-bg-primary',
+                            '--color-light-bg-secondary-grouped',
                             '--color-light-specialbg-secondary-grouped',
                             '--color-light-graphic-primary-inverted',
                         ],
@@ -419,6 +420,7 @@ testRule({
                     message: messages[RULE_USE_ONE_OF_VARS].expected(
                         [
                             '--color-light-bg-primary',
+                            '--color-light-bg-secondary-grouped',
                             '--color-light-specialbg-secondary-grouped',
                             '--color-light-graphic-primary-inverted',
                         ],
@@ -461,6 +463,7 @@ testRule({
                     message: messages[RULE_USE_ONE_OF_VARS].expected(
                         [
                             '--color-light-bg-primary',
+                            '--color-light-bg-secondary-grouped',
                             '--color-light-specialbg-secondary-grouped',
                             '--color-light-graphic-primary-inverted',
                         ],
@@ -472,6 +475,7 @@ testRule({
                     message: messages[RULE_USE_ONE_OF_VARS].expected(
                         [
                             '--color-light-bg-primary',
+                            '--color-light-bg-secondary-grouped',
                             '--color-light-specialbg-secondary-grouped',
                             '--color-light-graphic-primary-inverted',
                         ],
@@ -700,12 +704,12 @@ testRule({
             unfixable: true,
             description: 'typography',
             message: messages[RULE_USE_ONE_OF_MIXINS].expected([
+                { name: 'accent_primary_small', props: mixins.typography.accent_primary_small },
+                { name: 'action_primary_small', props: mixins.typography.action_primary_small },
                 {
                     name: 'paragraph_primary_small',
                     props: mixins.typography.paragraph_primary_small,
                 },
-                { name: 'accent_primary_small', props: mixins.typography.accent_primary_small },
-                { name: 'action_primary_small', props: mixins.typography.action_primary_small },
             ]),
             line: 2,
         },
@@ -720,22 +724,22 @@ testRule({
             description: 'typography',
             message: messages[RULE_USE_ONE_OF_MIXINS].expected([
                 {
-                    name: 'paragraph_primary_small',
-                    props: mixins.typography.paragraph_primary_small,
+                    name: 'accent_component_secondary',
+                    props: mixins.typography.accent_component_secondary,
                 },
+                { name: 'accent_primary_small', props: mixins.typography.accent_primary_small },
+                {
+                    name: 'action_component_secondary',
+                    props: mixins.typography.action_component_secondary,
+                },
+                { name: 'action_primary_small', props: mixins.typography.action_primary_small },
                 {
                     name: 'paragraph_component_secondary',
                     props: mixins.typography.paragraph_component_secondary,
                 },
-                { name: 'accent_primary_small', props: mixins.typography.accent_primary_small },
                 {
-                    name: 'accent_component_secondary',
-                    props: mixins.typography.accent_component_secondary,
-                },
-                { name: 'action_primary_small', props: mixins.typography.action_primary_small },
-                {
-                    name: 'action_component_secondary',
-                    props: mixins.typography.action_component_secondary,
+                    name: 'paragraph_primary_small',
+                    props: mixins.typography.paragraph_primary_small,
                 },
             ]),
             line: 2,
@@ -755,22 +759,22 @@ testRule({
             description: 'typography nested rule',
             message: messages[RULE_USE_ONE_OF_MIXINS].expected([
                 {
-                    name: 'paragraph_primary_small',
-                    props: mixins.typography.paragraph_primary_small,
+                    name: 'accent_component_secondary',
+                    props: mixins.typography.accent_component_secondary,
                 },
+                { name: 'accent_primary_small', props: mixins.typography.accent_primary_small },
+                {
+                    name: 'action_component_secondary',
+                    props: mixins.typography.action_component_secondary,
+                },
+                { name: 'action_primary_small', props: mixins.typography.action_primary_small },
                 {
                     name: 'paragraph_component_secondary',
                     props: mixins.typography.paragraph_component_secondary,
                 },
-                { name: 'accent_primary_small', props: mixins.typography.accent_primary_small },
                 {
-                    name: 'accent_component_secondary',
-                    props: mixins.typography.accent_component_secondary,
-                },
-                { name: 'action_primary_small', props: mixins.typography.action_primary_small },
-                {
-                    name: 'action_component_secondary',
-                    props: mixins.typography.action_component_secondary,
+                    name: 'paragraph_primary_small',
+                    props: mixins.typography.paragraph_primary_small,
                 },
             ]),
             line: 3,

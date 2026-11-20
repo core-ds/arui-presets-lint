@@ -25,10 +25,10 @@ export type SubstitutionResult = {
 };
 
 export const vars = {
-    gaps: loadVars('gaps.css'),
+    gaps: loadVars('gaps.css', { skipDeprecated: true }),
     shadows: loadVars('shadows-indigo.css'),
     colors: loadVars('colors-indigo.css'),
-    borderRadiuses: loadVars('border-radius.css'),
+    borderRadiuses: loadVars('border-radius.css', { skipDeprecated: true }),
 };
 
 export const colorsSet = Object.values(vars.colors).reduce<Set<string>>((acc, colorVars) => {
@@ -123,7 +123,7 @@ function resolveVarsFile(file: string): string {
     return filepath;
 }
 
-function loadVars(file: string): VarsMap {
+function loadVars(file: string, { skipDeprecated = false } = {}): VarsMap {
     const result: VarsMap = {};
 
     if (isCoreComponentsMonorepo() || isVarsPackagedInstalled()) {
@@ -132,6 +132,17 @@ function loadVars(file: string): VarsMap {
         const root = postcss.parse(content, { from: filepath });
 
         root.walkDecls((decl) => {
+            // Устаревшие отступы и скругления дублируют новые числовые токены.
+            const comment = decl.next();
+            if (
+                skipDeprecated &&
+                comment?.type === 'comment' &&
+                comment.text === 'deprecated' &&
+                decl.source?.end?.line === comment.source?.start?.line
+            ) {
+                return;
+            }
+
             (result[toOneLine(decl.value)] ||= []).push(decl.prop);
         });
     } else {

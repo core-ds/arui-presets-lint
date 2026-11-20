@@ -40,17 +40,17 @@
         "lefthook": "2.2.2",
         "prettier": "3.10.1",
         "secretlint": "14.0.1",
-        "stylelint": "17.16.0",
+        "stylelint": "18.1.0",
         "stylelint-order": "8.1.3",
         "typescript-eslint": "8.73.0"
     },
     "engines": {
-        "node": "^22.13.0 || >=24.0.0"
+        "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
     },
     "devDependencies": {
-        "@alfalab/core-components": "50.38.0",
+        "@alfalab/core-components": "50.43.1",
         "@commitlint/types": "21.2.3",
-        "@types/node": "24.19.2",
+        "@types/node": "26.6.6",
         "@types/react": "19.3.0",
         "@vitest/coverage-istanbul": "5.1.1",
         "concurrently": "10.0.7",

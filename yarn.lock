@@ -5,29 +5,29 @@ __metadata:
   version: 10
   cacheKey: 10c0
 
-"@alfalab/core-components-accordion@npm:^3.0.13":
-  version: 3.0.13
-  resolution: "@alfalab/core-components-accordion@npm:3.0.13"
+"@alfalab/core-components-accordion@npm:^3.1.0":
+  version: 3.1.0
+  resolution: "@alfalab/core-components-accordion@npm:3.1.0"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-typography": "npm:^6.0.13"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
-    "@juggle/resize-observer": "npm:^3.3.1"
+    "@alfalab/core-components-spring-animation": "npm:^0.0.1"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/743fad70dd6492c56925ccf12e4576447fcc208bd5892a7214d9374e0a1e9f0acc43a822c5974ff3a02b3be2241866f70e74d3d709977ba157a54a7154190aba
+  checksum: 10c0/cdc2f18b76fe223b367470453290f50b7fc497877243542b608fb6b8e997f347a77d7114e643ca57f1e89a38aae4c3e916fbd1db5eadde2509d90eb8bdead320
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-action-button@npm:^3.0.9":
-  version: 3.0.9
-  resolution: "@alfalab/core-components-action-button@npm:3.0.9"
+"@alfalab/core-components-action-button@npm:^3.0.12":
+  version: 3.0.12
+  resolution: "@alfalab/core-components-action-button@npm:3.0.12"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-spinner": "npm:^6.0.9"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-spinner": "npm:^6.0.10"
     "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
@@ -35,32 +35,32 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/b453c591a4af2037d0eb1cddec071109cafdfbce3c39d29553aeaf7ccfb9c572146affd60e758cbcd33c31f91543b8e3dad98f05a946f2d6d79e30fed0abe558
+  checksum: 10c0/04e4ff1bad049f7a59758f878354cedb09ba1b57205310f13b4b4e21c0ed66fdfb65ff9604d87d7de8b4dbfc728ae5e706dcafa63371141b586aed4d8d025fff
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-alert@npm:^6.0.12":
-  version: 6.0.12
-  resolution: "@alfalab/core-components-alert@npm:6.0.12"
+"@alfalab/core-components-alert@npm:^6.0.16":
+  version: 6.0.16
+  resolution: "@alfalab/core-components-alert@npm:6.0.16"
   dependencies:
-    "@alfalab/core-components-plate": "npm:^9.0.12"
+    "@alfalab/core-components-plate": "npm:^9.0.16"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/ca07fa6cd140fac1941c664a187dea5fef24ef4aa7ae376b538bc53c83119ea57fd5140ea1948528d36d482e8863035ea1cf3d857f2fd99fe93f67d7a60effe7
+  checksum: 10c0/ea66da379de263a0888da28b66e96ba770cc7e5dfcfb766675d5a0f1bc9f98de7efdeda2db81ee2c41fe938db895baa39e764ad184ecd23b0c710337f1c270d3
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-amount-input@npm:^9.4.0":
-  version: 9.4.0
-  resolution: "@alfalab/core-components-amount-input@npm:9.4.0"
+"@alfalab/core-components-amount-input@npm:^9.4.3":
+  version: 9.4.3
+  resolution: "@alfalab/core-components-amount-input@npm:9.4.3"
   dependencies:
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/core-components-number-input": "npm:^4.0.15"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-with-suffix": "npm:^6.0.16"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/core-components-number-input": "npm:^4.0.18"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-with-suffix": "npm:^6.0.18"
     "@alfalab/data": "npm:^1.9.2"
     "@alfalab/hooks": "npm:^1.17.0"
     "@alfalab/utils": "npm:^1.18.0"
@@ -73,7 +73,7 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/f716bb5bc522659c5087b2a633381ba1eecc9172682c16547dd10e8caf1cb7375b7bf583bdd607107b3294377937bd91ec890599036e30d855a2526ee08d621f
+  checksum: 10c0/b3aa7c8b4950da7ab71c81574a7194a6a93724af2ba4d139d432c2182c1eb4bd4ab04dc65ebedaba4e3a54caa9be1eb9025a1e9eb9ded0b844d2743e6d1b0990
   languageName: node
   linkType: hard
 
@@ -92,14 +92,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-attach@npm:^8.0.12":
-  version: 8.0.12
-  resolution: "@alfalab/core-components-attach@npm:8.0.12"
+"@alfalab/core-components-attach@npm:^8.0.14":
+  version: 8.0.14
+  resolution: "@alfalab/core-components-attach@npm:8.0.14"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
+    "@alfalab/core-components-button": "npm:^13.3.0"
     "@alfalab/core-components-keyboard-focusable": "npm:^6.0.2"
     "@alfalab/core-components-progress-bar": "npm:^5.0.2"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     "@alfalab/utils": "npm:^1.18.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
@@ -107,7 +107,7 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/b8dddfcb0f99998d5168abcca118df58c6d6170dbbf017e28203cb99160ef3201bc25dfb82806b1a7e5f27bee6cbee7ed902e878be190224c35931323bbc7cb6
+  checksum: 10c0/4706047fd307e7e14456b693cb0fd5ed1b8e953e0cfe07bf9e3946f53cf61bac4fe7934c2a7a2effa31ad37e530fb861c627604b4579c0fc94a886e37781ba29
   languageName: node
   linkType: hard
 
@@ -140,30 +140,30 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-bank-card@npm:^7.0.17":
-  version: 7.0.17
-  resolution: "@alfalab/core-components-bank-card@npm:7.0.17"
+"@alfalab/core-components-bank-card@npm:^7.0.19":
+  version: 7.0.19
+  resolution: "@alfalab/core-components-bank-card@npm:7.0.19"
   dependencies:
-    "@alfalab/core-components-masked-input": "npm:^8.0.16"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
-    "@alfalab/icons-logotype": "npm:^2.37.0"
+    "@alfalab/core-components-masked-input": "npm:^8.0.18"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
+    "@alfalab/icons-logotype": "npm:^2.38.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/a25d0cb1cf849fa2b670e66691311033ffc9816b092d4497c4a17b4e6005c8e7aad4af06c5dc243c25f0e46bd984dba3ae2a3033009168bf8d0e6a2b9824dd22
+  checksum: 10c0/8d1599841b5ce88d814b6cff723c333c94ce9cca86e8ae5e66146d4aabba50191ce86024e6de3a66714c59c2d5892065f2e1e90901b884721a8fcc009511bf61
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-base-modal@npm:^7.2.2":
-  version: 7.2.2
-  resolution: "@alfalab/core-components-base-modal@npm:7.2.2"
+"@alfalab/core-components-base-modal@npm:^7.2.3":
+  version: 7.2.3
+  resolution: "@alfalab/core-components-base-modal@npm:7.2.3"
   dependencies:
     "@alfalab/core-components-backdrop": "npm:^5.0.2"
     "@alfalab/core-components-global-store": "npm:^4.0.1"
-    "@alfalab/core-components-portal": "npm:^5.0.6"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-portal": "npm:^5.0.7"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/core-components-stack": "npm:^7.0.1"
     "@juggle/resize-observer": "npm:^3.3.1"
     "@types/react-transition-group": "npm:^4.4.12"
@@ -177,18 +177,18 @@ __metadata:
     "@alfalab/core-components-stack-context": ^1.0.1
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/3608668e5fd61fc43eb12567abb5ec51a7dc31815b0d69211f615d11a45e9432774eada0f0020964478019203c428303c1675bf035dcd7cb84ddcd9ead415baf
+  checksum: 10c0/57f4d9d186873aaf83a2fdedcaa7e0415fca535ed902d88b4053efa99ddd2f5ba89030ef5e88f40e05624ec1fa210d44401fd8114d4589e717846d9a54d76da0
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-bottom-sheet@npm:^8.1.16":
-  version: 8.1.16
-  resolution: "@alfalab/core-components-bottom-sheet@npm:8.1.16"
+"@alfalab/core-components-bottom-sheet@npm:^8.1.21":
+  version: 8.1.21
+  resolution: "@alfalab/core-components-bottom-sheet@npm:8.1.21"
   dependencies:
     "@alfalab/core-components-backdrop": "npm:^5.0.2"
-    "@alfalab/core-components-base-modal": "npm:^7.2.2"
-    "@alfalab/core-components-navigation-bar-private": "npm:^2.0.16"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-base-modal": "npm:^7.2.3"
+    "@alfalab/core-components-navigation-bar-private": "npm:^2.0.19"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/core-components-types": "npm:^2.1.0"
     classnames: "npm:^2.5.1"
     react-div-100vh: "npm:^0.7.0"
@@ -200,17 +200,18 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/0e401e4f4e98da1889de4186209cfbd713c6db5c14dc9edeff8b25a5fc3c8f2a7750035f283daf540d2cb2b080a8a8150763fdc43bd95de9ce85ec5be72a4642
+  checksum: 10c0/2ff11604252b8a43a566f18fd29512e5bc040481b389c599abb4f299dfba3c299a8ed82c253ed7761ecc119934f8850f30db47444baed6e3cf5fe9e2d1468865
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-button@npm:^13.2.4":
-  version: 13.2.4
-  resolution: "@alfalab/core-components-button@npm:13.2.4"
+"@alfalab/core-components-button@npm:^13.3.0":
+  version: 13.3.0
+  resolution: "@alfalab/core-components-button@npm:13.3.0"
   dependencies:
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-spinner": "npm:^6.0.9"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-polymorphic": "npm:^0.0.1"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-spinner": "npm:^6.0.10"
     "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
@@ -218,19 +219,19 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/77f784e9b063ad793c9c4597cfe0559a309c33543d7b8224f02e2aa10486e45783b2d280f72e38610d0708c4420c9fd0d751eb0407bcc17c52700605b36ccd10
+  checksum: 10c0/2252735ec1c37036efc92118290da77863567da003f723209e8452c0672906aa63a1c2bc043c914018211f850ad83f9e932a9ac35dbe1ab0d692780391ca0892
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-calendar-input@npm:^12.0.22":
-  version: 12.0.22
-  resolution: "@alfalab/core-components-calendar-input@npm:12.0.22"
+"@alfalab/core-components-calendar-input@npm:^12.0.25":
+  version: 12.0.25
+  resolution: "@alfalab/core-components-calendar-input@npm:12.0.25"
   dependencies:
-    "@alfalab/core-components-calendar": "npm:^9.1.16"
-    "@alfalab/core-components-date-input": "npm:^6.0.15"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-popover": "npm:^8.1.4"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/core-components-calendar": "npm:^9.1.19"
+    "@alfalab/core-components-date-input": "npm:^6.0.17"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-popover": "npm:^8.1.6"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     date-fns: "npm:^4.1.0"
     react-merge-refs: "npm:^1.1.0"
@@ -238,19 +239,19 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/b47f62963d172762d578c938dab4ab6b83f84e95acd02cbd64bb1c29f3b352cafc18a5599ae1ff623b3a9716831403c939c4ff1c5f072c0a80c7f5575522d327
+  checksum: 10c0/667912251b219d55a33e26a4f433d08b00b9445a5e87ebc81c45d5276b04f31ba679a37a7e3b36f4bee803d2d8c3728909472bcba95f7e18b345009e895ec9cb
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-calendar-range@npm:^9.1.8":
-  version: 9.1.8
-  resolution: "@alfalab/core-components-calendar-range@npm:9.1.8"
+"@alfalab/core-components-calendar-range@npm:^9.1.11":
+  version: 9.1.11
+  resolution: "@alfalab/core-components-calendar-range@npm:9.1.11"
   dependencies:
-    "@alfalab/core-components-calendar": "npm:^9.1.16"
-    "@alfalab/core-components-calendar-input": "npm:^12.0.22"
-    "@alfalab/core-components-date-input": "npm:^6.0.15"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-universal-date-input": "npm:^4.0.22"
+    "@alfalab/core-components-calendar": "npm:^9.1.19"
+    "@alfalab/core-components-calendar-input": "npm:^12.0.25"
+    "@alfalab/core-components-date-input": "npm:^6.0.17"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-universal-date-input": "npm:^4.0.25"
     "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
     date-fns: "npm:^4.1.0"
@@ -258,16 +259,16 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/0af0ef22da66a62309c6704c0625f4d5610a96d0071aaafe8d0773626efd45bd2156bc997567df6041a01f63edec95a604e5f1a9c631e9434738719617bbb48f
+  checksum: 10c0/e9128ebfedd6dff50f1796beabeeb3d3d0ceaef38b9eb9315d8885f93aef88577652c1fb5a05f6ac158e5ee9bae5780257effad70a1c2459e39504d0188252b3
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-calendar-with-skeleton@npm:^7.0.20":
-  version: 7.0.20
-  resolution: "@alfalab/core-components-calendar-with-skeleton@npm:7.0.20"
+"@alfalab/core-components-calendar-with-skeleton@npm:^7.0.23":
+  version: 7.0.23
+  resolution: "@alfalab/core-components-calendar-with-skeleton@npm:7.0.23"
   dependencies:
-    "@alfalab/core-components-calendar": "npm:^9.1.16"
-    "@alfalab/core-components-skeleton": "npm:^7.0.5"
+    "@alfalab/core-components-calendar": "npm:^9.1.19"
+    "@alfalab/core-components-skeleton": "npm:^7.0.6"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
     react-transition-group: "npm:^4.4.5"
@@ -275,22 +276,22 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/7fc467f150b41398a4378e505a87260b394470bd5e190e8559c5d846ab8d8d967b9ad8679a7e967e9c2ea3bb4c02f72d63dcb8d49b2c96ac2a765d7941183160
+  checksum: 10c0/6b2372dcecf4a099c8249f23d3023599c23671f0cec3c02a919728e2ee2c6d930905f1f4a01e32e9e414d7d3a33882ce8be0d9be1c201c37c2ea678f9e2c546b
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-calendar@npm:^9.1.16":
-  version: 9.1.16
-  resolution: "@alfalab/core-components-calendar@npm:9.1.16"
+"@alfalab/core-components-calendar@npm:^9.1.19":
+  version: 9.1.19
+  resolution: "@alfalab/core-components-calendar@npm:9.1.19"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-icon-button": "npm:^8.0.12"
-    "@alfalab/core-components-modal": "npm:^11.0.19"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
+    "@alfalab/core-components-modal": "npm:^11.0.22"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     "@juggle/resize-observer": "npm:^3.3.1"
     classnames: "npm:^2.5.1"
     date-fns: "npm:^4.1.0"
@@ -301,7 +302,7 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/074d7b8c12b8d86fc82e85816ff96ba907fd050f2578244c9736ae34962bc774fb394dee211bb99decc85a61593c1b2145bd16f657ea5d8ac205ea34c1afcd8c
+  checksum: 10c0/5a1b887e80e0e68784580670f1afd348c39ccb40abfa457e96f4ab66041afc100e79abe8a28cfdbe1b7353c8217c688e8a96cff6fbba772ba91eb706ddc47724
   languageName: node
   linkType: hard
 
@@ -318,73 +319,73 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-carousel@npm:^1.1.6":
-  version: 1.1.6
-  resolution: "@alfalab/core-components-carousel@npm:1.1.6"
+"@alfalab/core-components-carousel@npm:^1.3.0":
+  version: 1.3.0
+  resolution: "@alfalab/core-components-carousel@npm:1.3.0"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/a2488625f245eba0df1f086cd1c59bb689ddd5dda0d5867757c61d730bbf0def9636759f384c0a90de15a89fae2d3ea4011578fca07357677bf2e54abe0890d5
+  checksum: 10c0/8484a99ca1f7beb700199336cb72bec8d655d73e3e04fd178dab3e51c020615c4e5d1cae28de50d8fda15c7002922f6200b7b2e1ca8b8a1db59d5e924e5d6e2c
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-cdn-icon@npm:^7.1.9":
-  version: 7.1.9
-  resolution: "@alfalab/core-components-cdn-icon@npm:7.1.9"
+"@alfalab/core-components-cdn-icon@npm:^7.1.10":
+  version: 7.1.10
+  resolution: "@alfalab/core-components-cdn-icon@npm:7.1.10"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
     use-sync-external-store: "npm:^1.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/b4a40d20042b587b7ab6e1b7933423f827487e15e627fa9c0af83cd213fb57e88a7162718cfa6c240ba31e7f15d04e191290dbc36e149c7d01433d6c0ddb521c
+  checksum: 10c0/c6a60405e345a726c23401623e6ff4b59f3c47dfa07923bb8ca8f5724de67072095aa7349f14a250262b85e6890a67d6a4143bb01a91b2a541eb3bc3c1c32d5d
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-chart@npm:^5.0.13":
-  version: 5.0.13
-  resolution: "@alfalab/core-components-chart@npm:5.0.13"
+"@alfalab/core-components-chart@npm:^5.0.14":
+  version: 5.0.14
+  resolution: "@alfalab/core-components-chart@npm:5.0.14"
   dependencies:
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     classnames: "npm:^2.5.1"
     recharts: "npm:^2.15.4"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/316fbff3d5ee44f5690d1ffd433e23637bc5b6a83c315d553b86a2ec4ba2a29b8096701d537978a6d08b755b6d2d270e54d392e37897c5caf51fef8c7bdc3af7
+  checksum: 10c0/24e2006e48b167386289121ff611639e46d2129c769fb1ebe8fcc794124a4cb32d4665bd8e7bd684a91c007e1f3cfd268211e1620592b634e09eb9454d2c2587
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-checkbox-group@npm:^6.0.10":
-  version: 6.0.10
-  resolution: "@alfalab/core-components-checkbox-group@npm:6.0.10"
+"@alfalab/core-components-checkbox-group@npm:^6.0.11":
+  version: 6.0.11
+  resolution: "@alfalab/core-components-checkbox-group@npm:6.0.11"
   dependencies:
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/d8e35277824c8bd8ca67a0c477bbd34abc0fe69ac6a028bcb1486d9b62c07c2e9b42767b1bc8e998ace3fad19e1fc544152575dbba6cd125845425be4eced697
+  checksum: 10c0/5014f8c320094b58a36dd549cc5d7b4dff17ed562feecbc9f349bd545968bebfc735428f429dbf15788cb756aebf25a8a412c5ae85b4b126a1bb2ffc2230012a
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-checkbox@npm:^6.3.2":
-  version: 6.3.2
-  resolution: "@alfalab/core-components-checkbox@npm:6.3.2"
+"@alfalab/core-components-checkbox@npm:^6.3.3":
+  version: 6.3.3
+  resolution: "@alfalab/core-components-checkbox@npm:6.3.3"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
@@ -392,190 +393,169 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/b98571fe9168f291c799422e49f729de9d29d29ff5012fc2696753727c9546e9c53d78bc4ea57857e2605c3b96fc52c9b528fd59d849a167443b508dd4d0b320
+  checksum: 10c0/44e8c7a3fd6573d6d151091ef88508757cfbb379bcaddedba0f108d5fd7f3b29357f6f30aadd40a94102036e1c27de7a0339e6523f47b864ab10f1ad1403fe05
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-circular-progress-bar@npm:^5.0.13":
-  version: 5.0.13
-  resolution: "@alfalab/core-components-circular-progress-bar@npm:5.0.13"
+"@alfalab/core-components-circular-progress-bar@npm:^5.0.14":
+  version: 5.0.14
+  resolution: "@alfalab/core-components-circular-progress-bar@npm:5.0.14"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/e595da791cde47198e93351e7e5f688ca0c60ec0f21a60a0b4c8cc7c0e5955341ca71de7650445725e6eaa255b65005cd01278aab6500686b0867d419cd237b5
+  checksum: 10c0/fbf53eb88ad75e7a246f2c98966647b3c0b76f6df167d413d04f1e294cfec38c415de8e5f4118f87710a545d3ab88b3fc2f1ee9e505bfdec32e2c8380de8947a
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-code-input@npm:^5.1.5":
-  version: 5.1.5
-  resolution: "@alfalab/core-components-code-input@npm:5.1.5"
+"@alfalab/core-components-code-input@npm:^5.1.7":
+  version: 5.1.7
+  resolution: "@alfalab/core-components-code-input@npm:5.1.7"
   dependencies:
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.13.1"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/2e058742f4b2cadbfd305f959ba1d9c1e4255a097f867e5ecee6dad6408cc833058dc622f8b609a6c2df87f82d585e89fa83e850fb50390f0f6ed3b61832caa4
+  checksum: 10c0/a772203cac8082c6d89792c81b11b45b92a6494b9fb46a330e2f0872991a3bd8d511fac155459fa24d446ba78b06a9502351f24da8deb79b9b786d2d639eaa33
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-collapse@npm:^6.0.3":
-  version: 6.0.3
-  resolution: "@alfalab/core-components-collapse@npm:6.0.3"
+"@alfalab/core-components-collapse@npm:^6.1.0":
+  version: 6.1.0
+  resolution: "@alfalab/core-components-collapse@npm:6.1.0"
   dependencies:
     "@alfalab/core-components-link": "npm:^7.0.3"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
-    "@juggle/resize-observer": "npm:^3.3.1"
-    classnames: "npm:^2.5.1"
-    lodash: "npm:^4.17.21"
-    tslib: "npm:^2.4.0"
-  peerDependencies:
-    react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-    react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/d55494b913d9247700fc787b16f7284ea14e449dcb84631432ec01b805a2270319a85fcbf59b3566ba9c7c9d8c62b74365c4672074ee48b83699e77f82a6f24c
-  languageName: node
-  linkType: hard
-
-"@alfalab/core-components-comment@npm:^4.0.13":
-  version: 4.0.13
-  resolution: "@alfalab/core-components-comment@npm:4.0.13"
-  dependencies:
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-spring-animation": "npm:^0.0.1"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/a5c50a606cfc22b4b52257b055040d7dabf879de86f5a192ac07b6f87ebd40a1afd23b9d9def8efca06f4903d1d30b3148c2f797e6830697c97b86176ed0ec78
+  checksum: 10c0/84f0efbb6cb3322ee214fb43196f87bf9bde8b9f17ab93975cd9af8c9ac60c97080491b6b41b8e230bfb2479fd1a8ecd17f53bd4400df93c2832bb02d7e8084c
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-confirmation-v1@npm:^3.0.12":
-  version: 3.0.12
-  resolution: "@alfalab/core-components-confirmation-v1@npm:3.0.12"
+"@alfalab/core-components-comment@npm:^4.0.14":
+  version: 4.0.14
+  resolution: "@alfalab/core-components-comment@npm:4.0.14"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
+    classnames: "npm:^2.5.1"
+    tslib: "npm:^2.4.0"
+  peerDependencies:
+    react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
+    react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
+  checksum: 10c0/c4d470586723cd6b0f4463f49cad59de25697674a2157cebd29db48207aa240660507a7d6a642f1fda3f0d37395ceb72a77e3090ac2a7955062772107b044e6a
+  languageName: node
+  linkType: hard
+
+"@alfalab/core-components-confirmation-v1@npm:^3.0.14":
+  version: 3.0.14
+  resolution: "@alfalab/core-components-confirmation-v1@npm:3.0.14"
+  dependencies:
+    "@alfalab/core-components-button": "npm:^13.3.0"
     "@alfalab/core-components-link": "npm:^7.0.3"
     "@alfalab/core-components-loader": "npm:^5.0.2"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     "@alfalab/utils": "npm:^1.18.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/18a86c4b05bbfb6a4b9ec6626cf837fdec55d6fedcab96e7e97fb795fd9839ccb8e4d69a06f60153a0b4424132f8ac8e3674877f38ab50fe45fd32c07dfc46cb
+  checksum: 10c0/c95f2941a1e289ae89dce7a035715f044e8f0788ff781ecd5eef9894c884940ded8c28dbcadb66e7f795985ff6385ad36510b8c4188689265706659f09239a5e
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-confirmation@npm:^15.2.5":
-  version: 15.2.5
-  resolution: "@alfalab/core-components-confirmation@npm:15.2.5"
+"@alfalab/core-components-confirmation@npm:^15.3.1":
+  version: 15.3.1
+  resolution: "@alfalab/core-components-confirmation@npm:15.3.1"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-code-input": "npm:^5.1.5"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-code-input": "npm:^5.1.7"
     "@alfalab/core-components-link": "npm:^7.0.3"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-spinner": "npm:^6.0.9"
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-spinner": "npm:^6.0.10"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/f4739dace4486ffb3e94e96b7dd02b92a0dbbd5e51f392c179fe291750ce44760d8b7ba9244b824c999343f447d34df5851f5f7dd926a55d86f352b4cdc82a41
+  checksum: 10c0/b49d4d72ec5f2228ca03a2454ab6d93b2ed98bf54aaaa9cef98009884c98bf316758aea623439771bbb33f547620877f58c16f79afd469f3449fd18a83cf5e2b
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-custom-button@npm:^5.0.13":
-  version: 5.0.13
-  resolution: "@alfalab/core-components-custom-button@npm:5.0.13"
+"@alfalab/core-components-custom-button@npm:^5.1.0":
+  version: 5.1.0
+  resolution: "@alfalab/core-components-custom-button@npm:5.1.0"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-polymorphic": "npm:^0.0.1"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/e70791beac9d6b577756107eb256a62c40c783f2997a048c5ae7a30f057bf2d683f27c67784e49134ec105f08abb01551855d9c23d126f07b174bf89148e6df0
+  checksum: 10c0/9a8d53c3edf59b78975394691d41e0ff2887b24684128f285fb486cce2ddfa86207afb48a4d5ac072e31fb8d390b2a48dbaa5f62b18fdd576fb727e5d92e206a
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-custom-picker-button@npm:^4.1.24":
-  version: 4.1.24
-  resolution: "@alfalab/core-components-custom-picker-button@npm:4.1.24"
+"@alfalab/core-components-custom-picker-button@npm:^4.1.29":
+  version: 4.1.29
+  resolution: "@alfalab/core-components-custom-picker-button@npm:4.1.29"
   dependencies:
-    "@alfalab/core-components-custom-button": "npm:^5.0.13"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-picker-button": "npm:^13.1.7"
-    "@alfalab/core-components-select": "npm:^19.2.11"
+    "@alfalab/core-components-custom-button": "npm:^5.1.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-picker-button": "npm:^13.1.12"
+    "@alfalab/core-components-select": "npm:^19.2.16"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/fc6f4a36b7129435f831fbf643f6267c2476115ccbe3e3395b927dedc59ffbcfb1c76166831b983282dacce30187b4031945b893e54550c65fb4c52ea81b0c69
+  checksum: 10c0/f136684fa69d8b0784eee96f45dafeea44dab633ebcdd9e5aa65ad1eac705541157680e708986db3248c5381004ee2f2a398fcc9a3b6dc4c9ce967061226cd0e
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-date-input@npm:^6.0.15":
-  version: 6.0.15
-  resolution: "@alfalab/core-components-date-input@npm:6.0.15"
+"@alfalab/core-components-date-input@npm:^6.0.17":
+  version: 6.0.17
+  resolution: "@alfalab/core-components-date-input@npm:6.0.17"
   dependencies:
-    "@alfalab/core-components-input": "npm:^17.2.2"
+    "@alfalab/core-components-input": "npm:^17.2.4"
     date-fns: "npm:^4.1.0"
     react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/7520deb2bd89c311ffcdc6f580c910e5e9610bf39726abdf61d7f61bb10249a8271c1ff5e131a6c7ce05604c1c8a493acd17754075880dc8138413e503ad7f49
+  checksum: 10c0/f861d57bb4a0b95fe191ff5bc96adb47c4a346bbf06142c2b321750b824b545ca8bd06680d4690df9ededbcb6907a96902901ca5d6b9a245f77ddeff358fd3cb
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-date-range-input@npm:^5.0.22":
-  version: 5.0.22
-  resolution: "@alfalab/core-components-date-range-input@npm:5.0.22"
+"@alfalab/core-components-date-range-input@npm:^5.0.25":
+  version: 5.0.25
+  resolution: "@alfalab/core-components-date-range-input@npm:5.0.25"
   dependencies:
-    "@alfalab/core-components-calendar": "npm:^9.1.16"
-    "@alfalab/core-components-icon-button": "npm:^8.0.12"
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-popover": "npm:^8.1.4"
+    "@alfalab/core-components-calendar": "npm:^9.1.19"
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-popover": "npm:^8.1.6"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
-    classnames: "npm:^2.5.1"
-    date-fns: "npm:^4.1.0"
-    react-merge-refs: "npm:^1.1.0"
-    tslib: "npm:^2.4.0"
-  peerDependencies:
-    react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-    react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/1036b32cb24cba8539d73bc38afdcca0dcf4ae77e9ef8b3601cbc3cb93ec84121153d11df33393ace9adc6d8ecbbf0cc18c4ab71d2686cd71906cbe08619c75f
-  languageName: node
-  linkType: hard
-
-"@alfalab/core-components-date-time-input@npm:^6.0.22":
-  version: 6.0.22
-  resolution: "@alfalab/core-components-date-time-input@npm:6.0.22"
-  dependencies:
-    "@alfalab/core-components-calendar": "npm:^9.1.16"
-    "@alfalab/core-components-icon-button": "npm:^8.0.12"
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-popover": "npm:^8.1.4"
-    "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     date-fns: "npm:^4.1.0"
     react-merge-refs: "npm:^1.1.0"
@@ -583,7 +563,29 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/798bbcbe420e390161f2dfd7acdeddabba6a13102bfff9474b296a05af44002c5f12a2174d5d4f86939e09b75db28632035e254b8b5d1bd1ae52c353cc0fc691
+  checksum: 10c0/0c9acd31d63132233e457a30f08191ad8b5ddc7712a72c28423c5d559a805e5eb64094db137dfdf44f3fc230a849961382a8596854183223e1e57282f08fc9d3
+  languageName: node
+  linkType: hard
+
+"@alfalab/core-components-date-time-input@npm:^6.0.25":
+  version: 6.0.25
+  resolution: "@alfalab/core-components-date-time-input@npm:6.0.25"
+  dependencies:
+    "@alfalab/core-components-calendar": "npm:^9.1.19"
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-popover": "npm:^8.1.6"
+    "@alfalab/hooks": "npm:^1.17.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
+    classnames: "npm:^2.5.1"
+    date-fns: "npm:^4.1.0"
+    react-merge-refs: "npm:^1.1.0"
+    tslib: "npm:^2.4.0"
+  peerDependencies:
+    react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
+    react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
+  checksum: 10c0/04ba5295f632457518ed5715519b7488c08ef94d5105733066680f6d934a27d01f7e675cea02bdd817f6cd0b7b0e15a30d01d8235cd7cc529f95f69fc2bdebf3
   languageName: node
   linkType: hard
 
@@ -600,118 +602,118 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-drawer@npm:^7.0.13":
-  version: 7.0.13
-  resolution: "@alfalab/core-components-drawer@npm:7.0.13"
+"@alfalab/core-components-drawer@npm:^7.0.14":
+  version: 7.0.14
+  resolution: "@alfalab/core-components-drawer@npm:7.0.14"
   dependencies:
-    "@alfalab/core-components-base-modal": "npm:^7.2.2"
+    "@alfalab/core-components-base-modal": "npm:^7.2.3"
     classnames: "npm:^2.5.1"
     react-transition-group: "npm:^4.4.5"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/5ee69231016f3f385491bd9bc8205ba3508a24398395a327eecff12ebc3986c13a5cc7028c14ee5d16a8235eb55642dd8a5ff9e592d595876fd9b7c88e6c0749
+  checksum: 10c0/c1a96aec8eaa260a6f445a3b662aa6fa92082de387e2735bb2480537d88a23a582d4ea87caf46080a96bc6e5c4fd2bc365a348e833c1852c428d581083283fa7
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-dropzone@npm:^6.0.2":
-  version: 6.0.2
-  resolution: "@alfalab/core-components-dropzone@npm:6.0.2"
+"@alfalab/core-components-dropzone@npm:^6.0.3":
+  version: 6.0.3
+  resolution: "@alfalab/core-components-dropzone@npm:6.0.3"
   dependencies:
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/d12207594afcec428d7afe289dc2750fb9790906b24798e62d623be2b31721b546bd56a8e0712035a79fc50125f4da252d8eeb8cad976a774e7e76c597ecbe2c
+  checksum: 10c0/67d7acdc1bbd9c38b54855b9352b8547f45bd5d2ff8d7669460706efa8a4ba03cc78ec3c93f65b9060931422482a8e237085f374429737716d0c9ee74bc56d87
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-file-upload-item-v1@npm:^3.0.12":
-  version: 3.0.12
-  resolution: "@alfalab/core-components-file-upload-item-v1@npm:3.0.12"
+"@alfalab/core-components-file-upload-item-v1@npm:^3.0.15":
+  version: 3.0.15
+  resolution: "@alfalab/core-components-file-upload-item-v1@npm:3.0.15"
   dependencies:
-    "@alfalab/core-components-icon-button": "npm:^8.0.12"
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
     "@alfalab/core-components-link": "npm:^7.0.3"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-spinner": "npm:^6.0.9"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-spinner": "npm:^6.0.10"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/6c6c584f688a77852cc7cb0ef57853b38ad86fd2ba2c9754cd0fc2782b6d0928886fa4dab1c6cd4297b89d28e2d4f146987ebf35c3b018095c48aaf20bc6d340
+  checksum: 10c0/a51c5f18bb6ba355cfdcf7b5efa28db3697f2bd028a5fceb2ba551ff29bcfe61d4d79c1832de4cbb20f56fa69e9aad57b11f86a150316f2c3459e2ee12005a9a
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-file-upload-item@npm:^8.2.4":
-  version: 8.2.4
-  resolution: "@alfalab/core-components-file-upload-item@npm:8.2.4"
+"@alfalab/core-components-file-upload-item@npm:^8.2.7":
+  version: 8.2.7
+  resolution: "@alfalab/core-components-file-upload-item@npm:8.2.7"
   dependencies:
-    "@alfalab/core-components-icon-button": "npm:^8.0.12"
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
     "@alfalab/core-components-icon-view": "npm:^5.0.4"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/9d62759191dd98ef8b37a816ff1e60e4a763ca49e364aa19bec3983faaac0f4cf1a76984b787ad99076343c91a6945eb285a8f269a25f97b08e4fe77616c6d4b
+  checksum: 10c0/633e2139eb7f321c0aae768664ff9876ac6128c23b8a82d5c9cb403556bb9696f0a70abf69ab9f5c7ad3aced0c3235ba42e2bdc8f7f8977e31ee2d32ab4b2d5c
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-filter-tag@npm:^7.1.3":
-  version: 7.1.3
-  resolution: "@alfalab/core-components-filter-tag@npm:7.1.3"
+"@alfalab/core-components-filter-tag@npm:^7.1.4":
+  version: 7.1.4
+  resolution: "@alfalab/core-components-filter-tag@npm:7.1.4"
   dependencies:
-    "@alfalab/core-components-mq": "npm:^6.0.9"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/bd19e50a82d851d14d8e82453798f2207022f2ea833fab6d652f6a399cea5d2d2e4c5e3d673a363afdd349f8c5cc0b017e5a6228712a3c8695ce6613d2aa4dcb
+  checksum: 10c0/2dec0ba9a53e2754f06280bcd83ac9708ac34f55ab1357fb4d630af76463fd009f2bebd848dceefcecff6e9143afa42c03bd2f6fa973b584cacebe9a0a4a3a00
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-form-control@npm:^14.0.11":
-  version: 14.0.11
-  resolution: "@alfalab/core-components-form-control@npm:14.0.11"
+"@alfalab/core-components-form-control@npm:^14.0.12":
+  version: 14.0.12
+  resolution: "@alfalab/core-components-form-control@npm:14.0.12"
   dependencies:
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/d8c1015bb5fd3dad92265e72fd11c2a1931ff4c79c3190bb4d97fb71f796af152dae127d923a46f2098be22edcf7a350188d47b3ff08e381f06f1f7769c03dd6
+  checksum: 10c0/2ca03495e7af577f51cb97fa1f0af0334ee10f11a3d39dfd48031e68f249e3ccd66fc7381139e0176634fbb11aeefae98db3a0f60f1cea3de8ff578b18ec2c70
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-gallery@npm:^7.4.4":
-  version: 7.4.4
-  resolution: "@alfalab/core-components-gallery@npm:7.4.4"
+"@alfalab/core-components-gallery@npm:^7.4.9":
+  version: 7.4.9
+  resolution: "@alfalab/core-components-gallery@npm:7.4.9"
   dependencies:
-    "@alfalab/core-components-base-modal": "npm:^7.2.2"
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-icon-button": "npm:^8.0.12"
+    "@alfalab/core-components-base-modal": "npm:^7.2.3"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
     "@alfalab/core-components-icon-view": "npm:^5.0.4"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-spinner": "npm:^6.0.9"
-    "@alfalab/core-components-tooltip": "npm:^9.0.22"
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-spinner": "npm:^6.0.10"
+    "@alfalab/core-components-tooltip": "npm:^9.0.27"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     element-closest: "npm:^3.0.2"
     hls.js: "npm:^1.5.13"
@@ -720,7 +722,7 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/fe4b36bd4eef0ae91b66bbc62ab22362284abaf4270f8667665879513141d44971c423d4b8bacd3b9ec7fd0f6e43c784a0c41a924af1c9d19812a6956da3b783
+  checksum: 10c0/96f91c7f6996f81256d426cbaef621795091acb32d0fb8520a68bfea781bcf497540c82cafde9dbc9cc296b660ea6355dab5b6bdc71dbe3098f18c49be69ca5d
   languageName: node
   linkType: hard
 
@@ -786,18 +788,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-icon-button@npm:^8.0.12":
-  version: 8.0.12
-  resolution: "@alfalab/core-components-icon-button@npm:8.0.12"
+"@alfalab/core-components-icon-button@npm:^8.0.15":
+  version: 8.0.15
+  resolution: "@alfalab/core-components-icon-button@npm:8.0.15"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-spinner": "npm:^6.0.10"
+    "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
+    react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/e82cbb6c7e28f62a3492ad29a12d58e0371f06916da5c3a64b6d217930cc942ce0a6c711e5655afc34067b297fe46638d275bca667c7076b6cca74965711cf94
+  checksum: 10c0/1b3ee52e8efc338d40ba36af74bba1a493499029b8416711bbe85a32b382a6f66b66aa52e3968dbad349e21cb9904d8b2cda27b1138f41375ed6e0f788ba8fc1
   languageName: node
   linkType: hard
 
@@ -828,17 +834,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-input-autocomplete@npm:^14.0.29":
-  version: 14.0.29
-  resolution: "@alfalab/core-components-input-autocomplete@npm:14.0.29"
+"@alfalab/core-components-input-autocomplete@npm:^14.0.34":
+  version: 14.0.34
+  resolution: "@alfalab/core-components-input-autocomplete@npm:14.0.34"
   dependencies:
-    "@alfalab/core-components-form-control": "npm:^14.0.11"
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-popover": "npm:^8.1.4"
-    "@alfalab/core-components-select": "npm:^19.2.11"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-status-badge": "npm:^3.0.2"
+    "@alfalab/core-components-form-control": "npm:^14.0.12"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-popover": "npm:^8.1.6"
+    "@alfalab/core-components-select": "npm:^19.2.16"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-status-badge": "npm:^3.0.3"
     "@alfalab/hooks": "npm:^1.17.0"
     "@maskito/core": "npm:^1.7.0"
     classnames: "npm:^2.5.1"
@@ -848,43 +854,43 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/76501279c99d07f3ef450f667127dd11de234fc68f6da1e63a57ccbcecabda230b8531b21c96ee72489584dd47f2cae771633ac308dbe106fd99db8868381712
+  checksum: 10c0/294359d4405ba7f9f72c233835c95b1280d4819c4a832d6f47c2ed7f71a0f58899ec89960f651df6351f1602f6c4f25ad3be316af0f0f46719530f3bde16c92a
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-input@npm:^17.2.2":
-  version: 17.2.2
-  resolution: "@alfalab/core-components-input@npm:17.2.2"
+"@alfalab/core-components-input@npm:^17.2.4":
+  version: 17.2.4
+  resolution: "@alfalab/core-components-input@npm:17.2.4"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-form-control": "npm:^14.0.11"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-status-badge": "npm:^3.0.2"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-form-control": "npm:^14.0.12"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-status-badge": "npm:^3.0.3"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/3fde9293a84079f1aa96909beaa01e662e004c760bb224a34b1ba789b8308dabd64176645635077bff4471af38bfb24d3a3cd23e002ad60508d042d05c3272b0
+  checksum: 10c0/8d78c786d83091d267c08b5211a91976f73c4020d0b467589aa265fac4d56715b65f14af66b5ead7805d6690f9f00648883fe4ece148070584562f0e17a5c538
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-international-phone-input@npm:^4.0.29":
-  version: 4.0.29
-  resolution: "@alfalab/core-components-international-phone-input@npm:4.0.29"
+"@alfalab/core-components-international-phone-input@npm:^4.0.34":
+  version: 4.0.34
+  resolution: "@alfalab/core-components-international-phone-input@npm:4.0.34"
   dependencies:
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/core-components-input-autocomplete": "npm:^14.0.29"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-select": "npm:^19.2.11"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/core-components-input-autocomplete": "npm:^14.0.34"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-select": "npm:^19.2.16"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/core-components-types": "npm:^2.1.0"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     "@maskito/core": "npm:^1.7.0"
     "@maskito/react": "npm:^1.7.0"
     classnames: "npm:^2.5.1"
@@ -893,19 +899,19 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/71f74291de5632dabeb14ab9de0bd4d9205774e02942653c8e9cca3f9a623f50308cf74f5cdd9ccbe5d29d854ae5212b8a00bdd8a5340d86a4b6de79c195b186
+  checksum: 10c0/f250807e49a19a586f9a5f479ea2c8b87fc9b27855d1d1076f8e4b628518e63ee361978ead6a4e8657636f98e698b9b8aa75982d9a95ea93bba345c506a9e8f0
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-intl-phone-input@npm:^11.0.29":
-  version: 11.0.29
-  resolution: "@alfalab/core-components-intl-phone-input@npm:11.0.29"
+"@alfalab/core-components-intl-phone-input@npm:^11.0.34":
+  version: 11.0.34
+  resolution: "@alfalab/core-components-intl-phone-input@npm:11.0.34"
   dependencies:
-    "@alfalab/core-components-input-autocomplete": "npm:^14.0.29"
-    "@alfalab/core-components-select": "npm:^19.2.11"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-input-autocomplete": "npm:^14.0.34"
+    "@alfalab/core-components-select": "npm:^19.2.16"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     "@alfalab/utils": "npm:^1.18.0"
     classnames: "npm:^2.5.1"
     libphonenumber-js: "npm:^1.10.30"
@@ -914,7 +920,7 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/134092ee3ac94f9a65e81fd8513e949971471d3824207efe782e3694e473912e6053e54ead68f496c61d6967c252f5ab7ff1dc3753f8c5a86413873e3cec4f02
+  checksum: 10c0/abeeecf353eb622d902c96cf71e466ca883b8b378a0fddf16c5f5ef20de0b9e4fffffecb72ef8b5a0a1ebddaa7542f82147ded2d3c2f8a6f9f2364e3ac1a4fe9
   languageName: node
   linkType: hard
 
@@ -946,31 +952,31 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-list-header@npm:^5.0.13":
-  version: 5.0.13
-  resolution: "@alfalab/core-components-list-header@npm:5.0.13"
+"@alfalab/core-components-list-header@npm:^5.0.14":
+  version: 5.0.14
+  resolution: "@alfalab/core-components-list-header@npm:5.0.14"
   dependencies:
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/ddbde212f20a4d6f3a3883ecf91de2fccf2d9953813e20d1ca5270e59b915c1076d870a7c21fd18a2be585ae037e47367f47bc6731c82bf306dc1326f2d0d2b1
+  checksum: 10c0/2c9d46e65aba7b2864af5ab078249ff151ad4d38f452c07ddddcb69269a3c30ac3bdbca12d41e5911de20be63d105da8b347c722d80cd65b1e9b8a07b9b4e156
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-list@npm:^5.0.14":
-  version: 5.0.14
-  resolution: "@alfalab/core-components-list@npm:5.0.14"
+"@alfalab/core-components-list@npm:^5.0.15":
+  version: 5.0.15
+  resolution: "@alfalab/core-components-list@npm:5.0.15"
   dependencies:
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/3d35af904f7da934142d694428b04df8acd343a03c258fe64b708c33dea2d7167351d8f4d9bcb0f8547f5d2fc66d46e1e343135a2a48f07d77fe1f05d496daa4
+  checksum: 10c0/846f060bf059e504f494064986277c8bd39faef1cd57f8c95205c078d58edb2746c9fe2227471a945f13689ebaf2c60f7853ffeac139e807dc2e4a229d85a645
   languageName: node
   linkType: hard
 
@@ -987,11 +993,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-lottie@npm:^1.1.0":
-  version: 1.1.0
-  resolution: "@alfalab/core-components-lottie@npm:1.1.0"
+"@alfalab/core-components-lottie@npm:^1.2.0":
+  version: 1.2.0
+  resolution: "@alfalab/core-components-lottie@npm:1.2.0"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.13.1"
     classnames: "npm:^2.5.1"
     lottie-web: "npm:^5.13.0"
@@ -999,18 +1005,18 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/1a475c42ef76dd063f11602125895ec40473e9331ba1ace8ab9067fb306076cd5bf755e7178a660f2a00adbdf3f67549ec7cc726cd3fbe84b5e774fcb0e75a88
+  checksum: 10c0/e50f7c25be8ba09893d883a2f0c4e1b4323981f92a3d7e6988c34ba6cf96a3f349538fd22daba5ea185c0ce5a352ba93d36c9819fd40e092fe26b93728f73e78
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-markdown@npm:^3.1.0":
-  version: 3.1.0
-  resolution: "@alfalab/core-components-markdown@npm:3.1.0"
+"@alfalab/core-components-markdown@npm:^3.2.0":
+  version: 3.2.0
+  resolution: "@alfalab/core-components-markdown@npm:3.2.0"
   dependencies:
     "@alfalab/core-components-link": "npm:^7.0.3"
-    "@alfalab/core-components-list": "npm:^5.0.14"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-list": "npm:^5.0.15"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     classnames: "npm:^2.5.1"
     mdast-util-gfm-strikethrough: "npm:^0.2.3"
     micromark-extension-gfm-strikethrough: "npm:^0.6.5"
@@ -1019,16 +1025,16 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/e83977ff7a4be6ddadfea9fa5e49820120b9bfdfae9770df43eb3f58153421f3023ae2daaee60fc24a8e5e18058ebc46782f96f9e2f907adfb04d9a0cc802755
+  checksum: 10c0/ccba586b7c5a8aaa9aa9fe35208819e58609f65be801818e627c97c3d6df6f22c48072ba81fae79c5cdf4f1802fd536ca6017be082c69acaa2ea7d289f554c09
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-masked-input@npm:^8.0.16":
-  version: 8.0.16
-  resolution: "@alfalab/core-components-masked-input@npm:8.0.16"
+"@alfalab/core-components-masked-input@npm:^8.0.18":
+  version: 8.0.18
+  resolution: "@alfalab/core-components-masked-input@npm:8.0.18"
   dependencies:
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
     text-mask-core: "npm:^5.1.2"
@@ -1036,86 +1042,86 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/ccd7bff2be2ec4da861ceb5023b43ea085794455e7edefee9267956777f917eb04d216334fa44b65542b3df650c0ecfef692047cbf0e20c80b1bfefea685037d
+  checksum: 10c0/b7572a5809a3bef71d2a2adb766ff68c38c7578e2fef77a980052e0623c63dc7f65ef28d80677aca7b902db2d3a4c751b5fb9cf3543c2fd6e4bfce02305adc03
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-modal@npm:^11.0.19":
-  version: 11.0.19
-  resolution: "@alfalab/core-components-modal@npm:11.0.19"
+"@alfalab/core-components-modal@npm:^11.0.22":
+  version: 11.0.22
+  resolution: "@alfalab/core-components-modal@npm:11.0.22"
   dependencies:
-    "@alfalab/core-components-base-modal": "npm:^7.2.2"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-navigation-bar-private": "npm:^2.0.16"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-base-modal": "npm:^7.2.3"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-navigation-bar-private": "npm:^2.0.19"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/ea0f79e1ad3c7018c11f75a0209d96fb74e59b92d1371f01c46293f3f2a571bc70628412bab4611d02b93cf0d0d4c605accf1342fc96e120640d58dec304f2bc
+  checksum: 10c0/8aa50fbc21eba66563b401ff250c34aa2e1a634403c4b9981791b971f11dcd79c20ec16d38a94c51ecc3ab66a6fe44e1994b4b4c141ffa7ff3b8cb7e9fbf03f3
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-mq@npm:^6.0.9":
-  version: 6.0.9
-  resolution: "@alfalab/core-components-mq@npm:6.0.9"
+"@alfalab/core-components-mq@npm:^6.0.10":
+  version: 6.0.10
+  resolution: "@alfalab/core-components-mq@npm:6.0.10"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.17.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     "@alfalab/core-components-config": ^1.1.0
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/f8bbc7bfa16b110527b3322d8e766fbec4bce3f2b773623eef4b5db12697c85b59b70b007aba1d8a52fe42f7778f4f078b9a75e65b8bbf56728ec234d4e034ae
+  checksum: 10c0/b0fc45b7ddf653bf920114e40d73555a38f5250e550dd6b43ce6c13b240627a7937509ade9d84446901f158502bbc5b6090e263f848649311c11acff45487e53
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-navigation-bar-private@npm:^2.0.16":
-  version: 2.0.16
-  resolution: "@alfalab/core-components-navigation-bar-private@npm:2.0.16"
+"@alfalab/core-components-navigation-bar-private@npm:^2.0.19":
+  version: 2.0.19
+  resolution: "@alfalab/core-components-navigation-bar-private@npm:2.0.19"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-icon-button": "npm:^8.0.12"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/62ec548a8869ee367b777d1012bd9be28636d0b2a360a9cb7f8a8bfaeed92f2c7001ddfeead2777f1acdbf298048026d5bd62dbf00381d4a2b3f26a3fd110c78
+  checksum: 10c0/80f9ff42cc2f46f247a51c061298e9712bc417e0754172a3f1d7274f2aa2f7751b6bc91ad40aabf9137894b1e8d9f6c9aafc585ba22a9c687ea0aba1f4185ad2
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-navigation-bar@npm:^3.0.15":
-  version: 3.0.15
-  resolution: "@alfalab/core-components-navigation-bar@npm:3.0.15"
+"@alfalab/core-components-navigation-bar@npm:^3.0.17":
+  version: 3.0.17
+  resolution: "@alfalab/core-components-navigation-bar@npm:3.0.17"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-typography": "npm:^6.0.13"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/f764e5ebde93f20c8458f4de0e7d7b0257d0f24b8bf36d3e80c61d4253f4bc02dbf2be342bfa888114b2b2b3228f5c4c2c70c186fece4e37a4425cfb9ed63379
+  checksum: 10c0/8e7f2835f5b9f92d37cac4cec901d7e6d13194f70dd6f2a4aaf90989c783341606f0cb91605544ee47586f16d44c32509d4288732e005e7d9281884718281e9c
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-notification-manager@npm:^7.0.13":
-  version: 7.0.13
-  resolution: "@alfalab/core-components-notification-manager@npm:7.0.13"
+"@alfalab/core-components-notification-manager@npm:^7.0.16":
+  version: 7.0.16
+  resolution: "@alfalab/core-components-notification-manager@npm:7.0.16"
   dependencies:
-    "@alfalab/core-components-notification": "npm:^9.0.13"
-    "@alfalab/core-components-portal": "npm:^5.0.6"
+    "@alfalab/core-components-notification": "npm:^9.0.16"
+    "@alfalab/core-components-portal": "npm:^5.0.7"
     "@alfalab/core-components-stack": "npm:^7.0.1"
     classnames: "npm:^2.5.1"
     react-transition-group: "npm:^4.4.5"
@@ -1124,18 +1130,18 @@ __metadata:
     "@alfalab/core-components-stack-context": ^1.0.1
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/1d7a15b7d6f1bbccf2040e23351846d86c1ef1a3542e128b17dae9f9c91b8ec69d32d7dcc5115c7e772f79b982374efbc49e587f0626ea79b25d5bb4cd8c3259
+  checksum: 10c0/30c7beac1211993e5d364569f505b0bd049d4c9b6dd0cd1d3557f5b6d88ef4aad0cc75952430215864eb24c960f0ffad09b26d067643677c56c083f2a5384f0d
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-notification@npm:^9.0.13":
-  version: 9.0.13
-  resolution: "@alfalab/core-components-notification@npm:9.0.13"
+"@alfalab/core-components-notification@npm:^9.0.16":
+  version: 9.0.16
+  resolution: "@alfalab/core-components-notification@npm:9.0.16"
   dependencies:
-    "@alfalab/core-components-portal": "npm:^5.0.6"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-portal": "npm:^5.0.7"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/core-components-stack": "npm:^7.0.1"
-    "@alfalab/core-components-toast-plate": "npm:^9.1.8"
+    "@alfalab/core-components-toast-plate": "npm:^9.1.11"
     classnames: "npm:^2.5.1"
     element-closest: "npm:^3.0.2"
     react-merge-refs: "npm:^1.1.0"
@@ -1145,19 +1151,19 @@ __metadata:
     "@alfalab/core-components-stack-context": ^1.0.1
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/ef4cff04ca4d4791b2905a203b72aa0ecb0213b61202f18e6c05950c0e058dbf9d109028cc413a3604a0a6bba1c3e968287970144309ad5e7b0adcacbf93a079
+  checksum: 10c0/89f0de9f45da2d54f7910b254ace65d21cd4b4f33e81c538e1c7c69604c28363521d8a37ad05bf58df6c3310bfe4edbded6aa5b8d10333e4842175cc93f0a2b8
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-number-input@npm:^4.0.15":
-  version: 4.0.15
-  resolution: "@alfalab/core-components-number-input@npm:4.0.15"
+"@alfalab/core-components-number-input@npm:^4.0.18":
+  version: 4.0.18
+  resolution: "@alfalab/core-components-number-input@npm:4.0.18"
   dependencies:
-    "@alfalab/core-components-icon-button": "npm:^8.0.12"
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     "@maskito/core": "npm:^1.7.0"
     "@maskito/react": "npm:^1.7.0"
     classnames: "npm:^2.5.1"
@@ -1166,15 +1172,15 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/0a49cbd804444070232b679c8e59181e510500bc409cd614349405c6b7ecd8157ae8bef45fd2511d3cac98c2561e3db6da163a04ddc0c7b92f9c7955316ae381
+  checksum: 10c0/47931b506249cf4406ed0ba817a9899adbb6b3f7c147685f0bf590ff785af293785a712c76f936fef793b0ecab46b5b0b3518d3515240cf47083d244040ec814
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-page-indicator@npm:^3.0.9":
-  version: 3.0.9
-  resolution: "@alfalab/core-components-page-indicator@npm:3.0.9"
+"@alfalab/core-components-page-indicator@npm:^3.0.10":
+  version: 3.0.10
+  resolution: "@alfalab/core-components-page-indicator@npm:3.0.10"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@types/react-transition-group": "npm:^4.4.12"
     classnames: "npm:^2.5.1"
     react-transition-group: "npm:^4.4.5"
@@ -1182,173 +1188,185 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/cc4ef3d9269456dbb3f4db0e0b8dddd5e834516fa48fda12564a4269b673bb2d9cb27389c7728d8c514ea1ed4903e72fc881fc34f5a9322584f38c19593030b9
+  checksum: 10c0/7e5f30754781017436a2557d68aa00d800e99fe9649e27806290719b609a9a8ddfae48bb7564817a07204e6e3af892f477fe9238838519ca2693bd07f42a1c8c
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-pagination@npm:^4.0.12":
-  version: 4.0.12
-  resolution: "@alfalab/core-components-pagination@npm:4.0.12"
-  dependencies:
-    "@alfalab/core-components-tag": "npm:^10.3.2"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
-    classnames: "npm:^2.5.1"
-    tslib: "npm:^2.4.0"
-  peerDependencies:
-    react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-    react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/774098a17b9b68297372d13d24208a85f4758fe602816ec80b85665602190e9db6d1a5e460619a239b1bda1b8c1b2b7e0fccd4db37c9dcd28237f3e4e317046c
-  languageName: node
-  linkType: hard
-
-"@alfalab/core-components-pass-code-v1@npm:^3.0.12":
-  version: 3.0.12
-  resolution: "@alfalab/core-components-pass-code-v1@npm:3.0.12"
-  dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-gap": "npm:^3.0.2"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
-    classnames: "npm:^2.5.1"
-    react-transition-group: "npm:^4.4.5"
-    tslib: "npm:^2.4.0"
-  peerDependencies:
-    react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-    react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/8624cd5342d8bd6adfe2db3cf67a195b125d58fb08b343ecb64b82a6afc478dfd7a734efa43331f1c0f7e7f935f1b8674cc298bbfc4d129c20ed451a3eed559f
-  languageName: node
-  linkType: hard
-
-"@alfalab/core-components-pass-code@npm:^4.0.13":
+"@alfalab/core-components-pagination@npm:^4.0.13":
   version: 4.0.13
-  resolution: "@alfalab/core-components-pass-code@npm:4.0.13"
+  resolution: "@alfalab/core-components-pagination@npm:4.0.13"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
+    "@alfalab/core-components-tag": "npm:^10.3.3"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
+    classnames: "npm:^2.5.1"
+    tslib: "npm:^2.4.0"
+  peerDependencies:
+    react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
+    react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
+  checksum: 10c0/78858d5e40fe433508c7c751eb334d3fbc90bc79062385863958867aca5418c08c7926a65a334ff116c9647301a9192ec2ef7d7d7ba971aec37b02f422114d4c
+  languageName: node
+  linkType: hard
+
+"@alfalab/core-components-pass-code-v1@npm:^3.0.14":
+  version: 3.0.14
+  resolution: "@alfalab/core-components-pass-code-v1@npm:3.0.14"
+  dependencies:
+    "@alfalab/core-components-button": "npm:^13.3.0"
     "@alfalab/core-components-gap": "npm:^3.0.2"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     react-transition-group: "npm:^4.4.5"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/e484d6acc642c119d3cac0480651aa3c4bb8db072790f8992093dedccbfbc5c8821b222a49b517b70f7616c00f744316be561396bb2d078d780211dc4a7d9036
+  checksum: 10c0/7b87247a13f2c4d27e1f3b225b4a059400704faef0db4c9dfc1c4dfc4f9b3e12a572e2e2513003a36e3f3b6ad2acc6b3cfd4b2c8a7489b2a424021cdd6e7b527
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-password-input@npm:^7.0.15":
-  version: 7.0.15
-  resolution: "@alfalab/core-components-password-input@npm:7.0.15"
+"@alfalab/core-components-pass-code@npm:^4.0.15":
+  version: 4.0.15
+  resolution: "@alfalab/core-components-pass-code@npm:4.0.15"
   dependencies:
-    "@alfalab/core-components-icon-button": "npm:^8.0.12"
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-gap": "npm:^3.0.2"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
+    classnames: "npm:^2.5.1"
+    react-transition-group: "npm:^4.4.5"
+    tslib: "npm:^2.4.0"
+  peerDependencies:
+    react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
+    react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
+  checksum: 10c0/ea4c8ffc9456b99e54d0568b9905f1390c6165ebd27495f11ad4cc4067e9cb373300cc87234c6524472668bc12af6d090626bff3540d58362c1577c33db6a9ea
+  languageName: node
+  linkType: hard
+
+"@alfalab/core-components-password-input@npm:^7.0.18":
+  version: 7.0.18
+  resolution: "@alfalab/core-components-password-input@npm:7.0.18"
+  dependencies:
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/792bfe8e5955f71f01964731fbf48f3a1bc12d525c6fc0ffaf1a1b80d2b31fe2c3e67365d8aed7b0ab7b71254ee478b00b585d6d0c4bbd268422a75eb9b9400d
+  checksum: 10c0/3131758317c14b0666377d38aa92d91aab13f8cb73e8869740b1c7af972ab8517c7a133dc9098fb7f09d1e5735cfd5a7f8c2880bfca18f1ba2a227867fbf0b91
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-pattern-lock-v1@npm:^3.0.12":
-  version: 3.0.12
-  resolution: "@alfalab/core-components-pattern-lock-v1@npm:3.0.12"
+"@alfalab/core-components-pattern-lock-v1@npm:^3.0.14":
+  version: 3.0.14
+  resolution: "@alfalab/core-components-pattern-lock-v1@npm:3.0.14"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     classnames: "npm:^2.5.1"
     react-canvas-pattern-lock: "npm:^2.0.6"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/a4467fb2fa424e7073d0d5fd2f510bb05cb4416986d3638a59ee18c5edfcd6bec3b1f22d94e8fb8cab1155f01f646defad356ed0b7e07bcb589a42ad02f61be9
+  checksum: 10c0/2195dd03303c938647cdc2077bfaee9889397952c7e864daf4fc65816c65c310c170b9dd9151f5df4960f97b0b8b256e6a5d1e2e8768ca0f088c38b12ccfa6d0
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-pattern-lock@npm:^4.0.12":
-  version: 4.0.12
-  resolution: "@alfalab/core-components-pattern-lock@npm:4.0.12"
+"@alfalab/core-components-pattern-lock@npm:^4.0.14":
+  version: 4.0.14
+  resolution: "@alfalab/core-components-pattern-lock@npm:4.0.14"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/react-canvas-pattern-lock": "npm:^2.0.7"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/7bbd7570df6225fef95d9bac4df99553ef06572dc5a5ac44e0efeccbd70628378a2cfb673add320f7f3ab331b4926da334726158177131d4f04b59bd4423f4fc
+  checksum: 10c0/2054b0214ebe0ed1a62200be84b7cb36eca954662e2db30613f8c3f721a7332bb60dd9d90d9151d79a99cd92c9d368c20e83b112248bc0322db9429543627c48
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-phone-input@npm:^9.0.17":
-  version: 9.0.17
-  resolution: "@alfalab/core-components-phone-input@npm:9.0.17"
+"@alfalab/core-components-phone-input@npm:^9.0.19":
+  version: 9.0.19
+  resolution: "@alfalab/core-components-phone-input@npm:9.0.19"
   dependencies:
-    "@alfalab/core-components-masked-input": "npm:^8.0.16"
+    "@alfalab/core-components-masked-input": "npm:^8.0.18"
     react-merge-refs: "npm:^1.1.0"
     text-mask-core: "npm:^5.1.2"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/a269e030e53fa84f158d605c08671cd51312fc7307a9339100c9e38d8f79bcf436db615be7e658596854ae2da75453782f821a70a9e107bb188f48177f3cd6fc
+  checksum: 10c0/e45760d8af3b97026656811159c36c9aec04dba1f2f4f92d09adcd65dc737efb0f2614f224fe5159ec85d508c84e6905f70225f5a69da9a25669308cca587b94
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-picker-button@npm:^13.1.7":
-  version: 13.1.7
-  resolution: "@alfalab/core-components-picker-button@npm:13.1.7"
+"@alfalab/core-components-picker-button@npm:^13.1.12":
+  version: 13.1.12
+  resolution: "@alfalab/core-components-picker-button@npm:13.1.12"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-popover": "npm:^8.1.4"
-    "@alfalab/core-components-select": "npm:^19.2.11"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
-    "@alfalab/icons-glyph-26": "npm:^1.20.0"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-popover": "npm:^8.1.6"
+    "@alfalab/core-components-select": "npm:^19.2.16"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
+    "@alfalab/icons-glyph-26": "npm:^1.33.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/b59b1b25650e73b00d4f5b77227f94f10890984b31a781df9cba392ffb1aa0c7564cb706b0028f6ee07c54a6e21a274bffb36d9bee8f37feda72ddbf47e3f61c
+  checksum: 10c0/0e979895530c4e491afafeb4ece9c5de1f1c25a97a6f4f65cb8d4527163a04b81109f50d1c00d42f5ae055fafec4ab4db3af9a25988213bdd40b997ae2c67b87
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-plate@npm:^9.0.12":
-  version: 9.0.12
-  resolution: "@alfalab/core-components-plate@npm:9.0.12"
+"@alfalab/core-components-plate@npm:^9.0.16":
+  version: 9.0.16
+  resolution: "@alfalab/core-components-plate@npm:9.0.16"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-icon-button": "npm:^8.0.12"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/e398b8aca0a0e68541bddf4edd0f58c1a0c61cfcf28b697b95e1564378052ad02e68155fedfcd834a23c0df1867b63df6c204f71ad9617fca97a9aebbc103587
+  checksum: 10c0/ecba2e7fd4a026c55b5bcb79bc672db04b7c40bed192d8b14eefad9e18a4f94040ff0c2c13ab05eb53786ac14937f88d0fcca66ab7cb109f81ee6eeb5892440a
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-popover@npm:^8.1.4":
-  version: 8.1.4
-  resolution: "@alfalab/core-components-popover@npm:8.1.4"
+"@alfalab/core-components-polymorphic@npm:^0.0.1":
+  version: 0.0.1
+  resolution: "@alfalab/core-components-polymorphic@npm:0.0.1"
   dependencies:
-    "@alfalab/core-components-portal": "npm:^5.0.6"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    tslib: "npm:^2.4.0"
+  peerDependencies:
+    react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
+    react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
+  checksum: 10c0/49a16a8d23880feaeab1b9ba0efb4ecb438b3666c1bab81d6faaadbcdbd5ed9e0068be21e809670f8d3b4348e525d43510a441946e3325be28c21b14b1fc97c1
+  languageName: node
+  linkType: hard
+
+"@alfalab/core-components-popover@npm:^8.1.6":
+  version: 8.1.6
+  resolution: "@alfalab/core-components-popover@npm:8.1.6"
+  dependencies:
+    "@alfalab/core-components-portal": "npm:^5.0.7"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/core-components-stack": "npm:^7.0.1"
     "@alfalab/hooks": "npm:^1.17.0"
     "@juggle/resize-observer": "npm:^3.3.1"
@@ -1364,18 +1382,18 @@ __metadata:
     "@alfalab/core-components-stack-context": ^1.0.1
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/f5d64e3df77efa39d69a56cde4620de5c1eca18f2f26b0eb95ba69b4420dace8c76e0e03262721aa68ea87c1928e24cc58d5863446c2eda800c4de027fe28e18
+  checksum: 10c0/8633f935aa25cf0b2c9e4d7e76c8a9bb142fcb5ef8640b1187105edc80aca786578788cd00be4e87440bb56423c3f66829d1b87e73df414c6580d2d109048579
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-popup-sheet@npm:^3.0.19":
-  version: 3.0.19
-  resolution: "@alfalab/core-components-popup-sheet@npm:3.0.19"
+"@alfalab/core-components-popup-sheet@npm:^3.0.22":
+  version: 3.0.22
+  resolution: "@alfalab/core-components-popup-sheet@npm:3.0.22"
   dependencies:
     "@alfalab/core-components-backdrop": "npm:^5.0.2"
-    "@alfalab/core-components-base-modal": "npm:^7.2.2"
-    "@alfalab/core-components-navigation-bar-private": "npm:^2.0.16"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-base-modal": "npm:^7.2.3"
+    "@alfalab/core-components-navigation-bar-private": "npm:^2.0.19"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/core-components-types": "npm:^2.1.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
@@ -1384,41 +1402,41 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/0e42a50ae2ed1840e89a6019dae92f9eb3aa6d4422574536af841661ab3690c26a4076405584f040196b1b7a906360bf4ebfa306d6850a7d63f4958971d6f2b4
+  checksum: 10c0/77edd233518f80935a8c170098ede2ea8f531658fb3d06d739d74831113f6ffb81aa92d29549f572a8a0968be60a596d0429a4f491c5d6f44aa098bee1f424ee
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-portal@npm:^5.0.6":
-  version: 5.0.6
-  resolution: "@alfalab/core-components-portal@npm:5.0.6"
+"@alfalab/core-components-portal@npm:^5.0.7":
+  version: 5.0.7
+  resolution: "@alfalab/core-components-portal@npm:5.0.7"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.17.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     "@alfalab/core-components-config": ^1.1.0
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/c20c1b93da0f83f3329c0b65c4db476efc6e7b98ee370e94e19b6085b5d4f5cca8d035834539529945a35e83bfaacc774a623aabccfaa2f5b45764f2044f8519
+  checksum: 10c0/330971a563dcb54b5b815bcfdeb827290ed8b4acc07f4cda0c75dcabd4a953f0c6e8902ab371df57213ac8513a0356d98bd2fb281306590cb809679d71a37554
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-product-cover@npm:^3.3.0":
-  version: 3.3.0
-  resolution: "@alfalab/core-components-product-cover@npm:3.3.0"
+"@alfalab/core-components-product-cover@npm:^3.3.2":
+  version: 3.3.2
+  resolution: "@alfalab/core-components-product-cover@npm:3.3.2"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     "@alfalab/utils": "npm:^1.18.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/062a485b8132429527b14ab1ffcf23f18963ea9af95f97e42f51d5d2f211047ee0b5a46e6d7915eb43319171af81fd537a5d5850fbfc387403631950db73b382
+  checksum: 10c0/8be5a23c4b6e1e558c660c045deee35915a59c1acd75abf59931a483fbf3918cb82f9675b5c714e468e02a0eff35b14e8e0545837aecd4ee46706e96487243ec
   languageName: node
   linkType: hard
 
@@ -1435,15 +1453,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-pure-cell@npm:^6.1.0":
-  version: 6.1.0
-  resolution: "@alfalab/core-components-pure-cell@npm:6.1.0"
+"@alfalab/core-components-pure-cell@npm:^6.1.3":
+  version: 6.1.3
+  resolution: "@alfalab/core-components-pure-cell@npm:6.1.3"
   dependencies:
     "@alfalab/core-components-amount": "npm:^5.1.1"
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-comment": "npm:^4.0.13"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-comment": "npm:^4.0.14"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     "@alfalab/data": "npm:^1.9.2"
     "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
@@ -1452,31 +1470,31 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/1387179d4cdb4b5a3d3e4e62cddd30b06abc6b6ccd42b0a6b0dc97320e4a26ca87165bec8f2de07a93f638ab574f308530fa8f466c7f576a88d893e337ee8f16
+  checksum: 10c0/dc1e5dd673d101212e0b54a60ec7b48f6159786928d89e1fa4f8b01e84c3ce84c50d726b936f85a5f83cd6202e8bc51803891953b7ea954c197120427570079d
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-radio-group@npm:^6.0.10":
-  version: 6.0.10
-  resolution: "@alfalab/core-components-radio-group@npm:6.0.10"
+"@alfalab/core-components-radio-group@npm:^6.0.11":
+  version: 6.0.11
+  resolution: "@alfalab/core-components-radio-group@npm:6.0.11"
   dependencies:
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/b9f3711460c8d63e5dbb25d8c89cd511a5e0af9d398123df000c66055a9c87e1d6f54fe7cb2e5582d260f221bad458b25143b54ba903ac1a12bef833e99614a6
+  checksum: 10c0/34ad55fb9ed8cf696647c75bcf4cdc533676648fd6cb0d2f2c35882453acec6b04a7de436533d925b4ee7e96b59b8ec72bd32afb440af9250414f37c13b91afb
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-radio@npm:^6.1.2":
-  version: 6.1.2
-  resolution: "@alfalab/core-components-radio@npm:6.1.2"
+"@alfalab/core-components-radio@npm:^6.1.3":
+  version: 6.1.3
+  resolution: "@alfalab/core-components-radio@npm:6.1.3"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
@@ -1484,7 +1502,7 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/571d6228813b6ddfa2d6fe4f186b653a9c6433972badb9ccf58c961d6a615af6b01271c076ea5dc67024bc331398df6cd5335c90f53b47aa1c299ee32f03de93
+  checksum: 10c0/9664aecb941465cd35e32079b7d3421b99b71fad4323d708f36575722d3bfa0b9a33a14a497b0b429e6b83c7f1bd14d2842a638988b656cd53e347f3eb57639b
   languageName: node
   linkType: hard
 
@@ -1503,11 +1521,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-scrollbar@npm:^5.0.8":
-  version: 5.0.8
-  resolution: "@alfalab/core-components-scrollbar@npm:5.0.8"
+"@alfalab/core-components-scrollbar@npm:^5.0.9":
+  version: 5.0.9
+  resolution: "@alfalab/core-components-scrollbar@npm:5.0.9"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@juggle/resize-observer": "npm:^3.3.1"
     can-use-dom: "npm:^0.1.0"
     classnames: "npm:^2.5.1"
@@ -1520,15 +1538,16 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/61c7aa9e785198cce7bf40d525155f555121b64f4f0517e6bea0f17a2d31ce6c31557f3dda3b499c18894206b003a513354eddf12b83409350ca93cb20d0d13d
+  checksum: 10c0/1ba87970d077b7de1279e4a532a86cbba6d202f578a3b53bd5f1994a301fcaf8a1adc4387d95ebe1a63e901feccec760fe1763b92cfb41c71e6ecb88980733b5
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-segmented-control@npm:^3.1.6":
-  version: 3.1.6
-  resolution: "@alfalab/core-components-segmented-control@npm:3.1.6"
+"@alfalab/core-components-segmented-control@npm:^3.2.0":
+  version: 3.2.0
+  resolution: "@alfalab/core-components-segmented-control@npm:3.2.0"
   dependencies:
-    "@alfalab/core-components-skeleton": "npm:^7.0.5"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-skeleton": "npm:^7.0.6"
     "@alfalab/hooks": "npm:^1.17.0"
     "@juggle/resize-observer": "npm:^3.3.1"
     classnames: "npm:^2.5.1"
@@ -1537,51 +1556,51 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/c8827e5821e286f3cf1658d8c8986fd342d55f978e16a19c758d16306d03da5fb854d46fa76fb67d2ee5200a7924315c555f2ee0528aecb92bdbbb66eba6d3cb
+  checksum: 10c0/7be87518005aeea2e915b07ca3892459517d22b00c0730b2f80f9180baaefab16d86b06d99f2452cf8d1714c0e4b2db93e4fed641ce66633aadb29a4d58834e0
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-select-with-tags@npm:^10.1.24":
-  version: 10.1.24
-  resolution: "@alfalab/core-components-select-with-tags@npm:10.1.24"
+"@alfalab/core-components-select-with-tags@npm:^10.1.29":
+  version: 10.1.29
+  resolution: "@alfalab/core-components-select-with-tags@npm:10.1.29"
   dependencies:
-    "@alfalab/core-components-bottom-sheet": "npm:^8.1.16"
-    "@alfalab/core-components-form-control": "npm:^14.0.11"
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-popover": "npm:^8.1.4"
-    "@alfalab/core-components-select": "npm:^19.2.11"
-    "@alfalab/core-components-tag": "npm:^10.3.2"
+    "@alfalab/core-components-bottom-sheet": "npm:^8.1.21"
+    "@alfalab/core-components-form-control": "npm:^14.0.12"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-popover": "npm:^8.1.6"
+    "@alfalab/core-components-select": "npm:^19.2.16"
+    "@alfalab/core-components-tag": "npm:^10.3.3"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/4555da21ad60bcea70e9f90a8bbe2cc5041bfe412b71858ab4db41998ec4583236478dc02d05a9bc25c897c53b7b5cf4f0af1feb657fcaac95c39ca0766204a4
+  checksum: 10c0/0f6abd4d4f395764553dc90df31392805c6ed271f74447ad96a6e0d361b8ea49d97ecb4902661a1e6ec7155787ef8541bf9aad3c5cdb02defdeb536f48a4470e
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-select@npm:^19.2.11":
-  version: 19.2.11
-  resolution: "@alfalab/core-components-select@npm:19.2.11"
+"@alfalab/core-components-select@npm:^19.2.16":
+  version: 19.2.16
+  resolution: "@alfalab/core-components-select@npm:19.2.16"
   dependencies:
-    "@alfalab/core-components-base-modal": "npm:^7.2.2"
-    "@alfalab/core-components-bottom-sheet": "npm:^8.1.16"
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-checkbox": "npm:^6.3.2"
-    "@alfalab/core-components-form-control": "npm:^14.0.11"
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/core-components-modal": "npm:^11.0.19"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-popover": "npm:^8.1.4"
+    "@alfalab/core-components-base-modal": "npm:^7.2.3"
+    "@alfalab/core-components-bottom-sheet": "npm:^8.1.21"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-checkbox": "npm:^6.3.3"
+    "@alfalab/core-components-form-control": "npm:^14.0.12"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/core-components-modal": "npm:^11.0.22"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-popover": "npm:^8.1.6"
     "@alfalab/core-components-scrollbar-private": "npm:^0.0.1"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-skeleton": "npm:^7.0.5"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-skeleton": "npm:^7.0.6"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     compute-scroll-into-view: "npm:^3.1.0"
     downshift: "npm:8.4.0"
@@ -1593,13 +1612,13 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/14ec03e6ce675dde15be41c5b4b8f211b849151f717cb9b0275cad1312f8a60301820e88296dc10e86fc1eae334e0f2fecc1343e5f19d6277296307096a99d50
+  checksum: 10c0/bac0df6305c2b93498da8b057cfff19907a619f7bce0029b55a44da50763341db89c3279c380bd5a1e13787e54b0c3b86dca2de050017fb780dbeaa31e766f2a
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-shared@npm:^2.3.0":
-  version: 2.3.0
-  resolution: "@alfalab/core-components-shared@npm:2.3.0"
+"@alfalab/core-components-shared@npm:^2.4.0":
+  version: 2.4.0
+  resolution: "@alfalab/core-components-shared@npm:2.4.0"
   dependencies:
     "@alfalab/core-components-types": "npm:^2.1.0"
     "@alfalab/hooks": "npm:^1.17.0"
@@ -1610,55 +1629,56 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/646d301836e5e348ff51f5918e724c6bb0edbb146e15f0e3bb1ef29f6d05146c11caf669471272d50244d90c21004ed81ae21e6a18d296d60e4a50e01b50b261
+  checksum: 10c0/33fc9414dbbcdb510b1743e88cdfbd97c29f00c5e90dc87d81034f0de2d14112415276ff9bd5c1fed4622b38c2fd1f993cf0ac1ba9de67b44f3fda12d5ef830d
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-side-panel@npm:^7.1.4":
-  version: 7.1.4
-  resolution: "@alfalab/core-components-side-panel@npm:7.1.4"
+"@alfalab/core-components-side-panel@npm:^7.1.7":
+  version: 7.1.7
+  resolution: "@alfalab/core-components-side-panel@npm:7.1.7"
   dependencies:
-    "@alfalab/core-components-base-modal": "npm:^7.2.2"
-    "@alfalab/core-components-drawer": "npm:^7.0.13"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-navigation-bar-private": "npm:^2.0.16"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-base-modal": "npm:^7.2.3"
+    "@alfalab/core-components-drawer": "npm:^7.0.14"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-navigation-bar-private": "npm:^2.0.19"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/453699d43676b3037b17be68cc0bc5d09a4fae34b68bfb731be0ddb70f9dd2756d7f77aa6d891e24932b8c4ff9b6d33890bde4339347611ee9d24c4a48673c0c
+  checksum: 10c0/5edd0de196a33beb3025b26a9f9d4bf6d141926c457a6eed2577b51a607b2a102a931217405b64d6ec0d1336d61f851b3fb3adab1c9c817e02a66e7268fed11b
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-skeleton@npm:^7.0.5":
-  version: 7.0.5
-  resolution: "@alfalab/core-components-skeleton@npm:7.0.5"
+"@alfalab/core-components-skeleton@npm:^7.0.6":
+  version: 7.0.6
+  resolution: "@alfalab/core-components-skeleton@npm:7.0.6"
   dependencies:
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/c9b3c8dba433a319e54a3a62783660e52dd3206dfc6cdb83dfd1f5d023abe05e4c5b238a338aaa24d8e23f31cfab8f603b9093997341417ac0a5de5864dd6647
+  checksum: 10c0/32214d05d9d2d8f95232e10363abfb50cf10c5168891ea26a1a06280d4de28cff492f7ef6b6a205db5aa4ff8bd73f4ef7fe7267b0f1cb3ba0acc1923b60cbd8e
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-slider-input@npm:^11.1.10":
-  version: 11.1.10
-  resolution: "@alfalab/core-components-slider-input@npm:11.1.10"
+"@alfalab/core-components-slider-input@npm:^11.1.12":
+  version: 11.1.12
+  resolution: "@alfalab/core-components-slider-input@npm:11.1.12"
   dependencies:
-    "@alfalab/core-components-input": "npm:^17.2.2"
+    "@alfalab/core-components-input": "npm:^17.2.4"
     "@alfalab/core-components-slider": "npm:^6.1.1"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/b245b832c3a9d245c76fa184b9ee46788a263548381821bf2665a81cdb4bc85fb83ac7860201cf75406a0b0604627e640e2119e4f4604a1ac158dd69bb13c8f5
+  checksum: 10c0/3242c09ac3c7d073600d6305186fcc7d53ab33aae9a8ff8da3d6f249b8446a9fa738d7453161ff141b56721d5894e2faf76451029d24efcb534ff3c8860b3502
   languageName: node
   linkType: hard
 
@@ -1676,13 +1696,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-sortable-list@npm:^3.0.10":
-  version: 3.0.10
-  resolution: "@alfalab/core-components-sortable-list@npm:3.0.10"
+"@alfalab/core-components-sortable-list@npm:^3.0.11":
+  version: 3.0.11
+  resolution: "@alfalab/core-components-sortable-list@npm:3.0.11"
   dependencies:
-    "@alfalab/core-components-portal": "npm:^5.0.6"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/core-components-portal": "npm:^5.0.7"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     "@dnd-kit/core": "npm:^6.0.7"
     "@dnd-kit/sortable": "npm:^7.0.2"
     "@dnd-kit/utilities": "npm:^3.2.1"
@@ -1691,7 +1711,7 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/c5ece22638212a02ad73c98d2088d2374dc139f4fe379a8703bba758e34665220f9afe463cb5647704c937d0457554489f2832756d24b0604a508bc059dce2eb
+  checksum: 10c0/060653b166a196d29211fa80b118b9b70c4e90e2a82d9088f31e474f9066e3304ea1f884a77c0bdd21358a1256f5365f27548caf8865fb035800f7ee967a0134
   languageName: node
   linkType: hard
 
@@ -1708,18 +1728,34 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-spinner@npm:^6.0.9":
-  version: 6.0.9
-  resolution: "@alfalab/core-components-spinner@npm:6.0.9"
+"@alfalab/core-components-spinner@npm:^6.0.10":
+  version: 6.0.10
+  resolution: "@alfalab/core-components-spinner@npm:6.0.10"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/4cfdbc29a97d0bba64e3f528afba121c33c129fb2572b02bd6cae9b142aa10c77c932f0babb3e578f19809334ff22e74ccf58906e71dccfa97b053441a7d0224
+  checksum: 10c0/6c5f6fb530b37cf6356b6b3cbff4206bcfa74ef97b9869c01ec3942a099e1347e06043c73895ebe80b8d73524b1c7a251d09e3ab694f7598a886eb7bae7e9009
+  languageName: node
+  linkType: hard
+
+"@alfalab/core-components-spring-animation@npm:^0.0.1":
+  version: 0.0.1
+  resolution: "@alfalab/core-components-spring-animation@npm:0.0.1"
+  dependencies:
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@types/react-transition-group": "npm:^4.4.12"
+    motion: "npm:^13.0.0"
+    react-transition-group: "npm:^4.4.5"
+    tslib: "npm:^2.4.0"
+  peerDependencies:
+    react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
+    react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
+  checksum: 10c0/3401e773bb08c2546070fbf688e3eb3b142da841bfa75da1d2bdc52a9c88c14685991bc063d901cad04682fab83b1e62406458dca1789ab574396c0d0b0c58f0
   languageName: node
   linkType: hard
 
@@ -1736,17 +1772,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-status-badge@npm:^3.0.2":
-  version: 3.0.2
-  resolution: "@alfalab/core-components-status-badge@npm:3.0.2"
+"@alfalab/core-components-status-badge@npm:^3.0.3":
+  version: 3.0.3
+  resolution: "@alfalab/core-components-status-badge@npm:3.0.3"
   dependencies:
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/92777ea3427c57462c3e24336d2df8fa51102b4f0595d5072cc1c4a560776fc95d408ad1ce94170dfd82909ec686b2d3bc84ed0ba7b3f5fe77b7a8e9255c5360
+  checksum: 10c0/f4e54ba6532896d780cdc36fa919a0a6a88380777bc755dece16ba299ea7d705b291b79bf6673390f66ad05d9179fe4587d88abceec5b78707c05d3993b559d4
   languageName: node
   linkType: hard
 
@@ -1763,43 +1799,47 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-stepped-progress-bar@npm:^4.0.13":
-  version: 4.0.13
-  resolution: "@alfalab/core-components-stepped-progress-bar@npm:4.0.13"
+"@alfalab/core-components-stepped-progress-bar@npm:^4.0.14":
+  version: 4.0.14
+  resolution: "@alfalab/core-components-stepped-progress-bar@npm:4.0.14"
   dependencies:
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/d2b480e34b87e40e915ccb4fb6059d53551549f538c82c7698e25b24c6b0ee5d2b5433bc908c5b15675ba78b2c1c423862cd96221d28203f099ac595cf0bd1e8
+  checksum: 10c0/b4175432c58d9a72b8091df4b97166fc454d6a444d2acb0fa4a33f00c7e493661487c4a7bd7e3087e9eadfbf3db5f8b02a7e594bf07e9c20d0ba73c8c189e111
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-steps@npm:^3.0.11":
-  version: 3.0.11
-  resolution: "@alfalab/core-components-steps@npm:3.0.11"
+"@alfalab/core-components-steps@npm:^3.1.2":
+  version: 3.1.2
+  resolution: "@alfalab/core-components-steps@npm:3.1.2"
   dependencies:
     "@alfalab/core-components-badge": "npm:^7.0.3"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-status-badge": "npm:^3.0.2"
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-status-badge": "npm:^3.0.3"
     "@alfalab/hooks": "npm:^1.17.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
+    compute-scroll-into-view: "npm:^3.1.0"
+    react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/0943f2907da88f5091257dc635764901c526b81469ade265333b352583d59ae77fc99838763b2fd8f45bca30b03a582f83e193a7edcc314a6209ae2d256db800
+  checksum: 10c0/676e7762cb22d3a59012d9af8909d20b17b9df66029445afce396ef8691f167f5f9809410cd065f0c2a7369c65958e21fbbb11c05f47a6223d8b6162c0128b33
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-switch@npm:^6.2.3":
-  version: 6.2.3
-  resolution: "@alfalab/core-components-switch@npm:6.2.3"
+"@alfalab/core-components-switch@npm:^6.2.4":
+  version: 6.2.4
+  resolution: "@alfalab/core-components-switch@npm:6.2.4"
   dependencies:
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-skeleton": "npm:^7.0.5"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-skeleton": "npm:^7.0.6"
     "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
@@ -1807,73 +1847,73 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/83c92e6460feed3161fbf71a2d6da4081c08c9a78641e387a830a08b534f79ca00bf6c46f934d0122973ad885bdfa1383075008d29c18fcf31f135f8e993e48f
+  checksum: 10c0/897e21dd813d2ea7984e6ff9cef9f02dea656d58e6afe3e0dcb5040c8337754981aca6c8a9e7d8b026b256069a2369e53756a13ef6c785f89cfa32b4af8ff569
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-system-message@npm:^4.0.10":
-  version: 4.0.10
-  resolution: "@alfalab/core-components-system-message@npm:4.0.10"
+"@alfalab/core-components-system-message@npm:^4.0.11":
+  version: 4.0.11
+  resolution: "@alfalab/core-components-system-message@npm:4.0.11"
   dependencies:
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/core-components-types": "npm:^2.1.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/496e0551fb0177034f6129647301b91e83ca7a2651e6e3a05f942c8447be2cba4a0f43d0b834ab32d5d05e47bb0b730e1b1edb795e676a34c652a69e7c7ae115
+  checksum: 10c0/a1f95753afdcc4ba713e220210b2c884b3b71b8151c3f7910f2fbb9bdd2b5a7bd4c8da12eaa3d84397548962f4e376b8ef9b1b922b9c0a2a858b8f16e3f21ca7
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-tab-bar@npm:^4.0.14":
-  version: 4.0.14
-  resolution: "@alfalab/core-components-tab-bar@npm:4.0.14"
+"@alfalab/core-components-tab-bar@npm:^4.0.15":
+  version: 4.0.15
+  resolution: "@alfalab/core-components-tab-bar@npm:4.0.15"
   dependencies:
     "@alfalab/core-components-indicator": "npm:^4.0.2"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-typography": "npm:^6.0.13"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/1d594900c3488a5b9f2c844828d3f105162740caaa3affc40a9c191bffa26c063c02ccb256ebcffebf942198834547234df35668bf97836c0e39c7e55cbd0822
+  checksum: 10c0/b0c4a59ecc5d5da921f59aa553102b767cef957a2e790f32421305fdee6c36340af1a1c14a9e7b8ebdc3cd15d1de208be74f4e51715d09cfc88f6a565d987e8a
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-table@npm:^4.0.30":
-  version: 4.0.30
-  resolution: "@alfalab/core-components-table@npm:4.0.30"
+"@alfalab/core-components-table@npm:^4.0.35":
+  version: 4.0.35
+  resolution: "@alfalab/core-components-table@npm:4.0.35"
   dependencies:
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-pagination": "npm:^4.0.12"
-    "@alfalab/core-components-select": "npm:^19.2.11"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-pagination": "npm:^4.0.13"
+    "@alfalab/core-components-select": "npm:^19.2.16"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/3d79b9e503be5c63bff84f5ef5a8591a6b8caa00742ea0498ef3436ff2d11f8b2fadc6d6afc6a6e3044b5270b7f70020f524654ec4dfad5e77fb8a8863772681
+  checksum: 10c0/60619df7869520343fc9883f1c28426ef5839ebcde81b56d7e6ef79780a6c6cd9b66d3dec48c8ef2617b0392ac6fb1d3e9d0350af19c0aa21f8bb1d3e765c89c
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-tabs@npm:^10.1.4":
-  version: 10.1.4
-  resolution: "@alfalab/core-components-tabs@npm:10.1.4"
+"@alfalab/core-components-tabs@npm:^10.1.9":
+  version: 10.1.9
+  resolution: "@alfalab/core-components-tabs@npm:10.1.9"
   dependencies:
     "@alfalab/core-components-badge": "npm:^7.0.3"
-    "@alfalab/core-components-icon-button": "npm:^8.0.12"
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
     "@alfalab/core-components-keyboard-focusable": "npm:^6.0.2"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-picker-button": "npm:^13.1.7"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-skeleton": "npm:^7.0.5"
-    "@alfalab/core-components-tag": "npm:^10.3.2"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-picker-button": "npm:^13.1.12"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-skeleton": "npm:^7.0.6"
+    "@alfalab/core-components-tag": "npm:^10.3.3"
     "@alfalab/core-components-types": "npm:^2.1.0"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     "@juggle/resize-observer": "npm:^3.3.1"
     classnames: "npm:^2.5.1"
     compute-scroll-into-view: "npm:^3.1.0"
@@ -1883,26 +1923,26 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/e8af6550e752a24340ca9361ed7e9bf89da5e99fd2dcb48a230d456cdf64bb327970fcdaefbf4ae4516909e4a89eef8eec86d890538505002c1d5c1c9baa9855
+  checksum: 10c0/1d8a22a3bfc8d3c02536d2d01ef8f7eed2d1231153f65532fdeeb251c4bb7d33eb62439433d2f7982e923d6f850965008ff75f846cd10dca89ddaf1eb220ed64
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-tag@npm:^10.3.2":
-  version: 10.3.2
-  resolution: "@alfalab/core-components-tag@npm:10.3.2"
+"@alfalab/core-components-tag@npm:^10.3.3":
+  version: 10.3.3
+  resolution: "@alfalab/core-components-tag@npm:10.3.3"
   dependencies:
     "@alfalab/core-components-indicator": "npm:^4.0.2"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.17.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/1a9a12455040bb442e9fd7c91bcf664eb023340237b32ef308c8d70da5cfc7933820f0ecd6455326d026dae2f3bddf575542388634b6d8a063af51ef8f4bae29
+  checksum: 10c0/cc3cff673d5d4399ea1f6508704717c17db6e6708084593ebae56fe0447329b5f38144e14c13a676c4b1999de12863ee80f46bbd4c806f7fe01f022968564aec
   languageName: node
   linkType: hard
 
@@ -1920,14 +1960,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-textarea@npm:^10.1.4":
-  version: 10.1.4
-  resolution: "@alfalab/core-components-textarea@npm:10.1.4"
+"@alfalab/core-components-textarea@npm:^10.2.0":
+  version: 10.2.0
+  resolution: "@alfalab/core-components-textarea@npm:10.2.0"
   dependencies:
-    "@alfalab/core-components-form-control": "npm:^14.0.11"
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-form-control": "npm:^14.0.12"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
@@ -1936,58 +1976,58 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/3c712e143458be3a058327ee92b9c5c78d066f512d60265455e7ab9badd6a4bae34e7468233f4d041f6b0bdb92f38dd95523871ff6d903ab2baaf7f205fc4733
+  checksum: 10c0/ded7a50ff8a08564f228e58b44fa98235b9d653101c1b145b071199355213ae4f11bb8269be3cb49064f09fbba4b7fd87ed62bc30c4fcab5307687ead200c350
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-themes@npm:^15.2.1":
-  version: 15.2.1
-  resolution: "@alfalab/core-components-themes@npm:15.2.1"
-  checksum: 10c0/ac018568bbb77f06369cf50c588d58acfb8d11f5f05bc501961b84c4eb90f88e9529793418d61dddf38a2a21a174cf6d24a91fcaea59358f4fc77d32545abfd2
+"@alfalab/core-components-themes@npm:^15.2.2":
+  version: 15.2.2
+  resolution: "@alfalab/core-components-themes@npm:15.2.2"
+  checksum: 10c0/f59e13ecc6a415a90e547bfe6beb917df6f09c0506817184196614152604a0910904384f5b2a70646ad5384832b740e7a3d45a12c97cf1300cda63e267d5955d
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-time-input@npm:^4.0.15":
-  version: 4.0.15
-  resolution: "@alfalab/core-components-time-input@npm:4.0.15"
+"@alfalab/core-components-time-input@npm:^4.0.17":
+  version: 4.0.17
+  resolution: "@alfalab/core-components-time-input@npm:4.0.17"
   dependencies:
-    "@alfalab/core-components-input": "npm:^17.2.2"
+    "@alfalab/core-components-input": "npm:^17.2.4"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/e73607551b809812995cd870d59df282780ff1e1f84e26a739e71c4666ee39da16687beabebe7dada438a6018b02a559474673399c951a612e7fc6377a9bb656
+  checksum: 10c0/f65a6efc5ecb4ef06b60b52aef14a1b0d1af58e3679e587c126163fcf72e5dee033ba7d839ea427cfa870e236f0354c34542a24a6392c3ea669d124394fb26a9
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-toast-plate@npm:^9.1.8":
-  version: 9.1.8
-  resolution: "@alfalab/core-components-toast-plate@npm:9.1.8"
+"@alfalab/core-components-toast-plate@npm:^9.1.11":
+  version: 9.1.11
+  resolution: "@alfalab/core-components-toast-plate@npm:9.1.11"
   dependencies:
-    "@alfalab/core-components-icon-button": "npm:^8.0.12"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-status-badge": "npm:^3.0.2"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-status-badge": "npm:^3.0.3"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     classnames: "npm:^2.5.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/4b5a073f59a26a04811c49afc186f5b1e34ce1956c2d86c6db3cda77881af47a17db32fdb46ef9ec840a54b702a5500c5350a9d79e08d6ec0ea0a5ada4fa58ab
+  checksum: 10c0/e9794979eeabb6eb07a55e59b58d62f484b41fa106f108d777a8543e134c66c3b1c3838378bea86a337e103b985684c81b44573076a42ce0b3c83bf89b03f389
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-toast@npm:^8.0.15":
-  version: 8.0.15
-  resolution: "@alfalab/core-components-toast@npm:8.0.15"
+"@alfalab/core-components-toast@npm:^8.0.18":
+  version: 8.0.18
+  resolution: "@alfalab/core-components-toast@npm:8.0.18"
   dependencies:
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-popover": "npm:^8.1.4"
-    "@alfalab/core-components-portal": "npm:^5.0.6"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-popover": "npm:^8.1.6"
+    "@alfalab/core-components-portal": "npm:^5.0.7"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@alfalab/core-components-stack": "npm:^7.0.1"
-    "@alfalab/core-components-toast-plate": "npm:^9.1.8"
+    "@alfalab/core-components-toast-plate": "npm:^9.1.11"
     "@alfalab/hooks": "npm:^1.17.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
@@ -1997,26 +2037,26 @@ __metadata:
     "@alfalab/core-components-stack-context": ^1.0.1
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/9e2308152ae3118b9cf109c7dfece34545ba502dceebd05f42312898b6e6b284997c8601063878d18df4323d5d60c1a3f0e86181a09ec6dc97d7f048ea227ecd
+  checksum: 10c0/04474996003c2247ed785ef58a08dcf5bfc1d373c04aae9486b72d04b76e1dec2fa27363480dcff86d97f0b30f7b017b18dc4b5f81e51131603a7888981d8da4
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-tooltip@npm:^9.0.22":
-  version: 9.0.22
-  resolution: "@alfalab/core-components-tooltip@npm:9.0.22"
+"@alfalab/core-components-tooltip@npm:^9.0.27":
+  version: 9.0.27
+  resolution: "@alfalab/core-components-tooltip@npm:9.0.27"
   dependencies:
-    "@alfalab/core-components-bottom-sheet": "npm:^8.1.16"
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-popover": "npm:^8.1.4"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-bottom-sheet": "npm:^8.1.21"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-popover": "npm:^8.1.6"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/1787ad139655a979881ded815de868b521b4e5c55b3d286705751cf59cf6149074d0c25f157caefce8b07cf5b0d3b094bb4a8691846fe4df2234d5227e0c48ab
+  checksum: 10c0/4ad7c093892ef02a65ec446780315a94330ccb6f2b326e03163872d3c67b675e0ce33fcbe8b1dcf17e9853009d5b7209287d56eff363397e5739852255845ffe
   languageName: node
   linkType: hard
 
@@ -2027,26 +2067,26 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-typography@npm:^6.0.13":
-  version: 6.0.13
-  resolution: "@alfalab/core-components-typography@npm:6.0.13"
+"@alfalab/core-components-typography@npm:^6.0.14":
+  version: 6.0.14
+  resolution: "@alfalab/core-components-typography@npm:6.0.14"
   dependencies:
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-skeleton": "npm:^7.0.5"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-skeleton": "npm:^7.0.6"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/8043cb83285e849e6343bccb4e464433fa75a978b818bb97d4438052ac8aefb4f31ef1ed96fac4c29a015c5b5c5666d7ae12481c0340af21c3b4d4e3107d01c8
+  checksum: 10c0/7d3397de8e528b315b4cee62e900105907feaf55019118129182737c8711a6ef098ca8515cd5f3f06ba342800a028ba30550513d40ce6cb169b4b166cfc94eca
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-underlay@npm:^3.2.0":
-  version: 3.2.0
-  resolution: "@alfalab/core-components-underlay@npm:3.2.0"
+"@alfalab/core-components-underlay@npm:^3.2.1":
+  version: 3.2.1
+  resolution: "@alfalab/core-components-underlay@npm:3.2.1"
   dependencies:
     "@alfalab/core-components-types": "npm:^2.1.0"
     classnames: "npm:^2.5.1"
@@ -2054,20 +2094,20 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/3c3538da90123643f3617a376ccec5b6c217fefbf9286c5f9c6ff47cb7b27e704be9a48922875e8b633e2a1cf1880f082760385d30ab42879f41d5996a9561b1
+  checksum: 10c0/0d657c2704d549c427bc287bfab62d7d0a997290b7fa6c69e21ff2bbb71e4338ea2dc767e177229cc50990261fa65e9a7a7d88f5eb1a91b0c4196809bcc39d3b
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-universal-date-input@npm:^4.0.22":
-  version: 4.0.22
-  resolution: "@alfalab/core-components-universal-date-input@npm:4.0.22"
+"@alfalab/core-components-universal-date-input@npm:^4.0.25":
+  version: 4.0.25
+  resolution: "@alfalab/core-components-universal-date-input@npm:4.0.25"
   dependencies:
-    "@alfalab/core-components-calendar": "npm:^9.1.16"
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-popover": "npm:^8.1.4"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/icons-glyph": "npm:^2.260.0"
+    "@alfalab/core-components-calendar": "npm:^9.1.19"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-popover": "npm:^8.1.6"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/icons-glyph": "npm:^2.294.0"
     "@maskito/core": "npm:^1.7.0"
     "@maskito/react": "npm:^1.7.0"
     classnames: "npm:^2.5.1"
@@ -2077,20 +2117,20 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/43bd42fc303ed7e6759ce64a810ac95ab9c2865ba890e489a216d597cfccc07b8b4a8cd6f620ec15fde5ff6718b188a170fd4d560be8c03da7052fbdaf3f835b
+  checksum: 10c0/5ca12c97d18b0b6cbbd9c001eb90b858dc159e675c5b00ee35e07e31ac31971ff1d751c4b17df4ea74eefe26b52a141a9ad485bf4cc1d1d730cbc5250064d780
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-universal-modal@npm:^3.2.8":
-  version: 3.2.8
-  resolution: "@alfalab/core-components-universal-modal@npm:3.2.8"
+"@alfalab/core-components-universal-modal@npm:^3.2.11":
+  version: 3.2.11
+  resolution: "@alfalab/core-components-universal-modal@npm:3.2.11"
   dependencies:
     "@alfalab/core-components-backdrop": "npm:^5.0.2"
-    "@alfalab/core-components-base-modal": "npm:^7.2.2"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-navigation-bar-private": "npm:^2.0.16"
-    "@alfalab/core-components-scrollbar": "npm:^5.0.8"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-base-modal": "npm:^7.2.3"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-navigation-bar-private": "npm:^2.0.19"
+    "@alfalab/core-components-scrollbar": "npm:^5.0.9"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     "@types/react-transition-group": "npm:^4.4.12"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
@@ -2099,174 +2139,167 @@ __metadata:
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/7ceac19afb724ba0091fa40298dd31abf80f1e767159bd2ca38b76c89cbccedc2a2d23144e4adc785ef3a5e66389e6c4e0a6fbbd5e5e4ac463f75b77b2f94c5b
+  checksum: 10c0/e66614a14a056a7d5863cc5cc3d05c7eebd450fb58cec72700a5437a5fda5004e48e882e69ced7a86f87a0ad7a2a67c1ff6620bd52052da1291329753dc504d0
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-vars@npm:7.0.0":
-  version: 7.0.0
-  resolution: "@alfalab/core-components-vars@npm:7.0.0"
-  checksum: 10c0/3aea208f7d11a99be13b9d000a2143791edeed77cfa74792deb22d1a31764fcdae75b7b4a63329d968865ad6fb7a3257e835713698dd93f2a1a2d823f6b56525
+"@alfalab/core-components-vars@npm:11.6.0, @alfalab/core-components-vars@npm:^11.6.0":
+  version: 11.6.0
+  resolution: "@alfalab/core-components-vars@npm:11.6.0"
+  checksum: 10c0/a7bae2c8f6c0f77a570b09eb18c4cb7bfe820a63f2416ff0cc72513e4c4b64a150090c04af04beae96e13a097e03c28d67bbb008dd38affa5691fb09d4a4d9fc
   languageName: node
   linkType: hard
 
-"@alfalab/core-components-vars@npm:^11.4.1":
-  version: 11.4.1
-  resolution: "@alfalab/core-components-vars@npm:11.4.1"
-  checksum: 10c0/2bc8f84bbe85b0d7e3859b1d049cd7f7575fd5ef3863e65bfa4f045f411c30fbbf08923d014a4aa9719e6385bfd0eea7f6059dc61856b61b937a6f4a59fac8cc
-  languageName: node
-  linkType: hard
-
-"@alfalab/core-components-with-suffix@npm:^6.0.16":
-  version: 6.0.16
-  resolution: "@alfalab/core-components-with-suffix@npm:6.0.16"
+"@alfalab/core-components-with-suffix@npm:^6.0.18":
+  version: 6.0.18
+  resolution: "@alfalab/core-components-with-suffix@npm:6.0.18"
   dependencies:
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/core-components-portal": "npm:^5.0.6"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/core-components-portal": "npm:^5.0.7"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
     classnames: "npm:^2.5.1"
     react-merge-refs: "npm:^1.1.0"
     tslib: "npm:^2.4.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/544916048f60cb08206eb64f22bcf33822b9354630de977deb20c65fca4525a3c4875be9a860310c302dcd4e39ec8013db6e6c4c1bca3d018f27200b325fb787
+  checksum: 10c0/fb223999bdd8c101867f071721951d333d13f99ef3a4b8741088bed7c7609d76f5e202c67be1997d6f881230354d1df21b8110c7ba3716f06470980089208883
   languageName: node
   linkType: hard
 
-"@alfalab/core-components@npm:50.38.0":
-  version: 50.38.0
-  resolution: "@alfalab/core-components@npm:50.38.0"
+"@alfalab/core-components@npm:50.43.1":
+  version: 50.43.1
+  resolution: "@alfalab/core-components@npm:50.43.1"
   dependencies:
-    "@alfalab/core-components-accordion": "npm:^3.0.13"
-    "@alfalab/core-components-action-button": "npm:^3.0.9"
-    "@alfalab/core-components-alert": "npm:^6.0.12"
+    "@alfalab/core-components-accordion": "npm:^3.1.0"
+    "@alfalab/core-components-action-button": "npm:^3.0.12"
+    "@alfalab/core-components-alert": "npm:^6.0.16"
     "@alfalab/core-components-amount": "npm:^5.1.1"
-    "@alfalab/core-components-amount-input": "npm:^9.4.0"
-    "@alfalab/core-components-attach": "npm:^8.0.12"
+    "@alfalab/core-components-amount-input": "npm:^9.4.3"
+    "@alfalab/core-components-attach": "npm:^8.0.14"
     "@alfalab/core-components-backdrop": "npm:^5.0.2"
     "@alfalab/core-components-badge": "npm:^7.0.3"
-    "@alfalab/core-components-bank-card": "npm:^7.0.17"
-    "@alfalab/core-components-base-modal": "npm:^7.2.2"
-    "@alfalab/core-components-bottom-sheet": "npm:^8.1.16"
-    "@alfalab/core-components-button": "npm:^13.2.4"
-    "@alfalab/core-components-calendar": "npm:^9.1.16"
-    "@alfalab/core-components-calendar-input": "npm:^12.0.22"
-    "@alfalab/core-components-calendar-range": "npm:^9.1.8"
-    "@alfalab/core-components-calendar-with-skeleton": "npm:^7.0.20"
+    "@alfalab/core-components-bank-card": "npm:^7.0.19"
+    "@alfalab/core-components-base-modal": "npm:^7.2.3"
+    "@alfalab/core-components-bottom-sheet": "npm:^8.1.21"
+    "@alfalab/core-components-button": "npm:^13.3.0"
+    "@alfalab/core-components-calendar": "npm:^9.1.19"
+    "@alfalab/core-components-calendar-input": "npm:^12.0.25"
+    "@alfalab/core-components-calendar-range": "npm:^9.1.11"
+    "@alfalab/core-components-calendar-with-skeleton": "npm:^7.0.23"
     "@alfalab/core-components-card-image": "npm:^5.0.3"
-    "@alfalab/core-components-carousel": "npm:^1.1.6"
-    "@alfalab/core-components-cdn-icon": "npm:^7.1.9"
-    "@alfalab/core-components-chart": "npm:^5.0.13"
-    "@alfalab/core-components-checkbox": "npm:^6.3.2"
-    "@alfalab/core-components-checkbox-group": "npm:^6.0.10"
-    "@alfalab/core-components-circular-progress-bar": "npm:^5.0.13"
-    "@alfalab/core-components-code-input": "npm:^5.1.5"
-    "@alfalab/core-components-collapse": "npm:^6.0.3"
-    "@alfalab/core-components-comment": "npm:^4.0.13"
-    "@alfalab/core-components-confirmation": "npm:^15.2.5"
-    "@alfalab/core-components-confirmation-v1": "npm:^3.0.12"
-    "@alfalab/core-components-custom-button": "npm:^5.0.13"
-    "@alfalab/core-components-custom-picker-button": "npm:^4.1.24"
-    "@alfalab/core-components-date-input": "npm:^6.0.15"
-    "@alfalab/core-components-date-range-input": "npm:^5.0.22"
-    "@alfalab/core-components-date-time-input": "npm:^6.0.22"
+    "@alfalab/core-components-carousel": "npm:^1.3.0"
+    "@alfalab/core-components-cdn-icon": "npm:^7.1.10"
+    "@alfalab/core-components-chart": "npm:^5.0.14"
+    "@alfalab/core-components-checkbox": "npm:^6.3.3"
+    "@alfalab/core-components-checkbox-group": "npm:^6.0.11"
+    "@alfalab/core-components-circular-progress-bar": "npm:^5.0.14"
+    "@alfalab/core-components-code-input": "npm:^5.1.7"
+    "@alfalab/core-components-collapse": "npm:^6.1.0"
+    "@alfalab/core-components-comment": "npm:^4.0.14"
+    "@alfalab/core-components-confirmation": "npm:^15.3.1"
+    "@alfalab/core-components-confirmation-v1": "npm:^3.0.14"
+    "@alfalab/core-components-custom-button": "npm:^5.1.0"
+    "@alfalab/core-components-custom-picker-button": "npm:^4.1.29"
+    "@alfalab/core-components-date-input": "npm:^6.0.17"
+    "@alfalab/core-components-date-range-input": "npm:^5.0.25"
+    "@alfalab/core-components-date-time-input": "npm:^6.0.25"
     "@alfalab/core-components-divider": "npm:^5.0.2"
-    "@alfalab/core-components-drawer": "npm:^7.0.13"
-    "@alfalab/core-components-dropzone": "npm:^6.0.2"
-    "@alfalab/core-components-file-upload-item": "npm:^8.2.4"
-    "@alfalab/core-components-file-upload-item-v1": "npm:^3.0.12"
-    "@alfalab/core-components-filter-tag": "npm:^7.1.3"
-    "@alfalab/core-components-form-control": "npm:^14.0.11"
-    "@alfalab/core-components-gallery": "npm:^7.4.4"
+    "@alfalab/core-components-drawer": "npm:^7.0.14"
+    "@alfalab/core-components-dropzone": "npm:^6.0.3"
+    "@alfalab/core-components-file-upload-item": "npm:^8.2.7"
+    "@alfalab/core-components-file-upload-item-v1": "npm:^3.0.15"
+    "@alfalab/core-components-filter-tag": "npm:^7.1.4"
+    "@alfalab/core-components-form-control": "npm:^14.0.12"
+    "@alfalab/core-components-gallery": "npm:^7.4.9"
     "@alfalab/core-components-gap": "npm:^3.0.2"
     "@alfalab/core-components-generic-wrapper": "npm:^3.0.2"
     "@alfalab/core-components-global-store": "npm:^4.0.1"
     "@alfalab/core-components-grid": "npm:^5.0.2"
     "@alfalab/core-components-hatching-progress-bar": "npm:^4.0.1"
-    "@alfalab/core-components-icon-button": "npm:^8.0.12"
+    "@alfalab/core-components-icon-button": "npm:^8.0.15"
     "@alfalab/core-components-icon-view": "npm:^5.0.4"
     "@alfalab/core-components-indicator": "npm:^4.0.2"
-    "@alfalab/core-components-input": "npm:^17.2.2"
-    "@alfalab/core-components-input-autocomplete": "npm:^14.0.29"
-    "@alfalab/core-components-international-phone-input": "npm:^4.0.29"
-    "@alfalab/core-components-intl-phone-input": "npm:^11.0.29"
+    "@alfalab/core-components-input": "npm:^17.2.4"
+    "@alfalab/core-components-input-autocomplete": "npm:^14.0.34"
+    "@alfalab/core-components-international-phone-input": "npm:^4.0.34"
+    "@alfalab/core-components-intl-phone-input": "npm:^11.0.34"
     "@alfalab/core-components-keyboard-focusable": "npm:^6.0.2"
     "@alfalab/core-components-link": "npm:^7.0.3"
-    "@alfalab/core-components-list": "npm:^5.0.14"
-    "@alfalab/core-components-list-header": "npm:^5.0.13"
+    "@alfalab/core-components-list": "npm:^5.0.15"
+    "@alfalab/core-components-list-header": "npm:^5.0.14"
     "@alfalab/core-components-loader": "npm:^5.0.2"
-    "@alfalab/core-components-lottie": "npm:^1.1.0"
-    "@alfalab/core-components-markdown": "npm:^3.1.0"
-    "@alfalab/core-components-masked-input": "npm:^8.0.16"
-    "@alfalab/core-components-modal": "npm:^11.0.19"
-    "@alfalab/core-components-mq": "npm:^6.0.9"
-    "@alfalab/core-components-navigation-bar": "npm:^3.0.15"
-    "@alfalab/core-components-navigation-bar-private": "npm:^2.0.16"
-    "@alfalab/core-components-notification": "npm:^9.0.13"
-    "@alfalab/core-components-notification-manager": "npm:^7.0.13"
-    "@alfalab/core-components-number-input": "npm:^4.0.15"
-    "@alfalab/core-components-page-indicator": "npm:^3.0.9"
-    "@alfalab/core-components-pagination": "npm:^4.0.12"
-    "@alfalab/core-components-pass-code": "npm:^4.0.13"
-    "@alfalab/core-components-pass-code-v1": "npm:^3.0.12"
-    "@alfalab/core-components-password-input": "npm:^7.0.15"
-    "@alfalab/core-components-pattern-lock": "npm:^4.0.12"
-    "@alfalab/core-components-pattern-lock-v1": "npm:^3.0.12"
-    "@alfalab/core-components-phone-input": "npm:^9.0.17"
-    "@alfalab/core-components-picker-button": "npm:^13.1.7"
-    "@alfalab/core-components-plate": "npm:^9.0.12"
-    "@alfalab/core-components-popover": "npm:^8.1.4"
-    "@alfalab/core-components-popup-sheet": "npm:^3.0.19"
-    "@alfalab/core-components-portal": "npm:^5.0.6"
-    "@alfalab/core-components-product-cover": "npm:^3.3.0"
+    "@alfalab/core-components-lottie": "npm:^1.2.0"
+    "@alfalab/core-components-markdown": "npm:^3.2.0"
+    "@alfalab/core-components-masked-input": "npm:^8.0.18"
+    "@alfalab/core-components-modal": "npm:^11.0.22"
+    "@alfalab/core-components-mq": "npm:^6.0.10"
+    "@alfalab/core-components-navigation-bar": "npm:^3.0.17"
+    "@alfalab/core-components-navigation-bar-private": "npm:^2.0.19"
+    "@alfalab/core-components-notification": "npm:^9.0.16"
+    "@alfalab/core-components-notification-manager": "npm:^7.0.16"
+    "@alfalab/core-components-number-input": "npm:^4.0.18"
+    "@alfalab/core-components-page-indicator": "npm:^3.0.10"
+    "@alfalab/core-components-pagination": "npm:^4.0.13"
+    "@alfalab/core-components-pass-code": "npm:^4.0.15"
+    "@alfalab/core-components-pass-code-v1": "npm:^3.0.14"
+    "@alfalab/core-components-password-input": "npm:^7.0.18"
+    "@alfalab/core-components-pattern-lock": "npm:^4.0.14"
+    "@alfalab/core-components-pattern-lock-v1": "npm:^3.0.14"
+    "@alfalab/core-components-phone-input": "npm:^9.0.19"
+    "@alfalab/core-components-picker-button": "npm:^13.1.12"
+    "@alfalab/core-components-plate": "npm:^9.0.16"
+    "@alfalab/core-components-popover": "npm:^8.1.6"
+    "@alfalab/core-components-popup-sheet": "npm:^3.0.22"
+    "@alfalab/core-components-portal": "npm:^5.0.7"
+    "@alfalab/core-components-product-cover": "npm:^3.3.2"
     "@alfalab/core-components-progress-bar": "npm:^5.0.2"
-    "@alfalab/core-components-pure-cell": "npm:^6.1.0"
-    "@alfalab/core-components-radio": "npm:^6.1.2"
-    "@alfalab/core-components-radio-group": "npm:^6.0.10"
-    "@alfalab/core-components-scrollbar": "npm:^5.0.8"
-    "@alfalab/core-components-segmented-control": "npm:^3.1.6"
-    "@alfalab/core-components-select": "npm:^19.2.11"
-    "@alfalab/core-components-select-with-tags": "npm:^10.1.24"
-    "@alfalab/core-components-shared": "npm:^2.3.0"
-    "@alfalab/core-components-side-panel": "npm:^7.1.4"
-    "@alfalab/core-components-skeleton": "npm:^7.0.5"
+    "@alfalab/core-components-pure-cell": "npm:^6.1.3"
+    "@alfalab/core-components-radio": "npm:^6.1.3"
+    "@alfalab/core-components-radio-group": "npm:^6.0.11"
+    "@alfalab/core-components-scrollbar": "npm:^5.0.9"
+    "@alfalab/core-components-segmented-control": "npm:^3.2.0"
+    "@alfalab/core-components-select": "npm:^19.2.16"
+    "@alfalab/core-components-select-with-tags": "npm:^10.1.29"
+    "@alfalab/core-components-shared": "npm:^2.4.0"
+    "@alfalab/core-components-side-panel": "npm:^7.1.7"
+    "@alfalab/core-components-skeleton": "npm:^7.0.6"
     "@alfalab/core-components-slider": "npm:^6.1.1"
-    "@alfalab/core-components-slider-input": "npm:^11.1.10"
-    "@alfalab/core-components-sortable-list": "npm:^3.0.10"
+    "@alfalab/core-components-slider-input": "npm:^11.1.12"
+    "@alfalab/core-components-sortable-list": "npm:^3.0.11"
     "@alfalab/core-components-space": "npm:^5.0.2"
-    "@alfalab/core-components-spinner": "npm:^6.0.9"
+    "@alfalab/core-components-spinner": "npm:^6.0.10"
     "@alfalab/core-components-stack": "npm:^7.0.1"
     "@alfalab/core-components-status": "npm:^5.1.1"
-    "@alfalab/core-components-status-badge": "npm:^3.0.2"
-    "@alfalab/core-components-stepped-progress-bar": "npm:^4.0.13"
-    "@alfalab/core-components-steps": "npm:^3.0.11"
-    "@alfalab/core-components-switch": "npm:^6.2.3"
-    "@alfalab/core-components-system-message": "npm:^4.0.10"
-    "@alfalab/core-components-tab-bar": "npm:^4.0.14"
-    "@alfalab/core-components-table": "npm:^4.0.30"
-    "@alfalab/core-components-tabs": "npm:^10.1.4"
-    "@alfalab/core-components-tag": "npm:^10.3.2"
+    "@alfalab/core-components-status-badge": "npm:^3.0.3"
+    "@alfalab/core-components-stepped-progress-bar": "npm:^4.0.14"
+    "@alfalab/core-components-steps": "npm:^3.1.2"
+    "@alfalab/core-components-switch": "npm:^6.2.4"
+    "@alfalab/core-components-system-message": "npm:^4.0.11"
+    "@alfalab/core-components-tab-bar": "npm:^4.0.15"
+    "@alfalab/core-components-table": "npm:^4.0.35"
+    "@alfalab/core-components-tabs": "npm:^10.1.9"
+    "@alfalab/core-components-tag": "npm:^10.3.3"
     "@alfalab/core-components-text": "npm:^3.0.3"
-    "@alfalab/core-components-textarea": "npm:^10.1.4"
-    "@alfalab/core-components-themes": "npm:^15.2.1"
-    "@alfalab/core-components-time-input": "npm:^4.0.15"
-    "@alfalab/core-components-toast": "npm:^8.0.15"
-    "@alfalab/core-components-toast-plate": "npm:^9.1.8"
-    "@alfalab/core-components-tooltip": "npm:^9.0.22"
+    "@alfalab/core-components-textarea": "npm:^10.2.0"
+    "@alfalab/core-components-themes": "npm:^15.2.2"
+    "@alfalab/core-components-time-input": "npm:^4.0.17"
+    "@alfalab/core-components-toast": "npm:^8.0.18"
+    "@alfalab/core-components-toast-plate": "npm:^9.1.11"
+    "@alfalab/core-components-tooltip": "npm:^9.0.27"
     "@alfalab/core-components-types": "npm:^2.1.0"
-    "@alfalab/core-components-typography": "npm:^6.0.13"
-    "@alfalab/core-components-underlay": "npm:^3.2.0"
-    "@alfalab/core-components-universal-date-input": "npm:^4.0.22"
-    "@alfalab/core-components-universal-modal": "npm:^3.2.8"
-    "@alfalab/core-components-vars": "npm:^11.4.1"
-    "@alfalab/core-components-with-suffix": "npm:^6.0.16"
+    "@alfalab/core-components-typography": "npm:^6.0.14"
+    "@alfalab/core-components-underlay": "npm:^3.2.1"
+    "@alfalab/core-components-universal-date-input": "npm:^4.0.25"
+    "@alfalab/core-components-universal-modal": "npm:^3.2.11"
+    "@alfalab/core-components-vars": "npm:^11.6.0"
+    "@alfalab/core-components-with-suffix": "npm:^6.0.18"
   peerDependencies:
     "@alfalab/core-components-config": ^1.1.0
     "@alfalab/core-components-stack-context": ^1.0.1
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/a35abf95212a5df7844f86cae403a47208d1c70187be7ff40e7aacc02948fcf597bec7e363f1c9499169aa3109c20d6c0a2f4d6387fbcf23aac330ba9e3d2b2f
+  checksum: 10c0/a75622a715f7293b4285f0c773233f12de79610bf949b3d3f878c920bf76ffa3cd84f9ddc38ceb1a55ffff11716b170c56c9e3dfac38c036f0ced228f03427d7
   languageName: node
   linkType: hard
 
@@ -2289,33 +2322,33 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alfalab/icons-glyph-26@npm:^1.20.0":
-  version: 1.26.0
-  resolution: "@alfalab/icons-glyph-26@npm:1.26.0"
+"@alfalab/icons-glyph-26@npm:^1.33.0":
+  version: 1.39.0
+  resolution: "@alfalab/icons-glyph-26@npm:1.39.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/64e020e509dd41a880ba8122a0f31c71776e3973a4a6e4cf3bcec2c547c27d4dfc82a5324d3fe011621ea5c23f5e0310c86cbe36f8b0454a245bfb047bc48dfb
+  checksum: 10c0/9b2cb2deeb3449aa6589133cff370ac3a1553b60e502086d93410aa79c7d54cb86f4b9182279ba193d4ea8f696b999f3e00d327ee49d741ad83593cd391b2fe8
   languageName: node
   linkType: hard
 
-"@alfalab/icons-glyph@npm:^2.260.0":
-  version: 2.273.0
-  resolution: "@alfalab/icons-glyph@npm:2.273.0"
+"@alfalab/icons-glyph@npm:^2.294.0":
+  version: 2.296.0
+  resolution: "@alfalab/icons-glyph@npm:2.296.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/a9fc224735de9985f690dc8978ace858715062479afc2cc43728d67b90d911d4f1ecbd1fc4d75b239672c9b2d53bf1170062ad1b113f4588134f431124f86b3f
+  checksum: 10c0/629ce2d1ebb6e5efa78e53107f27a578a926affff5e4ae62e0a143f6f01d32cf06ccbe9ae15d486e3671885be39db3ebad52b48ce179bab3ab64d0b943ae09db
   languageName: node
   linkType: hard
 
-"@alfalab/icons-logotype@npm:^2.37.0":
-  version: 2.37.0
-  resolution: "@alfalab/icons-logotype@npm:2.37.0"
+"@alfalab/icons-logotype@npm:^2.38.0":
+  version: 2.38.0
+  resolution: "@alfalab/icons-logotype@npm:2.38.0"
   peerDependencies:
     react: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.9.0 || ^17.0.1 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/bfec79824a60ee48f53d2cb653a4aeea36d17ff72b0b1a06ad34077239df46115b6ee406b00cb26bc9d9a60e534c542634a406f350217c934b0f183a36112fdb
+  checksum: 10c0/d1ed30d875fbab52dfba16da48cccf62667b23a8982468bdaa914b6797c7cf0d9a7f7faf3d96b7cb922a1b78aa3edc7cca6d4052b14e1f57c5bd43b4b50c77ec
   languageName: node
   linkType: hard
 
@@ -2336,21 +2369,21 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@alfalab/stylelint-core-vars@workspace:packages/stylelint-core-vars"
   dependencies:
-    "@alfalab/core-components-vars": "npm:7.0.0"
+    "@alfalab/core-components-vars": "npm:11.6.0"
     "@manypkg/get-packages": "npm:^3.1.0"
     "@vitest/coverage-istanbul": "npm:5.1.1"
     concurrently: "npm:10.0.7"
-    jest-preset-stylelint: "npm:^9.0.0"
+    jest-preset-stylelint: "npm:^10.0.0"
     postcss: "npm:^8.5.13"
     postcss-value-parser: "npm:^4.2.0"
     rimraf: "npm:6.1.4"
-    stylelint: "npm:17.16.0"
+    stylelint: "npm:18.1.0"
     tsx: "npm:4.23.15"
     typescript: "npm:6.0.3"
     vite: "npm:8.3.8"
     vitest: "npm:5.1.1"
   peerDependencies:
-    stylelint: ^17.0.0
+    stylelint: ^17.0.0 || ^18.0.0
   languageName: unknown
   linkType: soft
 
@@ -2904,69 +2937,69 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@csstools/css-calc@npm:^3.3.0":
-  version: 3.4.0
-  resolution: "@csstools/css-calc@npm:3.4.0"
+"@csstools/css-calc@npm:^3.4.3":
+  version: 3.4.4
+  resolution: "@csstools/css-calc@npm:3.4.4"
   peerDependencies:
-    "@csstools/css-parser-algorithms": ^4.0.0
-    "@csstools/css-tokenizer": ^4.0.0
-  checksum: 10c0/e66fc6767b6536a0b6491dad19354af414721e9cdc49f76a1f044b2a0c8f6a7bb5ea38294155c1068060ce9caf0e750e16043b79a646a7dff87ada80e602091b
+    "@csstools/css-parser-algorithms": ^4.0.3
+    "@csstools/css-tokenizer": ^4.0.3
+  checksum: 10c0/395346e2b3d710de39effa2e3e5e42ef769272ae8bd26d1992c749e33d232274b36353f19c7abc5099f7f6a4e5be6675003d3ad18e8cc0598d6df3861bcb2a39
   languageName: node
   linkType: hard
 
-"@csstools/css-parser-algorithms@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "@csstools/css-parser-algorithms@npm:4.0.0"
+"@csstools/css-parser-algorithms@npm:^4.0.2":
+  version: 4.0.3
+  resolution: "@csstools/css-parser-algorithms@npm:4.0.3"
   peerDependencies:
-    "@csstools/css-tokenizer": ^4.0.0
-  checksum: 10c0/94558c2428d6ef0ddef542e86e0a8376aa1263a12a59770abb13ba50d7b83086822c75433f32aa2e7fef00555e1cc88292f9ca5bce79aed232bb3fed73b1528d
+    "@csstools/css-tokenizer": ^4.0.3
+  checksum: 10c0/c6039525b72de70698036f4adfc5778f766c021a4086165f950d4b43ac125cd881e114ae8e25baf1c6ded02fe170fb014ecdf2fd77d5985ee0deed5b8b1e2510
   languageName: node
   linkType: hard
 
-"@csstools/css-syntax-patches-for-csstree@npm:^1.1.9":
-  version: 1.1.14
-  resolution: "@csstools/css-syntax-patches-for-csstree@npm:1.1.14"
+"@csstools/css-syntax-patches-for-csstree@npm:^1.1.16":
+  version: 1.1.17
+  resolution: "@csstools/css-syntax-patches-for-csstree@npm:1.1.17"
   peerDependencies:
     css-tree: ^3.2.1
   peerDependenciesMeta:
     css-tree:
       optional: true
-  checksum: 10c0/526a3866c2eb171bf2ee95403f28116655174bdfaa1fd786fbd59863212e3dde99614a11cdbd7fa13d219f86379d7d1211de75c07e4afa7937da3c8c1450b2da
+  checksum: 10c0/c39db1f7cfc82348819a66a7f6e5cb568c5bdda7f0b4593b975f81963d32dedeb021befe55913b6c40bd00b646965d8eaef1cd99c5881f3fb27143f84867884a
   languageName: node
   linkType: hard
 
-"@csstools/css-tokenizer@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "@csstools/css-tokenizer@npm:4.0.0"
-  checksum: 10c0/669cf3d0f9c8e1ffdf8c9955ad8beba0c8cfe03197fe29a4fcbd9ee6f7a18856cfa42c62670021a75183d9ab37f5d14a866e6a9df753a6c07f59e36797a9ea9f
+"@csstools/css-tokenizer@npm:^4.0.2":
+  version: 4.0.3
+  resolution: "@csstools/css-tokenizer@npm:4.0.3"
+  checksum: 10c0/c9c6522aac182a306caae7974c602d7158e21594adc8521f6684f688e15021ff63c586c84ca465b97584ca4c88167f13a0733305a32f6ed5399d2c2fba04e9fc
   languageName: node
   linkType: hard
 
-"@csstools/media-query-list-parser@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "@csstools/media-query-list-parser@npm:5.0.0"
+"@csstools/media-query-list-parser@npm:^5.0.2":
+  version: 5.0.3
+  resolution: "@csstools/media-query-list-parser@npm:5.0.3"
   peerDependencies:
-    "@csstools/css-parser-algorithms": ^4.0.0
-    "@csstools/css-tokenizer": ^4.0.0
-  checksum: 10c0/dbc22654769eca02c182f3a57be02cd5b8d0b958adc8397e66770b64b0e8fcd32faa93a3f6a99e1457bde11862485de3cd83a31dac7b03925d32f9891b31ccfd
+    "@csstools/css-parser-algorithms": ^4.0.3
+    "@csstools/css-tokenizer": ^4.0.3
+  checksum: 10c0/6ee7896ce42c0b0e8b1ed28b98b4a07aa3526e214e6392be1a9c883d085bc2d001c27c272e5acf60511b378349249f3851a420b385d219ad0e061e94530b92f8
   languageName: node
   linkType: hard
 
-"@csstools/selector-resolve-nested@npm:^4.0.1":
-  version: 4.0.1
-  resolution: "@csstools/selector-resolve-nested@npm:4.0.1"
-  peerDependencies:
-    postcss-selector-parser: ^7.1.1
-  checksum: 10c0/4631680952b9c5a8447165b0161341e12cfad3ae45196733d12b3c34fb171c596040d654d0573db02cc2f2649fab3b4df86d4ddc743521c762be8373b32d9f1f
-  languageName: node
-  linkType: hard
-
-"@csstools/selector-specificity@npm:^6.0.0":
-  version: 6.0.0
-  resolution: "@csstools/selector-specificity@npm:6.0.0"
+"@csstools/selector-resolve-nested@npm:^4.0.2":
+  version: 4.0.2
+  resolution: "@csstools/selector-resolve-nested@npm:4.0.2"
   peerDependencies:
     postcss-selector-parser: ^7.1.1
-  checksum: 10c0/7a93973f9054f2e1f03c8543cde68e0b0c65e5e72da6e4e959974d28fe809e11bd2afa1ff2ca11a1690a4c9a2f2bbe00d00e2b07fb2108bf89c5e48fe441c432
+  checksum: 10c0/5d112ef61d7b3dd664f6c0b29b4f98bd2adf4e0d2a7e380c8e298b677bdc44b95f938bc8c68444e468c45fb96a956261cd1feebe29dd839788b7579a9fc21b75
+  languageName: node
+  linkType: hard
+
+"@csstools/selector-specificity@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@csstools/selector-specificity@npm:6.0.1"
+  peerDependencies:
+    postcss-selector-parser: ^7.1.1
+  checksum: 10c0/ac32ac91b2ea5cb438b80c8ee35a6279e345620fc28c4d6eeffec87b8f81889461cd7eaa07b37eb09b67b7323fcc198e1adb71b57174ee99ab4883e82ca08bf5
   languageName: node
   linkType: hard
 
@@ -4860,12 +4893,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:24.19.2":
-  version: 24.19.2
-  resolution: "@types/node@npm:24.19.2"
+"@types/node@npm:26.6.6":
+  version: 26.6.6
+  resolution: "@types/node@npm:26.6.6"
   dependencies:
-    undici-types: "npm:>=7.24.0 <7.24.7"
-  checksum: 10c0/b51a7f8854007ad579dffdd0633d8addbfeb2c97cceb380f2eba0ed163638ec52e17565385a6cc04d54ac4ff99c70c64aee68a4ca45b6128c035e828794e29c5
+    undici-types: "npm:~8.9.0"
+  checksum: 10c0/5cb63f644f6e85a257a9cd2403cbcbe196760e2a35fd3ec9fb8b5cff663e14cc832b198cc17b53f870a2e30900ed45a1fb3f53e6589aba26b8e8c484aa672053
   languageName: node
   linkType: hard
 
@@ -5318,7 +5351,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ajv@npm:^8.0.1, ajv@npm:^8.11.0":
+"ajv@npm:^8.11.0":
   version: 8.20.0
   resolution: "ajv@npm:8.20.0"
   dependencies:
@@ -5429,7 +5462,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "arui-presets-lint@workspace:packages/arui-presets-lint"
   dependencies:
-    "@alfalab/core-components": "npm:50.38.0"
+    "@alfalab/core-components": "npm:50.43.1"
     "@alfalab/stylelint-core-vars": "workspace:*"
     "@commitlint/cli": "npm:21.2.4"
     "@commitlint/config-conventional": "npm:21.2.4"
@@ -5438,7 +5471,7 @@ __metadata:
     "@eslint/json": "npm:2.1.1"
     "@eslint/markdown": "npm:9.0.0"
     "@prettier/plugin-oxc": "npm:0.2.4"
-    "@types/node": "npm:24.19.2"
+    "@types/node": "npm:26.6.6"
     "@types/react": "npm:19.3.0"
     "@typescript-eslint/utils": "npm:8.73.0"
     "@vitest/coverage-istanbul": "npm:5.1.1"
@@ -5470,7 +5503,7 @@ __metadata:
     react: "npm:19.3.1"
     rimraf: "npm:6.1.4"
     secretlint: "npm:14.0.1"
-    stylelint: "npm:17.16.0"
+    stylelint: "npm:18.1.0"
     stylelint-order: "npm:8.1.3"
     tsx: "npm:4.23.15"
     typescript: "npm:6.0.3"
@@ -5486,13 +5519,6 @@ __metadata:
   version: 2.0.1
   resolution: "assertion-error@npm:2.0.1"
   checksum: 10c0/bbbcb117ac6480138f8c93cf7f535614282dea9dc828f540cdece85e3c665e8f78958b96afac52f29ff883c72638e6a87d469ecc9fe5bc902df03ed24a55dba8
-  languageName: node
-  linkType: hard
-
-"astral-regex@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "astral-regex@npm:2.0.0"
-  checksum: 10c0/f63d439cc383db1b9c5c6080d1e240bd14dae745f15d11ec5da863e182bbeca70df6c8191cffef5deba0b566ef98834610a68be79ac6379c95eeb26e1b310e25
   languageName: node
   linkType: hard
 
@@ -5824,10 +5850,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"colord@npm:^2.10.0":
-  version: 2.10.0
-  resolution: "colord@npm:2.10.0"
-  checksum: 10c0/2f5d1d1759124f593deca17bbbab8a88bdc3ab68bbcc88db76c1192d9a5d575db202badde044bf61789561fa0ed7a9eb895382becad1af27ec65934c216e9e04
+"colord@npm:^2.13.0":
+  version: 2.14.0
+  resolution: "colord@npm:2.14.0"
+  checksum: 10c0/e16b472899b8958881375a0cf4db259bae35e36f1de1ba00af908e5896fdc3d3f5d7d801baf54942a404c1de5275f9e7433daf4e86ca5bd703f9894570ef319e
   languageName: node
   linkType: hard
 
@@ -5961,7 +5987,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cosmiconfig@npm:^9.0.1, cosmiconfig@npm:^9.0.2":
+"cosmiconfig@npm:^10.0.1":
+  version: 10.0.1
+  resolution: "cosmiconfig@npm:10.0.1"
+  dependencies:
+    env-paths: "npm:^2.2.1"
+    js-yaml: "npm:^5.4.1"
+  checksum: 10c0/8a5fe8574f7b4515f13187b43e7e28082af8406584af7d9149d3b64dbe3e267bf1dbed05c0ebd11b57003f38b9462c121ea8cb8c94b08a1945b9b545280b8f83
+  languageName: node
+  linkType: hard
+
+"cosmiconfig@npm:^9.0.1":
   version: 9.0.2
   resolution: "cosmiconfig@npm:9.0.2"
   dependencies:
@@ -5989,13 +6025,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"css-functions-list@npm:^3.3.3":
-  version: 3.3.3
-  resolution: "css-functions-list@npm:3.3.3"
-  checksum: 10c0/7b9e5dd94e0178b2edb0f3263de5ae7942e56ab0b73420d4adb8fea003367e1dbc94fe8ea300bf732d1423f7eafb523e695136f0a4e6ae4f0abec66848219ee6
-  languageName: node
-  linkType: hard
-
 "css-tree@npm:^3.2.1":
   version: 3.2.1
   resolution: "css-tree@npm:3.2.1"
@@ -6003,15 +6032,6 @@ __metadata:
     mdn-data: "npm:2.27.1"
     source-map-js: "npm:^1.2.1"
   checksum: 10c0/1f65e9ccaa56112a4706d6f003dd43d777f0dbcf848e66fd320f823192533581f8dd58daa906cb80622658332d50284d6be13b87a6ab4556cbbfe9ef535bbf7e
-  languageName: node
-  linkType: hard
-
-"cssesc@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "cssesc@npm:3.0.0"
-  bin:
-    cssesc: bin/cssesc
-  checksum: 10c0/6bcfd898662671be15ae7827120472c5667afb3d7429f1f917737f3bf84c4176003228131b643ae74543f17a394446247df090c597bb9a728cce298606ed0aa7
   languageName: node
   linkType: hard
 
@@ -7033,7 +7053,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fast-glob@npm:^3.2.9, fast-glob@npm:^3.3.3":
+"fast-glob@npm:^3.2.9":
   version: 3.3.3
   resolution: "fast-glob@npm:3.3.3"
   dependencies:
@@ -7064,13 +7084,6 @@ __metadata:
   version: 3.1.9
   resolution: "fast-uri@npm:3.1.9"
   checksum: 10c0/052757540d8c0bbc16bb124a45b8f5cb5d0932f9b89f019221ee41cdb3cafc1db44b2e809d6b888b87922af3e5560a863124454e9d9193e1fc955887357b5add
-  languageName: node
-  linkType: hard
-
-"fastest-levenshtein@npm:^1.0.16":
-  version: 1.0.16
-  resolution: "fastest-levenshtein@npm:1.0.16"
-  checksum: 10c0/7e3d8ae812a7f4fdf8cad18e9cde436a39addf266a5986f653ea0d81e0de0900f50c0f27c6d5aff3f686bcb48acbd45be115ae2216f36a6a13a7dbbf5cad878b
   languageName: node
   linkType: hard
 
@@ -7122,7 +7135,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"file-entry-cache@npm:11.1.5 || >11.1.6 <12, file-entry-cache@npm:^11.1.5":
+"file-entry-cache@npm:11.1.5 || >11.1.6 <12":
   version: 11.1.5
   resolution: "file-entry-cache@npm:11.1.5"
   dependencies:
@@ -7213,6 +7226,25 @@ __metadata:
   languageName: node
   linkType: hard
 
+"framer-motion@npm:13.5.1":
+  version: 13.5.1
+  resolution: "framer-motion@npm:13.5.1"
+  dependencies:
+    motion-dom: "npm:13.5.1"
+    motion-utils: "npm:13.5.0"
+    tslib: "npm:^2.4.0"
+  peerDependencies:
+    react: ^18.0.0 || ^19.0.0
+    react-dom: ^18.0.0 || ^19.0.0
+  peerDependenciesMeta:
+    react:
+      optional: true
+    react-dom:
+      optional: true
+  checksum: 10c0/8e9ba69d85447c74fad726454fc25f0ebdab89f272dcd43ac3ecf0500602630db61875ecd063b3b48a07aac28b4ad4a587bd26a890e538913a7b9e810f23131f
+  languageName: node
+  linkType: hard
+
 "fs-extra@npm:^7.0.1":
   version: 7.0.1
   resolution: "fs-extra@npm:7.0.1"
@@ -7277,7 +7309,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"get-east-asian-width@npm:^1.0.0, get-east-asian-width@npm:^1.5.0":
+"get-east-asian-width@npm:^1.0.0":
   version: 1.6.0
   resolution: "get-east-asian-width@npm:1.6.0"
   checksum: 10c0/7e72e9550fd49ca5b246f9af6bb2afc129c96412845ff6556b3274fd44817a381702ca17028efe9866b261a3d44254cbf21e6c90cf05b4b61675630af776d431
@@ -7380,26 +7412,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"global-modules@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "global-modules@npm:2.0.0"
-  dependencies:
-    global-prefix: "npm:^3.0.0"
-  checksum: 10c0/43b770fe24aa6028f4b9770ea583a47f39750be15cf6e2578f851e4ccc9e4fa674b8541928c0b09c21461ca0763f0d36e4068cec86c914b07fd6e388e66ba5b9
-  languageName: node
-  linkType: hard
-
-"global-prefix@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "global-prefix@npm:3.0.0"
-  dependencies:
-    ini: "npm:^1.3.5"
-    kind-of: "npm:^6.0.2"
-    which: "npm:^1.3.1"
-  checksum: 10c0/510f489fb68d1cc7060f276541709a0ee6d41356ef852de48f7906c648ac223082a1cc8fce86725ca6c0e032bcdc1189ae77b4744a624b29c34a9d0ece498269
-  languageName: node
-  linkType: hard
-
 "globals@npm:^15.11.0":
   version: 15.15.0
   resolution: "globals@npm:15.15.0"
@@ -7428,28 +7440,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globby@npm:^16.2.4":
-  version: 16.2.4
-  resolution: "globby@npm:16.2.4"
-  dependencies:
-    "@sindresorhus/merge-streams": "npm:^4.0.0"
-    fast-glob: "npm:^3.3.3"
-    ignore: "npm:^7.0.5"
-    is-path-inside: "npm:^4.0.0"
-    micromatch: "npm:^4.0.8"
-    slash: "npm:^5.1.0"
-    unicorn-magic: "npm:^0.4.0"
-  checksum: 10c0/ef4a56b656260138b47706bd9532aad86d2820f028c58d51af41f458cf7f1177ce71cf104697cd6068c18eb1e0f3272bf446bc7c6265a357c6a159a1a1e31cec
-  languageName: node
-  linkType: hard
-
-"globjoin@npm:^0.1.4":
-  version: 0.1.4
-  resolution: "globjoin@npm:0.1.4"
-  checksum: 10c0/236e991b48f1a9869fe2aa7bb5141fb1f32973940567a3c012f8ccb58c3c85ab78ce594d374fa819410fff3b48cfd24584d7ef726939f8a3c3772890e62ea16b
-  languageName: node
-  linkType: hard
-
 "globrex@npm:^0.1.2":
   version: 0.1.2
   resolution: "globrex@npm:0.1.2"
@@ -7461,13 +7451,6 @@ __metadata:
   version: 4.2.11
   resolution: "graceful-fs@npm:4.2.11"
   checksum: 10c0/386d011a553e02bc594ac2ca0bd6d9e4c22d7fa8cfbfc448a6d148c59ea881b092db9dbe3547ae4b88e55f1b01f7c4a2ecc53b310c042793e63aa44cf6c257f2
-  languageName: node
-  linkType: hard
-
-"has-flag@npm:^5.0.1":
-  version: 5.0.1
-  resolution: "has-flag@npm:5.0.1"
-  checksum: 10c0/6c214902e9d829979ef0f906980599df1db5ca289a9c72cc1b1ebc2c8c924681c60b632a21bfc23728a1098a3f300029a8608f293fcc559962ecd495652aa250
   languageName: node
   linkType: hard
 
@@ -7530,13 +7513,6 @@ __metadata:
   version: 2.2.0
   resolution: "hookified@npm:2.2.0"
   checksum: 10c0/7017d2b66945490293a5aba239e7b39f39071dd940fa019348c7ffea92b91b8c267853c4c51680ed0f3687b33352582fa4d2cff6dd4c5a1c5c44b037276f07aa
-  languageName: node
-  linkType: hard
-
-"html-tags@npm:^5.1.0":
-  version: 5.1.0
-  resolution: "html-tags@npm:5.1.0"
-  checksum: 10c0/2dda19bc07e75837d0c52984558d92e8b82768050e4d6421b3164b1cb6ca5e73719209c2b23c0fa71faf097a7a3d18cf7f2021b488f1b1f270fca516c4c634c9
   languageName: node
   linkType: hard
 
@@ -7615,7 +7591,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ignore@npm:^7.0.5, ignore@npm:^7.0.6":
+"ignore@npm:^7.0.14":
+  version: 7.0.16
+  resolution: "ignore@npm:7.0.16"
+  checksum: 10c0/02b7958922f7d6f25f44b996576263ffb7f3b61c4d7e474c4a1723341ee55a2b88139edac7542640aff92598adafef6f353b35250f14d4c8e9efe250e84ff20c
+  languageName: node
+  linkType: hard
+
+"ignore@npm:^7.0.5":
   version: 7.0.12
   resolution: "ignore@npm:7.0.12"
   checksum: 10c0/d3a1aab740f3e9e1b634d50e1ad9d7d5db36728ea56a9bf4ef2f3761f4c29a42543ce94761fd637ba8c25a5592ef778d03828bbdf2a599c05c4e32da6095b45c
@@ -7674,13 +7657,6 @@ __metadata:
   version: 6.0.0
   resolution: "ini@npm:6.0.0"
   checksum: 10c0/9a7f55f306e2b25b41ae67c8b526e8f4673f057b70852b9025816ef4f15f07bf1ba35ed68ea4471ff7b31718f7ef1bc50d709f8d03cb012e10a3135eb99c7206
-  languageName: node
-  linkType: hard
-
-"ini@npm:^1.3.5":
-  version: 1.3.8
-  resolution: "ini@npm:1.3.8"
-  checksum: 10c0/ec93838d2328b619532e4f1ff05df7909760b6f66d9c9e2ded11e5c1897d6f2f9980c54dd638f88654b00919ce31e827040631eab0a3969e4d1abefa0719516a
   languageName: node
   linkType: hard
 
@@ -7829,13 +7805,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"is-path-inside@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "is-path-inside@npm:4.0.0"
-  checksum: 10c0/51188d7e2b1d907a9a5f7c18d99a90b60870b951ed87cf97595d9aaa429d4c010652c3350bcbf31182e7f4b0eab9a1860b43e16729b13cb1a44baaa6cdb64c46
-  languageName: node
-  linkType: hard
-
 "is-plain-obj@npm:^4.0.0, is-plain-obj@npm:^4.1.0":
   version: 4.1.0
   resolution: "is-plain-obj@npm:4.1.0"
@@ -7912,18 +7881,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jest-preset-stylelint@npm:^9.0.0":
-  version: 9.2.1
-  resolution: "jest-preset-stylelint@npm:9.2.1"
+"jest-preset-stylelint@npm:^10.0.0":
+  version: 10.0.0
+  resolution: "jest-preset-stylelint@npm:10.0.0"
   peerDependencies:
     jest: ^30.3.0
-    stylelint: ^17.0.0
+    stylelint: ^18.0.0
   peerDependenciesMeta:
     jest:
       optional: true
     stylelint:
       optional: true
-  checksum: 10c0/cbc6ed7cd351a3045861df8e8875fcd2b07dd67c75408e5738d791b38eaa4b0316a7eadebd03ca125c193a123fd0eb80cd5b9a001256edd524f45aacae41acbb
+  checksum: 10c0/f4f162c05b141843156ab9bc6d12a7a86978b9d19c81b3d33509c7d93ad775ee8254e01dd000b8e3e4f71e15d59c3ac17d6136733895fc677739be6fc374c468
   languageName: node
   linkType: hard
 
@@ -8066,13 +8035,6 @@ __metadata:
   dependencies:
     "@keyv/serialize": "npm:^1.1.1"
   checksum: 10c0/c3ea795b6e03593ca57c8f70928a69bad14c13389a7fb75649a115ff55615244b04d8902798d841c17f0bb4a8a8866c97133b543b93f151b440170bba09176db
-  languageName: node
-  linkType: hard
-
-"kind-of@npm:^6.0.2":
-  version: 6.0.3
-  resolution: "kind-of@npm:6.0.3"
-  checksum: 10c0/61cdff9623dabf3568b6445e93e31376bee1cdb93f8ba7033d86022c2a9b1791a1d9510e026e6465ebd701a6dd2f7b0808483ad8838341ac52f003f512e0b4c4
   languageName: node
   linkType: hard
 
@@ -8432,13 +8394,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lodash.truncate@npm:^4.4.2":
-  version: 4.4.2
-  resolution: "lodash.truncate@npm:4.4.2"
-  checksum: 10c0/4e870d54e8a6c86c8687e057cec4069d2e941446ccab7f40b4d9555fa5872d917d0b6aa73bece7765500a3123f1723bcdba9ae881b679ef120bba9e1a0b0ed70
-  languageName: node
-  linkType: hard
-
 "lodash@npm:^4.17.21":
   version: 4.18.1
   resolution: "lodash@npm:4.18.1"
@@ -8538,13 +8493,6 @@ __metadata:
   version: 3.0.4
   resolution: "markdown-table@npm:3.0.4"
   checksum: 10c0/1257b31827629a54c24a5030a3dac952256c559174c95ce3ef89bebd6bff0cb1444b1fd667b1a1bb53307f83278111505b3e26f0c4e7b731e0060d435d2d930b
-  languageName: node
-  linkType: hard
-
-"mathml-tag-names@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "mathml-tag-names@npm:4.0.0"
-  checksum: 10c0/2e928554c61b5e502ee551a23bb4157b99ffd042578e28fb4038ee67d19ea2b1a79c34a3c2ab1611437f668f6b29436e1c8f6fdc20eaf3c88d511ce5b8954fe8
   languageName: node
   linkType: hard
 
@@ -8828,13 +8776,6 @@ __metadata:
   version: 2.37.2
   resolution: "mdn-data@npm:2.37.2"
   checksum: 10c0/d909477912e0db920d332421997c47b01fe3f6e563cace3919c555ff98c96ba90fb2a989c6992813728dd5cecad27ec8745de9b86960457d42792312834f7621
-  languageName: node
-  linkType: hard
-
-"meow@npm:^14.1.0":
-  version: 14.1.0
-  resolution: "meow@npm:14.1.0"
-  checksum: 10c0/f0ca4bb4fd08e4b9470fcbb7332deb61d72d40d4bda18ffb87c1a98e5014c0b44749ae9f0cab18fa532e26d61cef5d453831f9ae23ac09fa8ea0e0469be73ebc
   languageName: node
   linkType: hard
 
@@ -9353,6 +9294,40 @@ __metadata:
   languageName: node
   linkType: hard
 
+"motion-dom@npm:13.5.1":
+  version: 13.5.1
+  resolution: "motion-dom@npm:13.5.1"
+  dependencies:
+    motion-utils: "npm:13.5.0"
+  checksum: 10c0/f28f63b11b0a2c192885ea58fd7e795641435d316442b1750608f28c8f44c84c16be8c8fce0413ab6b9b8c86f33e2c4c48e895ebf395f89c93e41dc6424e527f
+  languageName: node
+  linkType: hard
+
+"motion-utils@npm:13.5.0":
+  version: 13.5.0
+  resolution: "motion-utils@npm:13.5.0"
+  checksum: 10c0/25182af58dafe8aafd596106529ee3bcf39f1295c2cf1016eded6f8876cfd28c550c368fe2d4167dad0782c5ea106c06c39efaedbbb1be2a7cb325b1a827ed11
+  languageName: node
+  linkType: hard
+
+"motion@npm:^13.0.0":
+  version: 13.5.1
+  resolution: "motion@npm:13.5.1"
+  dependencies:
+    framer-motion: "npm:13.5.1"
+    tslib: "npm:^2.4.0"
+  peerDependencies:
+    react: ^18.0.0 || ^19.0.0
+    react-dom: ^18.0.0 || ^19.0.0
+  peerDependenciesMeta:
+    react:
+      optional: true
+    react-dom:
+      optional: true
+  checksum: 10c0/ad6acdda9013d993ed79a8c38653d008d4b5521657ff055ae7ecedbbb86ea770ad448547b14a47f98f416772ed1e974a9d5913f639bf2d844b4fed324ed56d62
+  languageName: node
+  linkType: hard
+
 "mri@npm:^1.2.0":
   version: 1.2.0
   resolution: "mri@npm:1.2.0"
@@ -9458,13 +9433,6 @@ __metadata:
   bin:
     nopt: bin/nopt.js
   checksum: 10c0/1822eb6f9b020ef6f7a7516d7b64a8036e09666ea55ac40416c36e4b2b343122c3cff0e2f085675f53de1d2db99a2a89a60ccea1d120bcd6a5347bf6ceb4a7fd
-  languageName: node
-  linkType: hard
-
-"normalize-path@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "normalize-path@npm:3.0.0"
-  checksum: 10c0/e008c8142bcc335b5e38cf0d63cfd39d6cf2d97480af9abdbe9a439221fd4d749763bab492a8ee708ce7a194bb00c9da6d0a115018672310850489137b3da046
   languageName: node
   linkType: hard
 
@@ -9983,22 +9951,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-safe-parser@npm:^7.0.1":
-  version: 7.0.1
-  resolution: "postcss-safe-parser@npm:7.0.1"
+"postcss-safe-parser@npm:^7.1.0":
+  version: 7.1.0
+  resolution: "postcss-safe-parser@npm:7.1.0"
   peerDependencies:
     postcss: ^8.4.31
-  checksum: 10c0/6957b10b818bd8d4664ec0e548af967f7549abedfb37f844d389571d36af681340f41f9477b9ccf34bcc7599bdef222d1d72e79c64373001fae77089fba6d965
+  checksum: 10c0/c6ae9cb33883a41d7180f8978e80cc185de20101e54caa431cfacdba55472a46cdccf2a25e09fc08111e4a79dc3f75bda5135571808927ea504e8de792534916
   languageName: node
   linkType: hard
 
-"postcss-selector-parser@npm:^7.1.5":
-  version: 7.1.6
-  resolution: "postcss-selector-parser@npm:7.1.6"
+"postcss-selector-parser@npm:^7.2.1":
+  version: 7.2.1
+  resolution: "postcss-selector-parser@npm:7.2.1"
   dependencies:
-    cssesc: "npm:^3.0.0"
     util-deprecate: "npm:^1.0.2"
-  checksum: 10c0/fc8279859896b96ef25b24d0289b2bfff7bce6647b247aa983939ff872e226663788d1ea57bddf9d1695119c071e5cdcb8b2a364ed4313502efe4b0319879154
+  checksum: 10c0/bb82454497a6d2c8ec302cb53fbdc5c4ca36b8874c5c1b61acc6f9a0d6699135b7de6b1852d8d57c0d3404500e14fa9995595cd5d73b3fcdf48d717c2264784c
   languageName: node
   linkType: hard
 
@@ -10018,7 +9985,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.13, postcss@npm:^8.5.26, postcss@npm:^8.5.28, postcss@npm:^8.5.32":
+"postcss@npm:^8.5.13, postcss@npm:^8.5.28, postcss@npm:^8.5.32, postcss@npm:^8.5.33":
   version: 8.5.33
   resolution: "postcss@npm:8.5.33"
   dependencies:
@@ -10823,24 +10790,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"slash@npm:^5.1.0":
-  version: 5.1.0
-  resolution: "slash@npm:5.1.0"
-  checksum: 10c0/eb48b815caf0bdc390d0519d41b9e0556a14380f6799c72ba35caf03544d501d18befdeeef074bc9c052acf69654bc9e0d79d7f1de0866284137a40805299eb3
-  languageName: node
-  linkType: hard
-
-"slice-ansi@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "slice-ansi@npm:4.0.0"
-  dependencies:
-    ansi-styles: "npm:^4.0.0"
-    astral-regex: "npm:^2.0.0"
-    is-fullwidth-code-point: "npm:^3.0.0"
-  checksum: 10c0/6c25678db1270d4793e0327620f1e0f9f5bea4630123f51e9e399191bc52c87d6e6de53ed33538609e5eacbd1fab769fae00f3705d08d029f02102a540648918
-  languageName: node
-  linkType: hard
-
 "smart-buffer@npm:^4.2.0":
   version: 4.2.0
   resolution: "smart-buffer@npm:4.2.0"
@@ -10937,7 +10886,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"string-width@npm:^4.1.0, string-width@npm:^4.2.0, string-width@npm:^4.2.3":
+"string-width@npm:^4.1.0, string-width@npm:^4.2.0":
   version: 4.2.3
   resolution: "string-width@npm:4.2.3"
   dependencies:
@@ -10956,16 +10905,6 @@ __metadata:
     get-east-asian-width: "npm:^1.0.0"
     strip-ansi: "npm:^7.1.0"
   checksum: 10c0/eb0430dd43f3199c7a46dcbf7a0b34539c76fe3aa62763d0b0655acdcbdf360b3f66f3d58ca25ba0205f42ea3491fa00f09426d3b7d3040e506878fc7664c9b9
-  languageName: node
-  linkType: hard
-
-"string-width@npm:^8.2.2":
-  version: 8.2.2
-  resolution: "string-width@npm:8.2.2"
-  dependencies:
-    get-east-asian-width: "npm:^1.5.0"
-    strip-ansi: "npm:^7.1.2"
-  checksum: 10c0/895624534e4e2f229e880bbc30aa77bdeb758e1a0edce203e0a17b8b4f08b8d3c1156516efc50a35e3efd0052d938a73797692111250ac9f52ee384710a01714
   languageName: node
   linkType: hard
 
@@ -11004,7 +10943,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"strip-ansi@npm:^7.1.0, strip-ansi@npm:^7.1.2":
+"strip-ansi@npm:^7.1.0":
   version: 7.2.0
   resolution: "strip-ansi@npm:7.2.0"
   dependencies:
@@ -11080,72 +11019,39 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint@npm:17.16.0":
-  version: 17.16.0
-  resolution: "stylelint@npm:17.16.0"
+"stylelint@npm:18.1.0":
+  version: 18.1.0
+  resolution: "stylelint@npm:18.1.0"
   dependencies:
-    "@csstools/css-calc": "npm:^3.3.0"
-    "@csstools/css-parser-algorithms": "npm:^4.0.0"
-    "@csstools/css-syntax-patches-for-csstree": "npm:^1.1.9"
-    "@csstools/css-tokenizer": "npm:^4.0.0"
-    "@csstools/media-query-list-parser": "npm:^5.0.0"
-    "@csstools/selector-resolve-nested": "npm:^4.0.1"
-    "@csstools/selector-specificity": "npm:^6.0.0"
-    colord: "npm:^2.10.0"
-    cosmiconfig: "npm:^9.0.2"
-    css-functions-list: "npm:^3.3.3"
+    "@csstools/css-calc": "npm:^3.4.3"
+    "@csstools/css-parser-algorithms": "npm:^4.0.2"
+    "@csstools/css-syntax-patches-for-csstree": "npm:^1.1.16"
+    "@csstools/css-tokenizer": "npm:^4.0.2"
+    "@csstools/media-query-list-parser": "npm:^5.0.2"
+    "@csstools/selector-resolve-nested": "npm:^4.0.2"
+    "@csstools/selector-specificity": "npm:^6.0.1"
+    colord: "npm:^2.13.0"
+    cosmiconfig: "npm:^10.0.1"
     css-tree: "npm:^3.2.1"
-    debug: "npm:^4.4.3"
-    fast-glob: "npm:^3.3.3"
-    fastest-levenshtein: "npm:^1.0.16"
-    file-entry-cache: "npm:^11.1.5"
-    global-modules: "npm:^2.0.0"
-    globby: "npm:^16.2.4"
-    globjoin: "npm:^0.1.4"
-    html-tags: "npm:^5.1.0"
-    ignore: "npm:^7.0.6"
+    ignore: "npm:^7.0.14"
     import-meta-resolve: "npm:^4.2.0"
-    mathml-tag-names: "npm:^4.0.0"
-    meow: "npm:^14.1.0"
-    micromatch: "npm:^4.0.8"
-    normalize-path: "npm:^3.0.0"
-    picocolors: "npm:^1.1.1"
-    postcss: "npm:^8.5.26"
-    postcss-safe-parser: "npm:^7.0.1"
-    postcss-selector-parser: "npm:^7.1.5"
+    picomatch: "npm:^4.0.7"
+    postcss: "npm:^8.5.33"
+    postcss-safe-parser: "npm:^7.1.0"
+    postcss-selector-parser: "npm:^7.2.1"
     postcss-value-parser: "npm:^4.2.0"
-    string-width: "npm:^8.2.2"
-    supports-hyperlinks: "npm:^4.5.0"
-    svg-tags: "npm:^1.0.0"
-    table: "npm:^6.9.0"
-    write-file-atomic: "npm:^7.0.1"
+    tinyglobby: "npm:^0.2.17"
+    write-file-atomic: "npm:^8.0.0"
   bin:
     stylelint: bin/stylelint.mjs
-  checksum: 10c0/68d13ddac44ab77344c9c6204b5981629f9a44829e3a87a63634ece51af0101814eda05ec05273b43967f82e2c9f407a1b455e503a86a63080f88738ac736824
+  checksum: 10c0/ca932128f391952131820580ec42b26c49c011cc56f6243e4447677d910bea9233225b0a48aca1fb3183684ee21d24accbaccd3405d6580b3935d9b1ae670421
   languageName: node
   linkType: hard
 
-"supports-color@npm:10.2.2, supports-color@npm:^10.2.2":
+"supports-color@npm:10.2.2":
   version: 10.2.2
   resolution: "supports-color@npm:10.2.2"
   checksum: 10c0/fb28dd7e0cdf80afb3f2a41df5e068d60c8b4f97f7140de2eaed5b42e075d82a0e980b20a2c0efd2b6d73cfacb55555285d8cc719fa0472220715aefeaa1da7c
-  languageName: node
-  linkType: hard
-
-"supports-hyperlinks@npm:^4.5.0":
-  version: 4.5.0
-  resolution: "supports-hyperlinks@npm:4.5.0"
-  dependencies:
-    has-flag: "npm:^5.0.1"
-    supports-color: "npm:^10.2.2"
-  checksum: 10c0/28082aad8e13209a893b45c5108377572ae2bdf9b6e663930386095b8030240d10cc0316dbaef69b6045d0e6d443944c66e0cd4ea424f34923bded256283e75b
-  languageName: node
-  linkType: hard
-
-"svg-tags@npm:^1.0.0":
-  version: 1.0.0
-  resolution: "svg-tags@npm:1.0.0"
-  checksum: 10c0/5867e29e8f431bf7aecf5a244d1af5725f80a1086187dbc78f26d8433b5e96b8fe9361aeb10d1699ff483b9afec785a10916b9312fe9d734d1a7afd48226c954
   languageName: node
   linkType: hard
 
@@ -11153,19 +11059,6 @@ __metadata:
   version: 12.1.3
   resolution: "swiper@npm:12.1.3"
   checksum: 10c0/c09dc55ebfda6cd9b990108cf1b94c603ed617f9a88ac312c044cf30f1d25c960b68d35ad8f5a2983e4dfecf2ddb480ddefb5bd3d8fa879a713e6df3beafb0c2
-  languageName: node
-  linkType: hard
-
-"table@npm:^6.9.0":
-  version: 6.9.0
-  resolution: "table@npm:6.9.0"
-  dependencies:
-    ajv: "npm:^8.0.1"
-    lodash.truncate: "npm:^4.4.2"
-    slice-ansi: "npm:^4.0.0"
-    string-width: "npm:^4.2.3"
-    strip-ansi: "npm:^6.0.1"
-  checksum: 10c0/35646185712bb65985fbae5975dda46696325844b78735f95faefae83e86df0a265277819a3e67d189de6e858c509b54e66ca3958ffd51bde56ef1118d455bf4
   languageName: node
   linkType: hard
 
@@ -11417,10 +11310,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici-types@npm:>=7.24.0 <7.24.7":
-  version: 7.24.6
-  resolution: "undici-types@npm:7.24.6"
-  checksum: 10c0/d9cd8befb643ac904615c280a095ba4240531f6bb4a5e75a22a7483630ca8d3f1016d2ab6ace6ceda1f63b3a2db2fe037fafe121d6917a0187573aa548ff78ca
+"undici-types@npm:~8.9.0":
+  version: 8.9.0
+  resolution: "undici-types@npm:8.9.0"
+  checksum: 10c0/51c712c20c087368f62c6fc0f2bc49fa76bfe5dec28ff01584bb677ff29b0622569783c02d43e151143808c48c0503f804093bd2c491b10f2a830138034cb451
   languageName: node
   linkType: hard
 
@@ -11428,13 +11321,6 @@ __metadata:
   version: 0.3.0
   resolution: "unicorn-magic@npm:0.3.0"
   checksum: 10c0/0a32a997d6c15f1c2a077a15b1c4ca6f268d574cf5b8975e778bb98e6f8db4ef4e86dfcae4e158cd4c7e38fb4dd383b93b13eefddc7f178dea13d3ac8a603271
-  languageName: node
-  linkType: hard
-
-"unicorn-magic@npm:^0.4.0":
-  version: 0.4.0
-  resolution: "unicorn-magic@npm:0.4.0"
-  checksum: 10c0/cd6eff90967a5528dfa2016bdb5b38b0cd64c8558f9ba04fb5c2c23f3a232a67dfe2bfa4c45af3685d5f1a40dbac6a36d48e053f80f97ae4da1e0f6a55431685
   languageName: node
   linkType: hard
 
@@ -11918,17 +11804,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"which@npm:^1.3.1":
-  version: 1.3.1
-  resolution: "which@npm:1.3.1"
-  dependencies:
-    isexe: "npm:^2.0.0"
-  bin:
-    which: ./bin/which
-  checksum: 10c0/e945a8b6bbf6821aaaef7f6e0c309d4b615ef35699576d5489b4261da9539f70393c6b2ce700ee4321c18f914ebe5644bc4631b15466ffbaad37d83151f6af59
-  languageName: node
-  linkType: hard
-
 "which@npm:^2.0.1":
   version: 2.0.2
   resolution: "which@npm:2.0.2"
@@ -11996,12 +11871,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"write-file-atomic@npm:^7.0.1":
-  version: 7.0.1
-  resolution: "write-file-atomic@npm:7.0.1"
+"write-file-atomic@npm:^8.0.0":
+  version: 8.0.0
+  resolution: "write-file-atomic@npm:8.0.0"
   dependencies:
     signal-exit: "npm:^4.0.1"
-  checksum: 10c0/69cebb64945e22928a24ae7e2a55bf54438c92d6f657c1fa5e96b7c7a50f6c022e7454ab5c259079bb35f60296242f3a21234c79320d64a8ad57675b56a2098d
+  checksum: 10c0/49567002e4747e6f738373bc3cda591948c45b39282b835bf51143b483800f6c2e6259d2c187dbe08951fe5752ddec7751e52a90033eff3e93ad04b64cc091ae
   languageName: node
   linkType: hard
 

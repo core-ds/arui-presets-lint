@@ -12517,7 +12517,6 @@ exports[`статические конфиги > stylelint 1`] = `
       },
     ],
     "declaration-block-no-shorthand-property-overrides": true,
-    "declaration-block-single-line-max-declarations": 2,
     "declaration-no-important": true,
     "declaration-property-value-no-unknown": true,
     "function-calc-no-unspaced-operator": true,
@@ -12989,6 +12988,7 @@ exports[`статические конфиги > stylelint 1`] = `
     ],
     "stylelint-core-vars/use-vars": true,
     "unit-no-unknown": true,
+    "value-no-invalid": true,
   },
 }
 `;

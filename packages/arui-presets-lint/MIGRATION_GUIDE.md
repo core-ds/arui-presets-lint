@@ -4,7 +4,7 @@
 
 ## 1. Обновите Node.js
 
-Локально и в CI используйте Node.js **22.13.0+ в ветке 22** либо **24.0.0+**.
+Локально и в CI используйте Node.js **22.22.2+ в ветке 22**, **24.15.0+ в ветке 24** или **26.0.0+**.
 
 ## 2. Обновите зависимости
 
@@ -86,12 +86,19 @@ yarn add -D arui-presets-lint@latest
 Если проверяете таблицы в Markdown, явно включите `markdown/table-column-count` в блоке для `.md`
 с `language: 'markdown/gfm'`. В `@eslint/markdown` 9 это правило доступно только в GFM.
 
-## 6. Проверьте переопределения Lefthook
+## 6. Обновите настройки Stylelint
+
+Если `stylelint` закреплён отдельно, обновите его до 18.x и проверьте совместимость дополнительных
+плагинов. Удалите переопределения и комментарии `stylelint-disable` для правила
+`declaration-block-single-line-max-declarations`: оно удалено в Stylelint 18.
+Собственные конфиги и команды сверьте с [гайдом Stylelint 18](https://stylelint.io/migration-guide/to-18/).
+
+## 7. Проверьте переопределения Lefthook
 
 Если вы переопределяете или отключаете `pre-push.commands.check-scripts` / `check-styles`,
 отдельно настройте `pre-push.commands.check-format`: проверка Prettier перенесена в неё.
 
-## 7. Проверьте многопоточный запуск ESLint
+## 8. Проверьте многопоточный запуск ESLint
 
 `arui-presets-lint scripts` и команды ESLint в Lefthook запускаются с `--concurrency auto`.
 На больших проектах это ускоряет проверку, на небольших может замедлить — тогда ESLint печатает
@@ -109,7 +116,7 @@ yarn add -D arui-presets-lint@latest
 В Lefthook обычно проверяется меньше 50 файлов, и ESLint сам работает в одном потоке.
 Подробнее — в разделе про CLI в [README](./README.md).
 
-## 8. Исправьте ошибки и проверьте проект
+## 9. Исправьте ошибки и проверьте проект
 
 ```sh
 yarn lint:scripts
