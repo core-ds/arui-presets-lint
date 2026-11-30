@@ -66,6 +66,15 @@ testRule({
         },
         {
             code: `.class {
+                gap: -8px;
+                row-gap: -8px;
+                column-gap: -8px;
+                padding-inline: -8px;
+            }`,
+            description: 'отрицательные gap и padding остаются для проверки грамматики CSS',
+        },
+        {
+            code: `.class {
                 box-shadow: 0 0 8px #B000B5, 0 0 8px #BADA55,
                 0 4px 8px #C0FFEE;
             }`,
@@ -240,7 +249,22 @@ testRule({
                 'margin-right',
                 'margin-top',
                 'margin-bottom',
-            ];
+                'padding-block',
+                'padding-block-start',
+                'padding-block-end',
+                'padding-inline',
+                'padding-inline-start',
+                'padding-inline-end',
+                'margin-block',
+                'margin-block-start',
+                'margin-block-end',
+                'margin-inline',
+                'margin-inline-start',
+                'margin-inline-end',
+                'gap',
+                'row-gap',
+                'column-gap',
+            ].filter((prop) => !value.startsWith('-') || prop.startsWith('margin'));
 
             return {
                 code: `.class {
@@ -304,6 +328,16 @@ testRule({
                   }
               }`,
             description: 'nested rule',
+        },
+        {
+            code: `.class {
+                  gap: 8px 12px;
+                  row-gap: 8px;
+                  column-gap: 12px;
+                  padding-inline: 8px 12px;
+                  margin-block-end: -8px;
+              }`,
+            description: 'числовые зазоры и логические отступы разрешены',
         },
     ],
     reject: [],

@@ -352,6 +352,22 @@ it('сохраняет поддержку миксинов PostCSS, переме
     expect(checked.results[0].warnings).toEqual([]);
 });
 
+it.each(['gap', 'row-gap', 'column-gap', 'padding-inline'])(
+    'сохраняет ошибку отрицательного %s при автофиксе',
+    async (prop) => {
+        const code = `.grid { ${prop}: -8px; }`;
+        const checked = await stylelint.lint({ code, config, fix: true });
+
+        expect(checked.code).toBe(code);
+        expect(checked.results[0].warnings).toEqual([
+            expect.objectContaining({
+                rule: 'declaration-property-value-no-unknown',
+                severity: 'error',
+            }),
+        ]);
+    },
+);
+
 it('stylelint пресет предупреждает о старых токенах и исправляет однозначные замены', async () => {
     const code = `.token { background: var(--color-light-bg-primary) var(--color-dark-indigo-10-flat); }`;
     const checked = await stylelint.lint({ code, config });
