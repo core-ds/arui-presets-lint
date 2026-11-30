@@ -619,8 +619,8 @@ testRule({
                 color: var(--color-light-text-primary);
             }`,
             fixed: `.class {
-                @mixin headline_xlarge;
                 background-color: var(--color-light-bg-primary);
+                @mixin headline_xlarge;
                 background: var(--color-light-bg-primary);
                 color: var(--color-light-text-primary);
             }`,
@@ -652,6 +652,58 @@ testRule({
             }`,
             description: 'typography',
             message: messages[RULE_USE_MIXINS].expected([{ name: 'paragraph_primary_small' }]),
+            line: 2,
+        },
+        {
+            code: `.title {
+                font-size: 48px;
+                line-height: 64px;
+                font-weight: 500;
+                @media (width <= 600px) {
+                    font-size: 36px;
+                }
+            }`,
+            fixed: `.title {
+                @mixin headline_xlarge;
+                @media (width <= 600px) {
+                    font-size: 36px;
+                }
+            }`,
+            description: 'автофикс сохраняет размер шрифта во вложенном @media',
+            message: messages[RULE_USE_MIXINS].expected([{ name: 'headline_xlarge' }]),
+            line: 2,
+        },
+        {
+            code: `.title {
+                @media (width <= 600px) {
+                    font-size: 36px;
+                }
+                font-size: 48px;
+                line-height: 64px;
+                font-weight: 500;
+            }`,
+            fixed: `.title {
+                @media (width <= 600px) {
+                    font-size: 36px;
+                }
+                @mixin headline_xlarge;
+            }`,
+            description: 'автофикс сохраняет положение миксина после вложенного @media',
+            message: messages[RULE_USE_MIXINS].expected([{ name: 'headline_xlarge' }]),
+            line: 5,
+        },
+        {
+            code: `.title {
+                font-size: 48px;
+                @media (width <= 600px) {
+                    font-size: 36px;
+                }
+                line-height: 64px;
+                font-weight: 500;
+            }`,
+            unfixable: true,
+            description: 'автофикс пропускает декларации, разделенные вложенным @media',
+            message: messages[RULE_USE_MIXINS].expected([{ name: 'headline_xlarge' }]),
             line: 2,
         },
         {
