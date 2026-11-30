@@ -36,16 +36,16 @@
         "postcss-value-parser": "^4.2.0"
     },
     "devDependencies": {
-        "@alfalab/core-components-vars": "11.6.0",
-        "@vitest/coverage-istanbul": "5.1.1",
+        "@alfalab/core-components-vars": "11.6.1",
+        "@vitest/coverage-istanbul": "5.1.2",
         "concurrently": "10.0.7",
         "jest-preset-stylelint": "^10.0.0",
         "rimraf": "6.1.4",
         "stylelint": "18.1.0",
         "tsx": "4.23.15",
         "typescript": "6.0.3",
-        "vite": "8.3.8",
-        "vitest": "5.1.1"
+        "vite": "8.4.0",
+        "vitest": "5.1.2"
     },
     "peerDependencies": {
         "stylelint": "^17.0.0 || ^18.0.0"

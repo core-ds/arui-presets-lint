@@ -205,6 +205,12 @@ exports[`итоговый резолв конфига eslint > docs/guide.md > r
   "markdown/require-alt-text": [
     1,
   ],
+  "markdown/table-column-count": [
+    1,
+    {
+      "checkMissingCells": false,
+    },
+  ],
 }
 `;
 
@@ -1692,7 +1698,7 @@ exports[`итоговый резолв конфига eslint > scripts/build.mjs
     2,
   ],
   "unicorn/no-async-promise-finally": [
-    2,
+    0,
   ],
   "unicorn/no-await-expression-member": [
     0,
@@ -5113,7 +5119,7 @@ exports[`итоговый резолв конфига eslint > src/components/so
     2,
   ],
   "unicorn/no-async-promise-finally": [
-    2,
+    0,
   ],
   "unicorn/no-await-expression-member": [
     0,
@@ -8098,7 +8104,7 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
     2,
   ],
   "unicorn/no-async-promise-finally": [
-    2,
+    0,
   ],
   "unicorn/no-await-expression-member": [
     0,
@@ -11111,7 +11117,7 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
     2,
   ],
   "unicorn/no-async-promise-finally": [
-    2,
+    0,
   ],
   "unicorn/no-await-expression-member": [
     0,

@@ -1,10 +1,43 @@
-import { type Linter } from 'eslint';
-import reactDOMPlugin from 'eslint-plugin-react-dom';
+import { type ESLint, type Linter, type Rule } from 'eslint';
+import reactDOMBasePlugin from 'eslint-plugin-react-dom';
 import reactJSXPlugin from 'eslint-plugin-react-jsx';
 import reactPlugin from 'eslint-plugin-react-x';
 import reactYouMightNotNeedAnEffectPlugin from 'eslint-plugin-react-you-might-not-need-an-effect';
 
 import { REACT_SCRIPTS_SCOPE } from '../constants.js';
+
+// Оставляет у правила только сообщения, без автофикса
+function withoutFix(rule: Rule.RuleModule): Rule.RuleModule {
+    return {
+        ...rule,
+        meta: { ...rule.meta, fixable: undefined },
+        create: (context) =>
+            rule.create(
+                Object.create(context, {
+                    report: {
+                        value: (descriptor: Rule.ReportDescriptor) => {
+                            context.report({ ...descriptor, fix: null });
+                        },
+                    },
+                }) as Rule.RuleContext,
+            ),
+    };
+}
+
+const reactDOMRules = reactDOMBasePlugin.rules as Record<string, Rule.RuleModule>;
+
+// Автофикс no-render/no-hydrate заменяет каждый вызов отдельным createRoot/hydrateRoot:
+// несколько ReactDOM.render в один контейнер превращаются в несколько корней.
+// Этот же объект регистрируется глобально в eslint/index.ts: ESLint запрещает разные
+// объекты плагина под одним именем.
+export const reactDOMPlugin: ESLint.Plugin = {
+    ...reactDOMBasePlugin,
+    rules: {
+        ...reactDOMRules,
+        'no-render': withoutFix(reactDOMRules['no-render']),
+        'no-hydrate': withoutFix(reactDOMRules['no-hydrate']),
+    },
+};
 
 export const reactConfig: Linter.Config = {
     name: 'arui-presets-lint/react',

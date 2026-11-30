@@ -4,9 +4,12 @@
 
 - ESLint и Execa обновлены до 10.
 - Stylelint обновлён до 18. Удалено ограничение числа деклараций в однострочном блоке.
+- В Stylelint-пресете включено правило `value-no-invalid`.
 - eslint-plugin-unicorn обновлён до 80.
+- Отключено правило `unicorn/prefer-ternary`.
 - Secretlint обновлён до 14, рекомендуемые правила встроены.
-- `@eslint/markdown` обновлён до 9. Проверка числа столбцов в таблицах доступна в режиме GFM.
+- `@eslint/markdown` обновлён до 9.
+- Markdown проверяется в режиме GFM.
 - React и Hooks переведены на `eslint-plugin-react-x`.
 - `eslint-plugin-jsx-a11y` заменён на `eslint-plugin-jsx-a11y-x`.
 - В CLI и Lefthook включён многопоточный запуск ESLint.

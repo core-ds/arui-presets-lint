@@ -50,8 +50,20 @@ yarn add -D arui-presets-lint@latest
 
 Остальные `react/*` замените по [таблице миграции React](https://eslint-react.xyz/docs/migrating-from-eslint-plugin-react).
 Удалите переопределения и комментарии отключения правил без аналога, включая
-`react/jsx-uses-react`, `react/jsx-uses-vars`, `react/jsx-no-undef`, `jsx-a11y/accessible-emoji`,
+`react/jsx-uses-react`, `react/jsx-uses-vars`, `react/jsx-no-undef`, `react/jsx-no-duplicate-props`,
+`react/no-string-refs`, `react/button-has-type`, `jsx-a11y/accessible-emoji`,
 `jsx-a11y/label-has-for` и `jsx-a11y/no-onchange`.
+
+Пресет больше не проверяет дублирующиеся пропсы, строковые `ref` и значение `type` у `<button>`:
+`react-dom/no-missing-button-type` требует только наличия атрибута. В TSX эти ошибки находит
+TypeScript, а в `.jsx` они больше не ловятся. `<button type="reset">` больше не запрещён.
+
+`react-dom/no-render` и `react-dom/no-hydrate` не исправляются автоматически. Заменяя
+`ReactDOM.render` вручную, создавайте для контейнера один `createRoot` и вызывайте `render` у него.
+
+`react-dom/no-unsafe-target-blank` проверяет только ссылки со статически известным внешним адресом.
+Для `<a href={url} target="_blank">` прежняя проверка `enforceDynamicLinks: 'always'` больше
+не выполняется: сохраняйте `rel="noreferrer"` у таких ссылок сами.
 
 Удалите переопределения и комментарии отключения правил без аналога:
 
@@ -83,14 +95,18 @@ yarn add -D arui-presets-lint@latest
 файлу конфиг. Явно подключите в нём общий пресет и общие игноры. Если скрипт должен использовать
 один конкретный конфиг, передайте его через `--config`.
 
-Если проверяете таблицы в Markdown, явно включите `markdown/table-column-count` в блоке для `.md`
-с `language: 'markdown/gfm'`. В `@eslint/markdown` 9 это правило доступно только в GFM.
+Markdown теперь разбирается как GFM, а не CommonMark: таблицы, зачёркивание и автоссылки
+понимаются так же, как на GitHub. Если в проекте для `.md` переопределён `language`, уберите
+переопределение или укажите `markdown/gfm`: в CommonMark правило `markdown/table-column-count`
+из `@eslint/markdown` 9 не работает.
 
 ## 6. Обновите настройки Stylelint
 
 Если `stylelint` закреплён отдельно, обновите его до 18.x и проверьте совместимость дополнительных
 плагинов. Удалите переопределения и комментарии `stylelint-disable` для правила
 `declaration-block-single-line-max-declarations`: оно удалено в Stylelint 18.
+Пресет включает новое правило `value-no-invalid`: оно сообщает о некорректных значениях,
+например о смешении единиц в `calc(1px + 2)`.
 Собственные конфиги и команды сверьте с [гайдом Stylelint 18](https://stylelint.io/migration-guide/to-18/).
 
 ## 7. Проверьте переопределения Lefthook
@@ -120,8 +136,9 @@ yarn add -D arui-presets-lint@latest
 
 ```sh
 yarn lint:scripts
+yarn lint:styles
 ```
 
-Исправьте новые сообщения ESLint и Unicorn. При необходимости автофикса запустите
-`yarn lint:scripts --fix` и проверьте изменения, в том числе совместимость предлагаемых API
+Исправьте новые сообщения ESLint, Unicorn и Stylelint. При необходимости автофикса запустите
+`yarn lint:scripts --fix` или `yarn lint:styles --fix` и проверьте изменения, в том числе совместимость предлагаемых API
 с целевыми браузерами и Node.js проекта. Затем запустите полный линт и тесты проекта.

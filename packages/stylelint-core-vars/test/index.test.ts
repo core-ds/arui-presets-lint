@@ -187,6 +187,23 @@ testRule({
             line: 2,
         },
         {
+            code: `.class {\n    padding:\n        8px\n        /* stylelint-disable-next-line stylelint-core-vars/use-vars */\n        16px;\n}`,
+            fixed: `.class {\n    padding:\n        var(--gap-8)\n        /* stylelint-disable-next-line stylelint-core-vars/use-vars */\n        16px;\n}`,
+            description: 'multiline value with disable comment',
+            message: messages[RULE_USE_VARS].expected(['--gap-8'], '8px'),
+            line: 3,
+        },
+        {
+            code: `.class {\n    box-shadow: 0 0 4px rgba(11, 31, 53, 0.02), /* c */ 0 2px 4px rgba(11, 31, 53, 0.04);\n}`,
+            unfixable: true,
+            description: 'comment inside matched value',
+            message: messages[RULE_USE_VARS].expected(
+                ['--shadow-xs'],
+                '0 0 4px rgba(11, 31, 53, 0.02), 0 2px 4px rgba(11, 31, 53, 0.04)',
+            ),
+            line: 2,
+        },
+        {
             code: `.class {\n    color: #0b1f35;\n}`,
             fixed: `.class {\n    color: var(--color-light-text-primary);\n}`,
             description: 'hardcode single color',

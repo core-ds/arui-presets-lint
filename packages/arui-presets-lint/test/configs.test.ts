@@ -1,4 +1,5 @@
-import { ESLint, type Linter } from 'eslint';
+import { ESLint } from 'eslint';
+import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it, onTestFinished, vi } from 'vitest';
@@ -38,7 +39,7 @@ const expectToMatchSnapshot = (value: unknown, name?: string) => {
 
 const packageRoot = path.resolve(import.meta.dirname, '..');
 
-const sortByKey = (target: Partial<Linter.RulesRecord>) =>
+const sortByKey = (target: NonNullable<ESLint.CalculatedConfig['rules']>) =>
     Object.fromEntries(
         Object.entries(target).toSorted(([first], [second]) => (first > second ? 1 : -1)),
     );
@@ -61,14 +62,12 @@ describe('итоговый резолв конфига eslint', () => {
     ];
 
     it.each(scopeFiles)('%s', async (file) => {
-        const config = (await eslint.calculateConfigForFile(
-            path.join(packageRoot, file),
-        )) as Linter.Config;
+        const config = await eslint.calculateConfigForFile(path.join(packageRoot, file));
+
+        assert.ok(config, `Конфиг не найден для ${file}`);
 
         expectToMatchSnapshot(
-            Object.keys(config.plugins ?? {}).toSorted((first, second) =>
-                first.localeCompare(second),
-            ),
+            Object.keys(config.plugins).toSorted((first, second) => first.localeCompare(second)),
             'plugins',
         );
         expectToMatchSnapshot(sortByKey(config.rules ?? {}), 'rules');
@@ -182,7 +181,7 @@ describe('подключение публичных ESLint-конфигов', ()
 });
 
 describe('React и доступность в итоговом пресете', () => {
-    const eslint = new ESLint({
+    const options: ESLint.Options = {
         cwd: packageRoot,
         overrideConfigFile: true,
         overrideConfig: defineConfig(eslintConfig, {
@@ -190,7 +189,8 @@ describe('React и доступность в итоговом пресете', (
             languageOptions: { parserOptions: { projectService: false } },
         }),
         ruleFilter: ({ ruleId }) => /^(react-(x|dom|jsx)|jsx-a11y-x)\//u.test(ruleId),
-    });
+    };
+    const eslint = new ESLint(options);
 
     // .jsx и .tsx разбирают разные парсеры: правила должны подключаться к обоим скоупам
     const scopeFiles = ['test/js-input.jsx', 'test/ts-input.tsx'];
@@ -252,6 +252,22 @@ describe('React и доступность в итоговом пресете', (
         expect(await lintRuleIds('export const A = () => <Unmapped role="img" />;')).not.toContain(
             rule,
         );
+    });
+
+    it('сообщает о ReactDOM.render и ReactDOM.hydrate без автофикса', async () => {
+        // Автофикс превращал несколько render в один контейнер в несколько createRoot
+        const [result] = await new ESLint({ ...options, fix: true }).lintText(
+            `import ReactDOM from 'react-dom';
+            ReactDOM.render(<App />, container);
+            ReactDOM.hydrate(<App />, container);`,
+            { filePath: 'test/js-input.jsx' },
+        );
+
+        expect(result.output).toBeUndefined();
+        expect(result.messages.map(({ ruleId }) => ruleId)).toEqual([
+            'react-dom/no-render',
+            'react-dom/no-hydrate',
+        ]);
     });
 });
 

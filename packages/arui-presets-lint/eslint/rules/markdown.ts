@@ -7,12 +7,12 @@ export const markdownConfig: Linter.Config = {
     name: 'arui-presets-lint/markdown',
     files: [MARKDOWN_SCOPE],
     // CHANGELOG.md обычно генерируется автоматически (например, changesets/lerna)
-    // и не соответствует строгим правилам CommonMark
+    // и не соответствует строгим правилам Markdown
     ignores: ['**/CHANGELOG.md'],
     plugins: {
         markdown: markdownPlugin,
     },
-    language: 'markdown/commonmark',
+    language: 'markdown/gfm',
     rules: {
         // Требует указывать язык для блоков кода с тройными бэктиками
         // https://github.com/eslint/markdown/blob/main/docs/rules/fenced-code-language.md
@@ -77,5 +77,9 @@ export const markdownConfig: Linter.Config = {
         // Требует alt-текст для изображений
         // https://github.com/eslint/markdown/blob/main/docs/rules/require-alt-text.md
         'markdown/require-alt-text': 'warn',
+
+        // Количество ячеек в строке таблицы должно совпадать с количеством колонок в заголовке
+        // https://github.com/eslint/markdown/blob/main/docs/rules/table-column-count.md
+        'markdown/table-column-count': 'warn',
     },
 };

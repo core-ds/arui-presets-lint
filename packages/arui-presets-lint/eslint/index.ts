@@ -8,7 +8,6 @@ import deMorgan from 'eslint-plugin-de-morgan';
 import { importX } from 'eslint-plugin-import-x';
 import jsxA11yPlugin from 'eslint-plugin-jsx-a11y-x';
 import nodePlugin from 'eslint-plugin-n';
-import reactDOMPlugin from 'eslint-plugin-react-dom';
 import reactJSXPlugin from 'eslint-plugin-react-jsx';
 import reactPlugin from 'eslint-plugin-react-x';
 import simpleImportSortPlugin from 'eslint-plugin-simple-import-sort';
@@ -17,6 +16,7 @@ import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
 import { disableCommentsConfig, disableCommentsPlugin } from './plugins/index.js';
+import { reactDOMPlugin } from './rules/react.js';
 import { defineConfig, globalIgnores } from './config.js';
 import { GLOBAL_SCRIPTS_SCOPE } from './constants.js';
 import {

@@ -10,6 +10,7 @@ import {
     type MixinPropsMap,
     type SubstitutionResult,
     toOneLine,
+    toOneLineWithPositions,
     VARS_AVAILABLE,
 } from './utils.js';
 
@@ -93,6 +94,10 @@ const applyFixes = (decl: Declaration, value: string, fixes: SubstitutionResult[
     }
 };
 
+// PostCSS хранит комментарии между частями значения отдельно от decl.value.
+const getRawValue = (decl: Declaration): string =>
+    decl.raws.value?.value === decl.value ? decl.raws.value.raw : decl.value;
+
 const checkVars = (
     decl: Declaration,
     result: stylelint.PostcssResult,
@@ -102,7 +107,8 @@ const checkVars = (
     const { prop, raws } = decl;
 
     const reportFixable = ruleName === RULE_USE_VARS;
-    const originalValue = toOneLine(decl.value);
+    const rawValue = getRawValue(decl);
+    const { value: originalValue, positions } = toOneLineWithPositions(rawValue);
     const fixes: SubstitutionResult[] = [];
     let value = originalValue;
     let substitution: SubstitutionResult | undefined;
@@ -118,8 +124,15 @@ const checkVars = (
         );
 
         if (substitution.fixable === reportFixable) {
-            const index = originalValueIndex + prop.length + (raws.between?.length ?? 0);
-            const originalSubstitution = { ...substitution, index: originalValueIndex };
+            // Границы совпадения в исходном значении - с переносами строк и комментариями
+            const start = positions[originalValueIndex];
+            const end = positions[originalValueIndex + substitution.value.length - 1] + 1;
+            const index = start + prop.length + (raws.between?.length ?? 0);
+            const rawSubstitution = {
+                ...substitution,
+                index: start,
+                value: rawValue.slice(start, end),
+            };
 
             stylelint.utils.report({
                 result,
@@ -127,12 +140,14 @@ const checkVars = (
                 message: messages[ruleName].expected(substitution.variables, substitution.value),
                 node: decl,
                 index,
-                endIndex: index + substitution.value.length,
-                fix: substitution.fixable
-                    ? () => {
-                          fixes.push(originalSubstitution);
-                      }
-                    : undefined,
+                endIndex: index + rawSubstitution.value.length,
+                // Не исправляем совпадение с комментарием внутри: замена удалила бы комментарий
+                fix:
+                    substitution.fixable && !rawSubstitution.value.includes('/*')
+                        ? () => {
+                              fixes.push(rawSubstitution);
+                          }
+                        : undefined,
             });
         }
 
@@ -142,12 +157,11 @@ const checkVars = (
         });
     }
 
-    applyFixes(decl, originalValue, fixes);
+    applyFixes(decl, rawValue, fixes);
 };
 
 const checkOldVars = (decl: Declaration, result: stylelint.PostcssResult): void => {
-    // PostCSS хранит комментарии между частями значения отдельно от decl.value.
-    const value = decl.raws.value?.value === decl.value ? decl.raws.value.raw : decl.value;
+    const value = getRawValue(decl);
     const fixes: SubstitutionResult[] = [];
     for (const substitution of findOldVars(value, decl.prop)) {
         const index = substitution.index + decl.prop.length + (decl.raws.between?.length ?? 0);
