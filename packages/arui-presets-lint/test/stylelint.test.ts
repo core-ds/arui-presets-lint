@@ -7,6 +7,29 @@ import config from '../stylelint/index.js';
 
 const formatCss = (code: string) => prettier.format(code, { ...prettierConfig, parser: 'css' });
 
+it.each([
+    {
+        rule: 'media-feature-name-no-unknown',
+        invalid: '@media (min-widht: 600px) { .button { display: block; } }',
+        valid: '@media (min-width: 600px) { .button { display: block; } }',
+    },
+    {
+        rule: 'no-invalid-position-at-import-rule',
+        invalid: `.button { display: block; }\n@import './base.css';`,
+        valid: `@layer base;\n@import './base.css' layer(base);\n\n.button { display: block; }`,
+    },
+])('проверяет $rule в CSS', async ({ rule, invalid, valid }) => {
+    const checked = await stylelint.lint({ code: await formatCss(invalid), config });
+
+    expect(checked.results[0].warnings).toEqual([
+        expect.objectContaining({ rule, severity: 'error' }),
+    ]);
+
+    const accepted = await stylelint.lint({ code: await formatCss(valid), config });
+
+    expect(accepted.results[0].warnings).toEqual([]);
+});
+
 it('требует согласованный порядок всех групп, начиная с composes в CSS Modules', async () => {
     const code = await formatCss(`.block {
         --z-value: 1;

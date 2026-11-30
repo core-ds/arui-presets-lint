@@ -96,6 +96,10 @@ export default {
         // https://stylelint.io/user-guide/rules/length-zero-no-unit
         'length-zero-no-unit': true,
 
+        // Запрещает неизвестные имена медиа-характеристик
+        // https://stylelint.io/user-guide/rules/media-feature-name-no-unknown
+        'media-feature-name-no-unknown': true,
+
         // Запрещает пустые исходники
         // https://stylelint.io/user-guide/rules/no-empty-source
         'no-empty-source': true,
@@ -103,6 +107,10 @@ export default {
         // Запрещает невалидные двойные слэш-комментарии
         // https://stylelint.io/user-guide/rules/no-invalid-double-slash-comments
         'no-invalid-double-slash-comments': true,
+
+        // Проверяет порядок @import и других правил CSS
+        // https://stylelint.io/user-guide/rules/no-invalid-position-at-import-rule
+        'no-invalid-position-at-import-rule': true,
 
         // Запрещает неизвестные css свойства
         // https://stylelint.io/user-guide/rules/property-no-unknown
