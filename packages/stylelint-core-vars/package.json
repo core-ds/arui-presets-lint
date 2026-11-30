@@ -37,13 +37,14 @@
     },
     "devDependencies": {
         "@alfalab/core-components-vars": "11.6.1",
+        "@typescript/native": "npm:typescript@7.0.2",
         "@vitest/coverage-istanbul": "5.1.2",
         "concurrently": "10.1.0",
         "jest-preset-stylelint": "^10.0.0",
         "rimraf": "6.1.4",
         "stylelint": "18.2.0",
         "tsx": "4.23.15",
-        "typescript": "6.0.3",
+        "typescript": "npm:@typescript/typescript6@6.0.2",
         "vite": "8.4.1",
         "vitest": "5.1.2"
     },

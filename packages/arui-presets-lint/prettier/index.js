@@ -4,7 +4,7 @@
  * Описание опций тут:
  * https://prettier.io/docs/options
  *
- * @type {PrettierConfig}
+ * @satisfies {PrettierConfig}
  */
 export default {
     // https://www.npmjs.com/package/@prettier/plugin-oxc
