@@ -2337,11 +2337,12 @@ __metadata:
   resolution: "@alfalab/stylelint-core-vars@workspace:packages/stylelint-core-vars"
   dependencies:
     "@alfalab/core-components-vars": "npm:7.0.0"
+    "@csstools/css-tokenizer": "npm:^4.0.0"
     "@manypkg/get-packages": "npm:^3.1.0"
     "@vitest/coverage-istanbul": "npm:5.0.5"
+    fastest-levenshtein: "npm:^1.0.16"
     jest-preset-stylelint: "npm:^9.0.0"
     postcss: "npm:^8.5.13"
-    postcss-value-parser: "npm:^4.2.0"
     rimraf: "npm:6.1.3"
     stylelint: "npm:17.16.0"
     tsx: "npm:4.23.15"

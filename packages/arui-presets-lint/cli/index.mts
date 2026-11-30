@@ -11,7 +11,7 @@ const prettierParams =
 const cacheFolder = './node_modules/.cache';
 
 const commandsMap = {
-    styles: `stylelint "**/*.css" --allow-empty-input --ignore-path .gitignore --ignore-path .stylelintignore --cache --cache-location="${cacheFolder}/stylelint/.stylelintcache"`,
+    styles: 'stylelint "**/*.css" --allow-empty-input --ignore-path .gitignore --ignore-path .stylelintignore',
     scripts: 'eslint .',
     format: `prettier --experimental-cli --write ${prettierParams}`,
     'format:check': `prettier --experimental-cli --check ${prettierParams}`,

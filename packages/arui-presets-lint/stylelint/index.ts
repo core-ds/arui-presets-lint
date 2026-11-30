@@ -186,6 +186,10 @@ export default {
         // https://github.com/core-ds/arui-presets-lint/tree/master/packages/stylelint-core-vars
         'stylelint-core-vars/do-not-use-old-vars': [true, { severity: 'warning' }],
 
+        // Предупреждает о неизвестных токенах дизайн-системы и подсказывает замену
+        // https://github.com/core-ds/arui-presets-lint/tree/master/packages/stylelint-core-vars#проверка-имен-токенов
+        'stylelint-core-vars/no-unknown-tokens': [true, { severity: 'warning' }],
+
         // Требует пустую строку перед правилами
         // https://stylelint.io/user-guide/rules/rule-empty-line-before
         'rule-empty-line-before': [

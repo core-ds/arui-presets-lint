@@ -10,7 +10,7 @@ pre-commit:
             stage_fixed: true
         check-styles:
             glob: '*.{css}'
-            run: npx --no-install prettier --write {staged_files} --cache && npx --no-install stylelint {staged_files} --allow-empty-input --cache --cache-location="./node_modules/.cache/stylelint/.stylelintcache"
+            run: npx --no-install prettier --write {staged_files} --cache && npx --no-install stylelint {staged_files} --allow-empty-input
             stage_fixed: true
         check-md:
             glob: '*.{md}'
@@ -25,7 +25,7 @@ pre-push:
             run: npx --no-install prettier --check {push_files} --cache && npx --no-install eslint {push_files} --no-warn-ignored
         check-styles:
             glob: '*.{css}'
-            run: npx --no-install prettier --check {push_files} --cache && npx --no-install stylelint {push_files} --allow-empty-input --cache --cache-location="./node_modules/.cache/stylelint/.stylelintcache"
+            run: npx --no-install prettier --check {push_files} --cache && npx --no-install stylelint {push_files} --allow-empty-input
         check-md:
             glob: '*.{md}'
             run: npx --no-install eslint {push_files} --no-warn-ignored

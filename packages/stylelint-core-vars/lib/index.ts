@@ -1,6 +1,7 @@
 import { type Declaration, type Root, type Rule as PostcssRule } from 'postcss';
 import stylelint from 'stylelint';
 
+import noUnknownTokens from './no-unknown-tokens.js';
 import {
     colorsSet,
     findOldVars,
@@ -296,6 +297,7 @@ const makeRule = <P, S>(
     });
 
 export default [
+    noUnknownTokens,
     stylelint.createPlugin(
         RULE_USE_VARS,
         makeRule<boolean, { allowNumericValues?: boolean } | undefined>(

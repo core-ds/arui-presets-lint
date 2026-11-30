@@ -3,15 +3,17 @@ import fs from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
 import postcss from 'postcss';
-import valueParser from 'postcss-value-parser';
 
+import { collectCustomProperties, findVarReferences } from './css-variables.js';
 import oldNewMap from './old-new-map.js';
 
 const require = createRequire(import.meta.url);
 const { packages } = getPackagesSync(process.cwd());
 const CORE_COMPONENTS_PACKAGE = '@alfalab/core-components';
 const CORE_COMPONENTS_VARS_PACKAGE = '@alfalab/core-components-vars';
+const CORE_COMPONENTS_THEMES_PACKAGE = '@alfalab/core-components-themes';
 const TYPOGRAPHY_PROPS = ['font-size', 'line-height', 'font-weight'];
+const designTokenNamesBySource = new Map<string, ReadonlySet<string>>();
 
 export type VarsMap = Record<string, string[]>;
 export type MixinPropsMap = Record<string, string>;
@@ -123,13 +125,15 @@ function resolveVarsFile(file: string): string {
     return filepath;
 }
 
+function parseCssFile(filepath: string): postcss.Root {
+    return postcss.parse(fs.readFileSync(filepath, 'utf8'), { from: filepath });
+}
+
 function loadVars(file: string): VarsMap {
     const result: VarsMap = {};
 
     if (isCoreComponentsMonorepo() || isVarsPackagedInstalled()) {
-        const filepath = resolveVarsFile(file);
-        const content = fs.readFileSync(filepath, { encoding: 'utf8' });
-        const root = postcss.parse(content, { from: filepath });
+        const root = parseCssFile(resolveVarsFile(file));
 
         root.walkDecls((decl) => {
             (result[toOneLine(decl.value)] ||= []).push(decl.prop);
@@ -141,13 +145,60 @@ function loadVars(file: string): VarsMap {
     return result;
 }
 
+function resolveOptionalFile(
+    resolver: ReturnType<typeof createRequire>,
+    request: string,
+): string | undefined {
+    try {
+        return resolver.resolve(request);
+    } catch {
+        return undefined;
+    }
+}
+
+export function loadDesignTokenNames(file: string | undefined): ReadonlySet<string> | undefined {
+    const projectRequire = createRequire(path.resolve(file ?? 'package.json'));
+    const varsFile = isCoreComponentsMonorepo()
+        ? resolveVarsFile('gaps.css')
+        : (resolveOptionalFile(projectRequire, `${CORE_COMPONENTS_VARS_PACKAGE}/gaps.css`) ??
+          resolveOptionalFile(projectRequire, `${CORE_COMPONENTS_PACKAGE}/vars/gaps.css`));
+    const themesFile = resolveOptionalFile(
+        projectRequire,
+        `${CORE_COMPONENTS_THEMES_PACKAGE}/package.json`,
+    );
+    const directories = [varsFile, themesFile].flatMap((source) =>
+        source ? [path.dirname(source)] : [],
+    );
+
+    if (!directories.length) {
+        return undefined;
+    }
+
+    const key = directories.join('\0');
+    const cachedNames = designTokenNamesBySource.get(key);
+    if (cachedNames) {
+        return cachedNames;
+    }
+
+    const names = new Set<string>();
+    // В соседних CSS-файлах объявлены дополнительные наборы и темы токенов.
+    for (const directory of directories) {
+        for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+            if (path.extname(entry.name) === '.css' && (entry.isFile() || entry.isSymbolicLink())) {
+                collectCustomProperties(parseCssFile(path.join(directory, entry.name)), names);
+            }
+        }
+    }
+
+    designTokenNamesBySource.set(key, names);
+    return names;
+}
+
 function loadMixins(file: string): Record<string, MixinPropsMap> {
     const result: Record<string, MixinPropsMap> = {};
 
     if (isCoreComponentsMonorepo() || isVarsPackagedInstalled()) {
-        const filepath = resolveVarsFile(file);
-        const content = fs.readFileSync(filepath, { encoding: 'utf8' });
-        const root = postcss.parse(content, { from: filepath });
+        const root = parseCssFile(resolveVarsFile(file));
 
         root.walkAtRules('define-mixin', (atRule) => {
             const params = atRule.params.split(/\s/);
@@ -272,23 +323,11 @@ export function findOldVars(cssValue: string, prop: string): SubstitutionResult[
     const substitutions: SubstitutionResult[] = [];
     const variants = getColorVariants(prop);
 
-    valueParser(cssValue).walk((node) => {
-        if (node.type !== 'function' || node.value !== 'var') {
-            return;
-        }
-
-        const token = node.nodes.find(
-            (child) => child.type !== 'space' && child.type !== 'comment',
-        );
-
-        if (token?.type !== 'word' || !token.value.startsWith('--')) {
-            return;
-        }
-
-        const replacements = oldNewMap[token.value];
+    for (const token of findVarReferences(cssValue, { matchCase: true })) {
+        const replacements = oldNewMap[token.raw];
 
         if (!replacements) {
-            return;
+            continue;
         }
 
         const chosen = replacements.filter((replacement) =>
@@ -298,12 +337,12 @@ export function findOldVars(cssValue: string, prop: string): SubstitutionResult[
 
         substitutions.push({
             index: token.sourceIndex,
-            value: token.value,
+            value: token.raw,
             variables,
-            fixedValue: variables[0] ?? token.value,
+            fixedValue: variables[0] ?? token.raw,
             fixable: chosen.length === 1,
         });
-    });
+    }
 
     return substitutions;
 }

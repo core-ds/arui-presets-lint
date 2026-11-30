@@ -31,9 +31,10 @@
         "format:check": "tsx ../arui-presets-lint/cli/index.mts format:check"
     },
     "dependencies": {
+        "@csstools/css-tokenizer": "^4.0.0",
         "@manypkg/get-packages": "^3.1.0",
-        "postcss": "^8.5.13",
-        "postcss-value-parser": "^4.2.0"
+        "fastest-levenshtein": "^1.0.16",
+        "postcss": "^8.5.13"
     },
     "devDependencies": {
         "@alfalab/core-components-vars": "7.0.0",

@@ -12,16 +12,16 @@ it('требует согласованный порядок всех групп
         --z-value: 1;
         --a-value: 2;
         cursor: pointer;
-        padding: var(--gap-16);
+        padding: var(--gap-m);
         background-color: var(--color-light-bg-primary);
         display: flex;
         color: var(--color-light-text-primary);
         transition: opacity 0.2s;
         width: 100%;
         top: 0;
-        gap: var(--gap-8);
+        gap: var(--gap-xs);
         position: relative;
-        border-radius: var(--border-radius-8);
+        border-radius: var(--border-radius-m);
         align-items: center;
         font-weight: 700;
         opacity: 1;
@@ -46,14 +46,14 @@ it('требует согласованный порядок всех групп
             position: relative;
             top: 0;
             display: flex;
-            gap: var(--gap-8);
+            gap: var(--gap-xs);
             align-items: center;
             width: 100%;
-            padding: var(--gap-16);
+            padding: var(--gap-m);
             font-weight: 700;
             color: var(--color-light-text-primary);
             background-color: var(--color-light-bg-primary);
-            border-radius: var(--border-radius-8);
+            border-radius: var(--border-radius-m);
             opacity: 1;
             transition: opacity 0.2s;
             cursor: pointer;
@@ -370,4 +370,22 @@ it('stylelint пресет предупреждает о старых токен
     );
 
     expect(corrected.results[0].warnings).toEqual([]);
+});
+
+it('по умолчанию предупреждает об опечатках в токенах дизайн-системы', async () => {
+    const code = await formatCss(`.grid {
+        --gap-widget: 6px;
+        gap: var(--gap-widget);
+        padding: var(--gap-xss);
+    }`);
+    const checked = await stylelint.lint({ code, config });
+
+    expect(checked.errored).toBe(false);
+    expect(checked.results[0].warnings).toEqual([
+        expect.objectContaining({
+            rule: 'stylelint-core-vars/no-unknown-tokens',
+            severity: 'warning',
+        }),
+    ]);
+    expect(checked.results[0].warnings[0].text).toContain("подойдет '--gap-xs'");
 });

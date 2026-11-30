@@ -40,6 +40,18 @@
 }
 ```
 
+Пресет Stylelint по умолчанию предупреждает об опечатках в токенах дизайн-системы.
+В `referenceFiles` можно указать файлы с общими переменными проекта.
+Команда `arui-presets-lint styles` заново проверяет CSS при каждом запуске, в том числе
+после изменения файлов из `referenceFiles`.
+
+```json
+{
+    "extends": "arui-presets-lint/stylelint",
+    "referenceFiles": "src/styles/tokens.css"
+}
+```
+
 ## [knip](https://knip.dev)
 
 knip находит неиспользуемые файлы, зависимости и экспорты

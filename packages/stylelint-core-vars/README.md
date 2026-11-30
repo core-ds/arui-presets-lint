@@ -60,3 +60,18 @@ npm install --save-dev stylelint @alfalab/stylelint-core-vars
   },
 }
 ```
+
+### Проверка имен токенов
+
+Пресет `arui-presets-lint/stylelint` включает правило `stylelint-core-vars/no-unknown-tokens`
+с уровнем `warning`. При отдельном подключении плагина добавьте
+`"stylelint-core-vars/no-unknown-tokens": true` в `rules`.
+
+Правило проверяет ссылки `var()` с префиксами `--gap-`, `--shadow-`, `--border-radius-`,
+`--color-` и `--font-family-` по токенам Core Components и официальных тем, доступных из
+каталога проверяемого файла.
+Для `var(--gap-xss)` оно предложит `--gap-xs`. Подсказки применяются вручную.
+
+Правило учитывает переменные и регистрации `@property` из текущего файла. Если общие
+переменные объявлены в других файлах, добавьте их в настройку Stylelint
+[`referenceFiles`](https://stylelint.io/user-guide/configure/#referencefiles).
