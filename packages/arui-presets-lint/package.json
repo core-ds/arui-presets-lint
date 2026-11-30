@@ -1,6 +1,6 @@
 {
     "name": "arui-presets-lint",
-    "version": "11.8.0",
+    "version": "12.0.0-snapshot-4931de53047cab82a319011502478265ffa72e17",
     "description": "Config files for arui-apps",
     "author": "core-ds contributors",
     "license": "MIT",

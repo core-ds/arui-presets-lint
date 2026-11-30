@@ -1,6 +1,6 @@
 {
     "name": "@alfalab/stylelint-core-vars",
-    "version": "3.0.1",
+    "version": "3.1.0-snapshot-4931de53047cab82a319011502478265ffa72e17",
     "description": "core-components css linter",
     "license": "MIT",
     "author": "core-ds contributors",
