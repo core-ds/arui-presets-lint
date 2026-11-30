@@ -361,7 +361,9 @@ export function toOneLineWithPositions(raw: string): { value: string; positions:
 
     const appendText = (end: number): void => {
         value += raw.slice(start, end);
-        positions.push(...Array.from({ length: end - start }, (_, offset) => start + offset));
+        for (let index = start; index < end; index += 1) {
+            positions.push(index);
+        }
     };
 
     for (const { 0: separator, index } of raw.matchAll(/(?:\s|\/\*[\s\S]*?\*\/)+/gu)) {

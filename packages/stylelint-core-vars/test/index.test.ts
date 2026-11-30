@@ -9,6 +9,10 @@ import {
 } from '../lib/index.js';
 import { mixins, vars } from '../lib/utils.js';
 
+const inlineSvg = Buffer.from(
+    `<svg xmlns="http://www.w3.org/2000/svg"><!--${'x'.repeat(128 * 1024)}--></svg>`,
+).toString('base64');
+
 testRule({
     plugins: [RULE_USE_VARS],
     ruleName: RULE_USE_VARS,
@@ -63,6 +67,10 @@ testRule({
                 color: #000;
             }`,
             description: 'custom value',
+        },
+        {
+            code: `.class { background-image: url("data:image/svg+xml;base64,${inlineSvg}"); }`,
+            description: 'длинное значение со встроенным SVG',
         },
         {
             code: `.class {

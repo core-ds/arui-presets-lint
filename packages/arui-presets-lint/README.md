@@ -49,7 +49,9 @@ knip находит неиспользуемые файлы, зависимос�
 Создайте в корне проекта файл `knip.ts` со следующим содержанием:
 
 ```typescript
-export { default } from 'arui-presets-lint/knip';
+import config from 'arui-presets-lint/knip';
+
+export default config;
 ```
 
 Если нужно расширить конфиг на уровне проекта:

@@ -85,8 +85,11 @@ TypeScript, а в `.jsx` они больше не ловятся. `<button type=
   `settings['react-x'].additionalEffectHooks`, задав регулярное выражение строкой с `/`,
   например `'/^(useProjectEffect|useCustomEffect)$/u'`.
 - Остальные настройки `settings.react` перенесите по [документации нового анализатора](https://eslint-react.xyz/docs/configuration/configure-analyzer).
+- Переопределяйте правила `react-dom/*` в `rules`, используя плагин, зарегистрированный пресетом.
 
 ## 5. Обновите конфигурацию под ESLint 10
+
+Если общий конфиг ESLint подключает `arui-presets-lint/eslint` через `require`, переведите его на ESM.
 
 Удалите комментарии `/* eslint-env ... */`, а глобальные переменные из них перенесите в
 `languageOptions.globals` в `eslint.config.*`.
