@@ -1,3 +1,9 @@
+## 11.8.1
+
+### Patch Changes
+
+- [#239](https://github.com/core-ds/arui-presets-lint/pull/239) [`7963990`](https://github.com/core-ds/arui-presets-lint/commit/7963990aa91118613885802165611522acc927ee) Thanks [@dmitrbrvsk](https://github.com/dmitrbrvsk)! - Добавлен вывод статусов запуска и завершения команд CLI с указанием времени их выполнения
+
 ## 11.8.0
 
 ### Minor Changes
