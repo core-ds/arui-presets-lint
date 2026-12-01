@@ -49,11 +49,26 @@ const varsByProperties: Record<string, VarsMap> = {
     'padding-right': vars.gaps,
     'padding-bottom': vars.gaps,
     'padding-left': vars.gaps,
+    'padding-block': vars.gaps,
+    'padding-block-start': vars.gaps,
+    'padding-block-end': vars.gaps,
+    'padding-inline': vars.gaps,
+    'padding-inline-start': vars.gaps,
+    'padding-inline-end': vars.gaps,
     margin: vars.gaps,
     'margin-top': vars.gaps,
     'margin-right': vars.gaps,
     'margin-bottom': vars.gaps,
     'margin-left': vars.gaps,
+    'margin-block': vars.gaps,
+    'margin-block-start': vars.gaps,
+    'margin-block-end': vars.gaps,
+    'margin-inline': vars.gaps,
+    'margin-inline-start': vars.gaps,
+    'margin-inline-end': vars.gaps,
+    gap: vars.gaps,
+    'row-gap': vars.gaps,
+    'column-gap': vars.gaps,
     'box-shadow': vars.shadows,
     color: vars.colors,
     fill: vars.colors,
@@ -246,6 +261,10 @@ export function findVars(
     }
 
     for (const [value, variables] of Object.entries(propVars)) {
+        if (group === 'gaps' && value.startsWith('-') && !prop.startsWith('margin')) {
+            continue;
+        }
+
         const chosen = choiceVars(variables, prop, group);
 
         if (!chosen?.length) {

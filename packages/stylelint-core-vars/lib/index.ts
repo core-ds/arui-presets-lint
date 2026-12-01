@@ -1,4 +1,4 @@
-import { type Declaration, type Root, type Rule as PostcssRule } from 'postcss';
+import { atRule, type Declaration, type Root, type Rule as PostcssRule } from 'postcss';
 import stylelint from 'stylelint';
 
 import {
@@ -194,6 +194,43 @@ const checkOldVars = (
     }
 };
 
+const replaceTypography = (rule: PostcssRule, { name, props }: MixinDef): boolean => {
+    const declarations = rule.nodes.filter(
+        (node) => node.type === 'decl' && Object.hasOwn(props, node.prop),
+    );
+    const [first] = declarations;
+    const last = declarations.at(-1);
+
+    if (!first || !last) {
+        return false;
+    }
+
+    // Перенос через вложенное правило или font может изменить каскад типографики.
+    const between = rule.nodes.slice(rule.index(first) + 1, rule.index(last));
+    if (
+        between.some(
+            (node) =>
+                node.type === 'rule' ||
+                node.type === 'atrule' ||
+                (node.type === 'decl' && node.prop === 'font'),
+        )
+    ) {
+        return false;
+    }
+
+    const mixin = atRule({ name: 'mixin', params: name });
+    first.before(mixin);
+    for (const node of declarations) {
+        node.remove();
+    }
+
+    if (rule.last === mixin) {
+        rule.raws.semicolon = true;
+    }
+
+    return true;
+};
+
 const checkTypography = (
     rule: PostcssRule,
     result: stylelint.PostcssResult,
@@ -210,8 +247,10 @@ const checkTypography = (
         return acc;
     }, {});
 
-    const hasTypography = 'font-size' in typographyProps;
-    if (!hasTypography) {
+    const fontSize = rule.nodes.findLast(
+        (node) => node.type === 'decl' && node.prop === 'font-size',
+    );
+    if (!fontSize) {
         return;
     }
 
@@ -223,20 +262,7 @@ const checkTypography = (
 
     const exactMixin = foundMixins.length === 1;
 
-    let fixed = false;
-    if (context.fix && exactMixin) {
-        fixed = true;
-        const { name, props } = foundMixins[0];
-
-        const before = (rule.nodes?.[0] as Declaration | undefined)?.raws.before ?? '';
-        rule.walkDecls((decl) => {
-            if (decl.prop in props) {
-                decl.remove();
-            }
-        });
-
-        rule.prepend(`${before}@mixin ${name};\n`);
-    }
+    const fixed = context.fix && exactMixin && replaceTypography(rule, foundMixins[0]);
 
     const shouldReport =
         !fixed &&
@@ -250,7 +276,7 @@ const checkTypography = (
             result,
             ruleName,
             message: messageFn(foundMixins),
-            node: rule,
+            node: fontSize,
             word: 'font-size',
         });
     }

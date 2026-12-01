@@ -9582,9 +9582,11 @@ exports[`статические конфиги > stylelint 1`] = `
     "import-notation": "string",
     "keyframe-declaration-no-important": true,
     "length-zero-no-unit": true,
+    "media-feature-name-no-unknown": true,
     "no-duplicate-selectors": true,
     "no-empty-source": true,
     "no-invalid-double-slash-comments": true,
+    "no-invalid-position-at-import-rule": true,
     "order/order": [
       [
         "custom-properties",
