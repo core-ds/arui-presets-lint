@@ -3,6 +3,7 @@
 import { execa, ExecaError } from 'execa';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { styleText } from 'node:util';
 
 const packageRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -11,12 +12,30 @@ const prettierParams =
 const cacheFolder = './node_modules/.cache';
 
 const commandsMap = {
-    styles: `stylelint "**/*.css" --allow-empty-input --ignore-path .gitignore --ignore-path .stylelintignore --cache --cache-location="${cacheFolder}/stylelint/.stylelintcache"`,
-    scripts: 'eslint . --concurrency auto',
-    format: `prettier --experimental-cli --write ${prettierParams}`,
-    'format:check': `prettier --experimental-cli --check ${prettierParams}`,
-    knip: `knip --no-config-hints --cache --cache-location="${cacheFolder}/knip"`,
-    secretlint: `secretlint "**/*"`,
+    styles: {
+        label: 'stylelint',
+        shellCommand: `stylelint "**/*.css" --allow-empty-input --ignore-path .gitignore --ignore-path .stylelintignore --cache --cache-location="${cacheFolder}/stylelint/.stylelintcache"`,
+    },
+    scripts: {
+        label: 'eslint',
+        shellCommand: 'eslint . --concurrency auto',
+    },
+    format: {
+        label: 'prettier',
+        shellCommand: `prettier --experimental-cli --write ${prettierParams}`,
+    },
+    'format:check': {
+        label: 'prettier',
+        shellCommand: `prettier --experimental-cli --check ${prettierParams}`,
+    },
+    knip: {
+        label: 'knip',
+        shellCommand: `knip --no-config-hints --cache --cache-location="${cacheFolder}/knip"`,
+    },
+    secretlint: {
+        label: 'secretlint',
+        shellCommand: `secretlint "**/*"`,
+    },
 } as const;
 
 const commands = Object.keys(commandsMap);
@@ -31,11 +50,20 @@ if (!command || !commands.includes(command)) {
 
 const args = process.argv.slice(enableEcho ? 4 : 3);
 
-const exec = [commandsMap[command as keyof typeof commandsMap], ...args].join(' ');
+const { label, shellCommand } = commandsMap[command as keyof typeof commandsMap];
+const exec = [shellCommand, ...args].join(' ');
 
 if (enableEcho) {
     console.log('>>', exec);
 }
+
+const colorOptions = { stream: process.stderr };
+const running = styleText('cyan', '⏳ Running', colorOptions);
+
+console.error(`${running} ${label}...`);
+
+const startTime = performance.now();
+let status = 'passed';
 
 try {
     await execa(exec, {
@@ -45,11 +73,18 @@ try {
         stdio: ['pipe', 'inherit', 'inherit'],
     });
 } catch (error: unknown) {
+    status = 'failed';
+
     if (error instanceof ExecaError) {
         console.error(error.message);
-        process.exit(error.exitCode);
+        process.exitCode = error.exitCode ?? 1;
     } else {
         console.error('Unknown error');
-        process.exit(1);
+        process.exitCode = 1;
     }
 }
+
+const duration = ((performance.now() - startTime) / 1000).toFixed(1);
+const statusText = styleText(status === 'passed' ? 'green' : 'red', status, colorOptions);
+
+console.error(`${label} ${statusText} (${duration} s)`);
