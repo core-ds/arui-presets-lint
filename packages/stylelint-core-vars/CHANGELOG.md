@@ -1,5 +1,14 @@
 # stylelint-core-vars
 
+## 3.1.0-snapshot-02bd56770f2231d1cba5a1c79b0c912c774ea874
+
+### Minor Changes
+
+- [#228](https://github.com/core-ds/arui-presets-lint/pull/228) [`c20f303`](https://github.com/core-ds/arui-presets-lint/commit/c20f3036ac7dddc99bd028cc168d77a1ceff2636) Thanks [@kiskv](https://github.com/kiskv)! - - Добавлена поддержка Stylelint 18.
+    - Автофиксы учитывают комментарии отключения правил и сохраняют комментарии внутри значений.
+    - Предупреждения в многострочных значениях указывают на правильную строку.
+    - Для отступов и скруглений предлагаются актуальные токены, если старые помечены как устаревшие.
+
 ## 3.0.1
 
 ### Patch Changes
