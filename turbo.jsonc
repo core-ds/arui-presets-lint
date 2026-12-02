@@ -20,6 +20,14 @@
         "lint": {
             "dependsOn": ["^build"],
         },
+        "//#lint:unused": {
+            "cache": false,
+            "passThroughEnv": ["*"],
+        },
+        "//#lint:secrets": {
+            "cache": false,
+            "passThroughEnv": ["*"],
+        },
         "lint:fix": {
             "cache": false,
         },

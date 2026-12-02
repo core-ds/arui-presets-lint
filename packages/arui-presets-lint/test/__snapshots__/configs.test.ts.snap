@@ -3692,9 +3692,6 @@ exports[`итоговый резолв конфига eslint > src/components/so
       ],
     },
   ],
-  "jsx-a11y-x/label-has-for": [
-    0,
-  ],
   "jsx-a11y-x/lang": [
     2,
   ],
