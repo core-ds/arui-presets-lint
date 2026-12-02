@@ -176,22 +176,26 @@ export default defineConfig(eslintConfig, [
 
 ## Запуск линтеров в cli
 
-После настройки конфигов - нужно добавить скрипты для их запуска в package.json (для этого библиотека предоставляет удобные cli-алиасы):
+После настройки конфигов добавьте `"lint": "arui-presets-lint lint"` в `scripts` файла `package.json`.
+Команда запускает Stylelint, ESLint, проверку форматирования Prettier, Knip и Secretlint параллельно.
 
-Для более быстрого прогона `lint` рекомендуем запускать проверки параллельно через [concurrently](https://github.com/open-cli-tools/concurrently). Для этого установите его отдельно:
+Чтобы снизить пиковую нагрузку на процессор и память, используйте `arui-presets-lint lint:sequential` - в этом случае проверки будут выполняться медленнее.
+В обоих режимах команда дожидается всех проверок и возвращает ненулевой код, если хотя бы одна завершилась с ошибкой.
 
-```sh
-yarn add -D concurrently@latest
-```
+Обе команды используют один набор проверок. Их можно настроить через скрипты `lint:styles`,
+`lint:scripts`, `format:check`, `lint:unused` и `lint:secrets` в `package.json` каталога запуска.
+Непустые скрипты запускаются через `node --run` без пакетного менеджера и без `pre`/`post`-скриптов.
+Если скрипт отсутствует, пуст или содержит только пробельные символы, используется встроенная команда.
+Например, так можно отключить многопоточность ESLint:
 
 ```json
 {
     "scripts": {
+        "lint": "arui-presets-lint lint",
         "lint:styles": "arui-presets-lint styles",
-        "lint:scripts": "arui-presets-lint scripts",
+        "lint:scripts": "arui-presets-lint scripts --concurrency off",
         "format": "arui-presets-lint format",
         "format:check": "arui-presets-lint format:check",
-        "lint": "concurrently yarn:lint:styles yarn:lint:scripts yarn:format:check yarn:lint:unused yarn:lint:secrets",
         "lint:fix": "yarn lint:styles --fix && yarn lint:scripts --fix && yarn format && yarn lint:unused --fix && yarn lint:secrets",
         "lint:unused": "arui-presets-lint knip",
         "lint:secrets": "arui-presets-lint secretlint"
@@ -199,15 +203,12 @@ yarn add -D concurrently@latest
 }
 ```
 
-Если важнее снизить пиковую нагрузку на процессор и память, запускайте те же проверки в `lint` последовательно, соединив вызовы `yarn <имя скрипта>` через `&&`. В этом случае `concurrently` не нужен.
-
 > ⚠️ Не запускайте `lint:fix` автоматически - команда предназначена только для ручного запуска - она правит файлы (автофиксы линтеров, форматирование, удаление неиспользуемого кода в knip) и может что-то сломать. В CI используйте `lint`.
 
-> Не запускайте автофиксы линтеров (`--fix`) и `format` параллельно через `concurrently`: инструменты могут перезаписать одни и те же файлы и затереть правки друг друга. В `lint:fix` выполняйте команды последовательно через `&&`.
+> В `lint:fix` выполняйте автофиксы линтеров и `format` последовательно через `&&`: при параллельном запуске инструменты могут затереть правки друг друга.
 
-`concurrently` запускает перечисленные скрипты одновременно, дожидается завершения всех и возвращает ненулевой код, если хотя бы один завершился с ошибкой. Флаги инструментов задавайте в соответствующих скриптах `lint:scripts`, `lint:styles` и остальных.
-
-В CLI и пресете Lefthook ESLint запускается с `--concurrency auto`. Для команды `scripts` можно переопределить число потоков или отключить многопоточность, если она замедляет проверку проекта:
+По умолчанию в CLI и пресете Lefthook ESLint запускается с `--concurrency auto`, в том числе в `lint:sequential`.
+Для команды `scripts` можно переопределить число потоков или отключить многопоточность, если она замедляет проверку проекта:
 
 ```sh
 arui-presets-lint scripts --concurrency 2
