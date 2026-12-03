@@ -1,3 +1,27 @@
+## 12.0.0
+
+### Major Changes
+
+- [#228](https://github.com/core-ds/arui-presets-lint/pull/228) [`2ce9015`](https://github.com/core-ds/arui-presets-lint/commit/2ce9015e81eea9866f96fcf2df58586d8b636f0b) Thanks [@kiskv](https://github.com/kiskv)! - - ESLint и Execa обновлены до 10.
+    - Stylelint обновлён до 18. Удалено ограничение числа деклараций в однострочном блоке.
+    - В Stylelint-пресете включено правило `value-no-invalid`.
+    - eslint-plugin-unicorn обновлён до 80.
+    - Отключено правило `unicorn/prefer-ternary`.
+    - Secretlint обновлён до 14, рекомендуемые правила встроены.
+    - `@eslint/markdown` обновлён до 9.
+    - Markdown проверяется в режиме GFM.
+    - React и Hooks переведены на `eslint-plugin-react-x`.
+    - `eslint-plugin-jsx-a11y` заменён на `eslint-plugin-jsx-a11y-x`.
+    - В CLI и Lefthook включён многопоточный запуск ESLint.
+    - Добавлены команды `lint` и `lint:sequential` для стандартных проверок с переопределением команд через `package.json` проекта.
+    - На pre-push проверка форматирования запускается параллельно с линтерами.
+    - Требуется Node.js `^22.22.2 || ^24.15.0 || >=26.0.0`.
+
+### Patch Changes
+
+- Updated dependencies [[`2ce9015`](https://github.com/core-ds/arui-presets-lint/commit/2ce9015e81eea9866f96fcf2df58586d8b636f0b)]:
+    - @alfalab/stylelint-core-vars@3.1.0
+
 ## 11.8.1
 
 ### Patch Changes
