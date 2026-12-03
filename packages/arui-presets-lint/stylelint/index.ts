@@ -56,10 +56,6 @@ export default {
         // https://stylelint.io/user-guide/rules/declaration-block-no-shorthand-property-overrides
         'declaration-block-no-shorthand-property-overrides': true,
 
-        // Ограничивает количество деклараций в однострочном блоке
-        // https://stylelint.io/user-guide/rules/declaration-block-single-line-max-declarations
-        'declaration-block-single-line-max-declarations': 2,
-
         // Запрещает !important в декларациях
         // https://stylelint.io/user-guide/rules/declaration-no-important
         'declaration-no-important': true,
@@ -67,6 +63,10 @@ export default {
         // Запрещает неизвестные значения css свойств
         // https://stylelint.io/user-guide/rules/declaration-property-value-no-unknown
         'declaration-property-value-no-unknown': true,
+
+        // Запрещает некорректные значения и математические выражения
+        // https://stylelint.io/user-guide/rules/value-no-invalid
+        'value-no-invalid': true,
 
         // Требует пробелы вокруг операторов в calc()
         // https://stylelint.io/user-guide/rules/function-calc-no-unspaced-operator

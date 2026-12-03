@@ -25,10 +25,10 @@ export type SubstitutionResult = {
 };
 
 export const vars = {
-    gaps: loadVars('gaps.css'),
+    gaps: loadVars('gaps.css', { skipDeprecated: true }),
     shadows: loadVars('shadows-indigo.css'),
     colors: loadVars('colors-indigo.css'),
-    borderRadiuses: loadVars('border-radius.css'),
+    borderRadiuses: loadVars('border-radius.css', { skipDeprecated: true }),
 };
 
 export const colorsSet = Object.values(vars.colors).reduce<Set<string>>((acc, colorVars) => {
@@ -90,7 +90,7 @@ function isVarsPackagedInstalled(): boolean {
     try {
         const rootPkgPath = require.resolve(`${CORE_COMPONENTS_PACKAGE}/package.json`);
         const rootPkg = JSON.parse(fs.readFileSync(rootPkgPath, 'utf8')) as { version: string };
-        const [coreComponentsVersion] = rootPkg.version.split('.');
+        const [coreComponentsVersion] = rootPkg.version.split('.', 1);
 
         if (Number.parseInt(coreComponentsVersion, 10) >= 49) {
             return resolveVarsPackage();
@@ -123,7 +123,7 @@ function resolveVarsFile(file: string): string {
     return filepath;
 }
 
-function loadVars(file: string): VarsMap {
+function loadVars(file: string, { skipDeprecated = false } = {}): VarsMap {
     const result: VarsMap = {};
 
     if (isCoreComponentsMonorepo() || isVarsPackagedInstalled()) {
@@ -132,6 +132,19 @@ function loadVars(file: string): VarsMap {
         const root = postcss.parse(content, { from: filepath });
 
         root.walkDecls((decl) => {
+            // Устаревшие отступы и скругления дублируют новые числовые токены.
+            // Пометка - комментарий на той же строке: `/* deprecated */`, `/* @deprecated */`
+            // или с пояснением (`/* deprecated: use --gap-8 */`), чтобы не зависеть от точной формы.
+            const comment = decl.next();
+            if (
+                skipDeprecated &&
+                comment?.type === 'comment' &&
+                /^@?deprecated\b/iu.test(comment.text) &&
+                decl.source?.end?.line === comment.source?.start?.line
+            ) {
+                return;
+            }
+
             (result[toOneLine(decl.value)] ||= []).push(decl.prop);
         });
     } else {
@@ -332,7 +345,37 @@ export function findTypographyMixins(ruleProps: MixinPropsMap): MixinDef[] | nul
 }
 
 export function toOneLine(value: string): string {
-    return value.replace(/\n/, '').replace(/ {2,}/, ' ');
+    return value.replaceAll(/\s+/gu, ' ');
+}
+
+/**
+ * То же, что toOneLine, но комментарии тоже заменяются пробелом, и для каждого символа
+ * результата сохраняется его позиция в исходном значении. По позициям диагностики попадают
+ * на исходные строки (иначе не срабатывает `stylelint-disable-next-line` внутри значения),
+ * а автофикс правит исходное значение, не теряя переносы строк и комментарии.
+ */
+export function toOneLineWithPositions(raw: string): { value: string; positions: number[] } {
+    let value = '';
+    const positions: number[] = [];
+    let start = 0;
+
+    const appendText = (end: number): void => {
+        value += raw.slice(start, end);
+        for (let index = start; index < end; index += 1) {
+            positions.push(index);
+        }
+    };
+
+    for (const { 0: separator, index } of raw.matchAll(/(?:\s|\/\*[\s\S]*?\*\/)+/gu)) {
+        appendText(index);
+        value += ' ';
+        positions.push(index);
+        start = index + separator.length;
+    }
+
+    appendText(raw.length);
+
+    return { value, positions };
 }
 
 function getVarsGroup(varsSet: VarsMap): string | undefined {

@@ -7,7 +7,7 @@ export default {
     // в package.json (резолвит путь как имя shareable-конфига); его deps учтены ниже
     commitlint: false,
     // зависимости, которые используются как строковые ссылки в конфигах
-    // (плагины prettier/stylelint, extends commitlint, пресет secretlint) или запускаются
+    // (плагины prettier/stylelint, extends commitlint) или запускаются
     // как бинарники (через cli/execa и git-хуки lefthook) — статически knip их не видит
     ignoreDependencies: [
         '@prettier/plugin-oxc',
@@ -16,7 +16,6 @@ export default {
         'stylelint-order',
         '@commitlint/config-conventional',
         '@commitlint/cli',
-        '@secretlint/secretlint-rule-preset-recommend',
         'secretlint',
         'lefthook',
         '@alfalab/core-components',

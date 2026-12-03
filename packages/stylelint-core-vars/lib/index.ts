@@ -10,6 +10,7 @@ import {
     type MixinPropsMap,
     type SubstitutionResult,
     toOneLine,
+    toOneLineWithPositions,
     VARS_AVAILABLE,
 } from './utils.js';
 
@@ -81,63 +82,72 @@ export const messages = {
     }),
 };
 
-type Matcher = (
-    cssValue: string,
-    prop: string,
-    options: { allowNumericValues?: boolean },
-) => SubstitutionResult | undefined;
+const replaceValue = (value: string, substitution: SubstitutionResult): string =>
+    `${value.slice(0, substitution.index)}${substitution.fixedValue}${value.slice(substitution.index + substitution.value.length)}`;
 
-type ShouldReport = (fixable: boolean, fixed: boolean) => boolean;
+const applyFixes = (decl: Declaration, value: string, fixes: SubstitutionResult[]): void => {
+    // Меняем значение после всех вызовов report, чтобы сохранить позиции диагностики.
+    if (fixes.length > 0) {
+        decl.value = fixes
+            .toSorted((left, right) => right.index - left.index)
+            .reduce(replaceValue, value);
+    }
+};
+
+// PostCSS хранит комментарии между частями значения отдельно от decl.value.
+const getRawValue = (decl: Declaration): string =>
+    decl.raws.value?.value === decl.value ? decl.raws.value.raw : decl.value;
 
 const checkVars = (
     decl: Declaration,
     result: stylelint.PostcssResult,
-    context: stylelint.RuleContext,
-    ruleName: RuleName,
-    matcher: Matcher,
-    shouldReport: ShouldReport,
+    ruleName: typeof RULE_USE_VARS | typeof RULE_USE_ONE_OF_VARS,
     options: { allowNumericValues?: boolean } = {},
 ): void => {
     const { prop, raws } = decl;
 
-    let value = toOneLine(decl.value);
+    const reportFixable = ruleName === RULE_USE_VARS;
+    const rawValue = getRawValue(decl);
+    const { value: originalValue, positions } = toOneLineWithPositions(rawValue);
+    const fixes: SubstitutionResult[] = [];
+    let value = originalValue;
     let substitution: SubstitutionResult | undefined;
 
     const previousValues: Array<SubstitutionResult & { diff: number }> = [];
 
-    while ((substitution = matcher(value, prop, options))) {
-        let fixed = false;
-
-        value = `${value.slice(0, Math.max(0, substitution.index))}${substitution.fixedValue}${value.slice(Math.max(0, substitution.index + substitution.value.length))}`;
-
-        if (context.fix && substitution.fixable) {
-            decl.value = value;
-            fixed = true;
-        }
+    while ((substitution = findVars(value, prop, options))) {
+        value = replaceValue(value, substitution);
 
         const originalValueIndex = previousValues.reduce(
-            (acc, sub) => (acc > sub.index + sub.diff ? acc - sub.diff : acc),
+            (acc, sub) => (acc >= sub.index + sub.fixedValue.length ? acc - sub.diff : acc),
             substitution.index,
         );
 
-        if (shouldReport(substitution.fixable, fixed)) {
-            const index = originalValueIndex + prop.length + (raws.between?.length ?? 0);
-            const endIndex = index + substitution.value.length;
-
-            const messageFn = messages[ruleName].expected as (...args: unknown[]) => string;
+        if (substitution.fixable === reportFixable) {
+            // Границы совпадения в исходном значении - с переносами строк и комментариями
+            const start = positions[originalValueIndex];
+            const end = positions[originalValueIndex + substitution.value.length - 1] + 1;
+            const index = start + prop.length + (raws.between?.length ?? 0);
+            const rawSubstitution = {
+                ...substitution,
+                index: start,
+                value: rawValue.slice(start, end),
+            };
 
             stylelint.utils.report({
                 result,
                 ruleName,
-                message: messageFn(
-                    substitution.variables,
-                    substitution.value,
-                    substitution.fixable,
-                ),
+                message: messages[ruleName].expected(substitution.variables, substitution.value),
                 node: decl,
-                word: value,
                 index,
-                endIndex,
+                endIndex: index + rawSubstitution.value.length,
+                // Не исправляем совпадение с комментарием внутри: замена удалила бы комментарий
+                fix:
+                    substitution.fixable && !rawSubstitution.value.includes('/*')
+                        ? () => {
+                              fixes.push(rawSubstitution);
+                          }
+                        : undefined,
             });
         }
 
@@ -146,22 +156,14 @@ const checkVars = (
             diff: substitution.fixedValue.length - substitution.value.length,
         });
     }
+
+    applyFixes(decl, rawValue, fixes);
 };
 
-const checkOldVars = (
-    decl: Declaration,
-    result: stylelint.PostcssResult,
-    context: stylelint.RuleContext,
-): void => {
-    // PostCSS хранит комментарии между частями значения отдельно от decl.value.
-    const value = decl.raws.value?.value === decl.value ? decl.raws.value.raw : decl.value;
-    const substitutions = findOldVars(value, decl.prop);
-
-    for (const substitution of substitutions) {
-        if (context.fix && substitution.fixable) {
-            continue;
-        }
-
+const checkOldVars = (decl: Declaration, result: stylelint.PostcssResult): void => {
+    const value = getRawValue(decl);
+    const fixes: SubstitutionResult[] = [];
+    for (const substitution of findOldVars(value, decl.prop)) {
         const index = substitution.index + decl.prop.length + (decl.raws.between?.length ?? 0);
 
         stylelint.utils.report({
@@ -175,29 +177,20 @@ const checkOldVars = (
             node: decl,
             index,
             endIndex: index + substitution.value.length,
+            fix: substitution.fixable
+                ? () => {
+                      fixes.push(substitution);
+                  }
+                : undefined,
         });
     }
 
-    if (context.fix) {
-        let fixedValue = value;
-
-        // Замены справа налево сохраняют исходные позиции остальных токенов.
-        for (const substitution of substitutions.toReversed()) {
-            if (substitution.fixable) {
-                fixedValue = `${fixedValue.slice(0, substitution.index)}${substitution.fixedValue}${fixedValue.slice(substitution.index + substitution.value.length)}`;
-            }
-        }
-
-        if (fixedValue !== value) {
-            decl.value = fixedValue;
-        }
-    }
+    applyFixes(decl, value, fixes);
 };
 
 const checkTypography = (
     rule: PostcssRule,
     result: stylelint.PostcssResult,
-    context: stylelint.RuleContext,
     ruleName: typeof RULE_USE_MIXINS | typeof RULE_USE_ONE_OF_MIXINS,
 ): void => {
     const typographyProps = (rule.nodes ?? []).reduce<MixinPropsMap>((acc, node) => {
@@ -223,37 +216,31 @@ const checkTypography = (
 
     const exactMixin = foundMixins.length === 1;
 
-    let fixed = false;
-    if (context.fix && exactMixin) {
-        fixed = true;
-        const { name, props } = foundMixins[0];
-
-        const before = (rule.nodes?.[0] as Declaration | undefined)?.raws.before ?? '';
-        rule.walkDecls((decl) => {
-            if (decl.prop in props) {
-                decl.remove();
-            }
-        });
-
-        rule.prepend(`${before}@mixin ${name};\n`);
+    if (exactMixin !== (ruleName === RULE_USE_MIXINS)) {
+        return;
     }
 
-    const shouldReport =
-        !fixed &&
-        ((ruleName === RULE_USE_ONE_OF_MIXINS && !exactMixin) ||
-            (ruleName === RULE_USE_MIXINS && exactMixin));
+    stylelint.utils.report({
+        result,
+        ruleName,
+        message: messages[ruleName].expected(foundMixins),
+        node: rule,
+        word: 'font-size',
+        fix: exactMixin
+            ? () => {
+                  const { name, props } = foundMixins[0];
+                  const before = (rule.nodes?.[0] as Declaration | undefined)?.raws.before ?? '';
 
-    if (shouldReport) {
-        const messageFn = messages[ruleName].expected as (...args: unknown[]) => string;
+                  rule.walkDecls((decl) => {
+                      if (decl.prop in props) {
+                          decl.remove();
+                      }
+                  });
 
-        stylelint.utils.report({
-            result,
-            ruleName,
-            message: messageFn(foundMixins),
-            node: rule,
-            word: 'font-size',
-        });
-    }
+                  rule.prepend(`${before}@mixin ${name};\n`);
+              }
+            : undefined,
+    });
 };
 
 const checkDarkColorsUsage = (decl: Declaration, result: stylelint.PostcssResult): void => {
@@ -287,12 +274,18 @@ const makeRule = <P, S>(
     fn: (
         primaryOption: P,
         secondaryOptions: S,
-        context: stylelint.RuleContext,
     ) => (root: Root, result: stylelint.PostcssResult) => void,
 ): stylelint.Rule<P, S> =>
     Object.assign(fn, {
         ruleName,
         messages: messages[ruleName] as unknown as stylelint.RuleMessages,
+        meta: {
+            url: 'https://github.com/core-ds/arui-presets-lint/tree/master/packages/stylelint-core-vars',
+            fixable:
+                ruleName === RULE_USE_VARS ||
+                ruleName === RULE_DO_NOT_USE_OLD_VARS ||
+                ruleName === RULE_USE_MIXINS,
+        },
     });
 
 export default [
@@ -300,7 +293,7 @@ export default [
         RULE_USE_VARS,
         makeRule<boolean, { allowNumericValues?: boolean } | undefined>(
             RULE_USE_VARS,
-            (enabled, config, context) => {
+            (enabled, config) => {
                 if (!enabled || !VARS_AVAILABLE) {
                     return () => {};
                 }
@@ -309,15 +302,7 @@ export default [
 
                 return (root, result) => {
                     root.walkDecls((decl) => {
-                        checkVars(
-                            decl,
-                            result,
-                            context,
-                            RULE_USE_VARS,
-                            findVars,
-                            (fixable, fixed) => fixable && !fixed,
-                            { allowNumericValues },
-                        );
+                        checkVars(decl, result, RULE_USE_VARS, { allowNumericValues });
                     });
                 };
             },
@@ -327,7 +312,7 @@ export default [
         RULE_USE_ONE_OF_VARS,
         makeRule<boolean, { allowNumericValues?: boolean } | undefined>(
             RULE_USE_ONE_OF_VARS,
-            (enabled, config, context) => {
+            (enabled, config) => {
                 if (!enabled || !VARS_AVAILABLE) {
                     return () => {};
                 }
@@ -336,15 +321,7 @@ export default [
 
                 return (root, result) => {
                     root.walkDecls((decl) => {
-                        checkVars(
-                            decl,
-                            result,
-                            context,
-                            RULE_USE_ONE_OF_VARS,
-                            findVars,
-                            (fixable, fixed) => !fixable && !fixed,
-                            { allowNumericValues },
-                        );
+                        checkVars(decl, result, RULE_USE_ONE_OF_VARS, { allowNumericValues });
                     });
                 };
             },
@@ -352,42 +329,42 @@ export default [
     ),
     stylelint.createPlugin(
         RULE_DO_NOT_USE_OLD_VARS,
-        makeRule<boolean, undefined>(RULE_DO_NOT_USE_OLD_VARS, (enabled, _config, context) => {
+        makeRule<boolean, undefined>(RULE_DO_NOT_USE_OLD_VARS, (enabled) => {
             if (!enabled || !VARS_AVAILABLE) {
                 return () => {};
             }
 
             return (root, result) => {
                 root.walkDecls((decl) => {
-                    checkOldVars(decl, result, context);
+                    checkOldVars(decl, result);
                 });
             };
         }),
     ),
     stylelint.createPlugin(
         RULE_USE_MIXINS,
-        makeRule<boolean, undefined>(RULE_USE_MIXINS, (enabled, _config, context) => {
+        makeRule<boolean, undefined>(RULE_USE_MIXINS, (enabled) => {
             if (!enabled || !VARS_AVAILABLE) {
                 return () => {};
             }
 
             return (root, result) => {
                 root.walkRules((rule) => {
-                    checkTypography(rule, result, context, RULE_USE_MIXINS);
+                    checkTypography(rule, result, RULE_USE_MIXINS);
                 });
             };
         }),
     ),
     stylelint.createPlugin(
         RULE_USE_ONE_OF_MIXINS,
-        makeRule<boolean, undefined>(RULE_USE_ONE_OF_MIXINS, (enabled, _config, context) => {
+        makeRule<boolean, undefined>(RULE_USE_ONE_OF_MIXINS, (enabled) => {
             if (!enabled || !VARS_AVAILABLE) {
                 return () => {};
             }
 
             return (root, result) => {
                 root.walkRules((rule) => {
-                    checkTypography(rule, result, context, RULE_USE_ONE_OF_MIXINS);
+                    checkTypography(rule, result, RULE_USE_ONE_OF_MIXINS);
                 });
             };
         }),

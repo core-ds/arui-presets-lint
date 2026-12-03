@@ -7,12 +7,12 @@ export const markdownConfig: Linter.Config = {
     name: 'arui-presets-lint/markdown',
     files: [MARKDOWN_SCOPE],
     // CHANGELOG.md обычно генерируется автоматически (например, changesets/lerna)
-    // и не соответствует строгим правилам CommonMark
+    // и не соответствует строгим правилам Markdown
     ignores: ['**/CHANGELOG.md'],
     plugins: {
         markdown: markdownPlugin,
     },
-    language: 'markdown/commonmark',
+    language: 'markdown/gfm',
     rules: {
         // Требует указывать язык для блоков кода с тройными бэктиками
         // https://github.com/eslint/markdown/blob/main/docs/rules/fenced-code-language.md

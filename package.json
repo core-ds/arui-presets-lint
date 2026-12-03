@@ -16,15 +16,15 @@
         "@changesets/changelog-github": "0.7.0",
         "@changesets/cli": "2.31.1",
         "arui-presets-lint": "workspace:*",
-        "eslint-config-turbo": "2.11.10",
+        "eslint-config-turbo": "2.11.13",
         "tsx": "4.23.15",
-        "turbo": "2.11.10"
+        "turbo": "2.11.13"
     },
     "scripts": {
         "build": "turbo run build",
-        "test": "turbo run test && yarn lint:unused && yarn lint:secrets",
+        "test": "yarn build && turbo run test lint:unused lint:secrets --continue=dependencies-successful",
         "test:unit": "turbo run test:unit",
-        "lint": "turbo run lint && yarn lint:unused && yarn lint:secrets",
+        "lint": "turbo run lint lint:unused lint:secrets --continue=dependencies-successful",
         "lint:fix": "turbo run lint:fix && yarn lint:unused && yarn lint:secrets",
         "lint:unused": "tsx packages/arui-presets-lint/cli/index.mts knip",
         "lint:secrets": "tsx packages/arui-presets-lint/cli/index.mts secretlint",
@@ -35,7 +35,7 @@
         "version-package": "changeset version",
         "version-package:snapshot": "changeset version --snapshot snapshot"
     },
-    "packageManager": "yarn@4.18.1",
+    "packageManager": "yarn@4.19.0",
     "commitlint": {
         "extends": "./packages/arui-presets-lint/commitlint/index.ts"
     },

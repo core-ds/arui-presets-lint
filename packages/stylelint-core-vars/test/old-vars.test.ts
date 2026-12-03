@@ -112,16 +112,18 @@ describe('устаревшие CSS-токены', () => {
         'оставляет неоднозначный или незаменяемый токен %s при исправлении %s',
         async (token, value) => {
             const source = `.class { background: ${value}; }`;
+            const fixedSource = source.replace(
+                '--color-dark-indigo-10-flat',
+                '--color-light-bg-tertiary',
+            );
             const checked = await lint(source);
             const corrected = await lint(source, true);
 
             expect(checked.results[0].warnings).toHaveLength(2);
-            expect(corrected.code).toBe(
-                source.replace('--color-dark-indigo-10-flat', '--color-light-bg-tertiary'),
-            );
+            expect(corrected.code).toBe(fixedSource);
             const index = Math.max(
-                source.indexOf(`var(${token})`),
-                source.indexOf(`var(${token},`),
+                fixedSource.indexOf(`var(${token})`),
+                fixedSource.indexOf(`var(${token},`),
             );
 
             expect(corrected.results[0].warnings).toEqual([
@@ -145,6 +147,23 @@ describe('устаревшие CSS-токены', () => {
                 endColumn: source.lastIndexOf(token) + token.length + 1,
             }),
         ]);
+    });
+
+    it('при автофиксе заменяет токен только в декларации без отключения правила', async () => {
+        const source = `.class {
+    /* stylelint-disable-next-line ${RULE_DO_NOT_USE_OLD_VARS} */
+    background: var(--color-dark-indigo-10-flat);
+    background-color: var(--color-dark-indigo-10-flat);
+}`;
+        const { code: fixed, results } = await lint(source, true);
+
+        expect(fixed).toBe(
+            source.replace(
+                'background-color: var(--color-dark-indigo-10-flat)',
+                'background-color: var(--color-light-bg-tertiary)',
+            ),
+        );
+        expect(results[0].warnings).toEqual([]);
     });
 
     it.each([

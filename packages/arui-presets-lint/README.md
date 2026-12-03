@@ -14,9 +14,11 @@
 
 [Как я могу внести изменения?](./CONTRIBUTING.md)
 
-🚀 [Миграция на версию 11 с 9/10](./MIGRATION_GUIDE.md)
+🚀 [Миграция на версию 12 с 11 и предыдущих версий](./MIGRATION_GUIDE.md)
 
 ## Установка и обновление
+
+Требуется Node.js `^22.22.2 || ^24.15.0 || >=26.0.0`.
 
 Установить библиотеку в проект нужно как dev dependency:
 
@@ -47,7 +49,9 @@ knip находит неиспользуемые файлы, зависимос�
 Создайте в корне проекта файл `knip.ts` со следующим содержанием:
 
 ```typescript
-export { default } from 'arui-presets-lint/knip';
+import config from 'arui-presets-lint/knip';
+
+export default config;
 ```
 
 Если нужно расширить конфиг на уровне проекта:
@@ -69,9 +73,11 @@ export default {
 ## [secretlint](https://github.com/secretlint/secretlint)
 
 secretlint ищет в файлах проекта случайно закоммиченные секреты:
-ключи AWS, приватные ключи, basic auth в url и т.д. Используется конфиг с пресетом правил.
+ключи AWS, приватные ключи, basic auth в url и т.д. Рекомендуемые правила встроены и
+применяются по умолчанию, если конфиг не задан.
 
-Для его работы нужно добавить в корень проекта файл `.secretlintrc.json` со следующим содержанием:
+Для собственных настроек добавьте в корень проекта файл `.secretlintrc.json`.
+Рекомендуемый пресет можно подключить явно:
 
 ```json
 {
@@ -170,17 +176,26 @@ export default defineConfig(eslintConfig, [
 
 ## Запуск линтеров в cli
 
-После настройки конфигов - нужно добавить скрипты для их запуска в package.json (для этого библиотека предоставляет удобные cli-алиасы):
+После настройки конфигов добавьте `"lint": "arui-presets-lint lint"` в `scripts` файла `package.json`.
+Команда запускает Stylelint, ESLint, проверку форматирования Prettier, Knip и Secretlint параллельно.
 
+Чтобы снизить пиковую нагрузку на процессор и память, используйте `arui-presets-lint lint:sequential` - в этом случае проверки будут выполняться медленнее.
+В обоих режимах команда дожидается всех проверок и возвращает ненулевой код, если хотя бы одна завершилась с ошибкой.
+
+Обе команды используют один набор проверок. Их можно настроить через скрипты `lint:styles`,
+`lint:scripts`, `format:check`, `lint:unused` и `lint:secrets` в `package.json` каталога запуска.
+Непустые скрипты запускаются через `node --run` без пакетного менеджера и без `pre`/`post`-скриптов.
+Если скрипт отсутствует, пуст или содержит только пробельные символы, используется встроенная команда.
+Например, так можно отключить многопоточность ESLint:
 
 ```json
 {
     "scripts": {
+        "lint": "arui-presets-lint lint",
         "lint:styles": "arui-presets-lint styles",
-        "lint:scripts": "arui-presets-lint scripts",
+        "lint:scripts": "arui-presets-lint scripts --concurrency off",
         "format": "arui-presets-lint format",
         "format:check": "arui-presets-lint format:check",
-        "lint": "yarn lint:styles && yarn lint:scripts && yarn format:check && yarn lint:unused && yarn lint:secrets",
         "lint:fix": "yarn lint:styles --fix && yarn lint:scripts --fix && yarn format && yarn lint:unused --fix && yarn lint:secrets",
         "lint:unused": "arui-presets-lint knip",
         "lint:secrets": "arui-presets-lint secretlint"
@@ -188,7 +203,27 @@ export default defineConfig(eslintConfig, [
 }
 ```
 
-> ⚠️  Не запускайте `lint:fix` автоматически - команда предназначена только для ручного запуска - она правит файлы (автофиксы линтеров, форматирование, удаление неиспользуемого кода в knip) и может что-то сломать. В CI используйте `lint`.
+> ⚠️ Не запускайте `lint:fix` автоматически - команда предназначена только для ручного запуска - она правит файлы (автофиксы линтеров, форматирование, удаление неиспользуемого кода в knip) и может что-то сломать. В CI используйте `lint`.
+
+> В `lint:fix` выполняйте автофиксы линтеров и `format` последовательно через `&&`: при параллельном запуске инструменты могут затереть правки друг друга.
+
+По умолчанию в CLI и пресете Lefthook ESLint запускается с `--concurrency auto`, в том числе в `lint:sequential`.
+Для команды `scripts` можно переопределить число потоков или отключить многопоточность, если она замедляет проверку проекта:
+
+```sh
+arui-presets-lint scripts --concurrency 2
+arui-presets-lint scripts --concurrency off
+```
+
+С `auto` ESLint сам выбирает число потоков: до 50 файлов проверка идёт в одном потоке, дальше — примерно поток на каждые 50 файлов, но не больше половины ядер процессора. Каждый поток заново загружает конфиг и плагины, а при анализе типов — и программу TypeScript, поэтому на небольших проектах многопоточность может замедлить проверку. В этом случае ESLint печатает предупреждение `ESLintPoorConcurrencyWarning` — отключите многопоточность в скрипте проекта:
+
+```json
+{
+    "scripts": {
+        "lint:scripts": "arui-presets-lint scripts --concurrency off"
+    }
+}
+```
 
 Чтобы eslint / stylelint / prettier / secretlint не проверял конкретные файлы и папки, можно исключить их с помощью файлов .eslintignore / .stylelintignore / .prettierignore / .secretlintignore Прописывать там файлы, которые уже есть в .gitignore не требуется!
 
@@ -213,7 +248,6 @@ import { defineConfig, globalIgnores } from 'arui-presets-lint/eslint';
 }
 ```
 
-
 ## [lefthook](https://github.com/evilmartians/lefthook)
 
 > Lefthook настраивает гит-хуки в проекте согласно yml-конфигу
@@ -227,6 +261,8 @@ extends:
 ```
 
 Затем подключите хуки к репозиторию: `npx --no-install lefthook install`
+
+В `pre-push` форматирование проверяется командой `check-format` параллельно с линтерами. Если вы переопределяете или отключаете `check-scripts` / `check-styles`, настройте `check-format` отдельно. В `pre-commit` Prettier сначала форматирует файлы, затем запускаются соответствующие линтеры.
 
 Этот конфиг можно расширить специфичными для вашего проекта настройками, см. [документацию](https://lefthook.dev/configuration/) Примеры такого расширения:
 
