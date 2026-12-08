@@ -18,7 +18,11 @@ import tseslint from 'typescript-eslint';
 import { disableCommentsConfig, disableCommentsPlugin } from './plugins/index.js';
 import { reactDOMPlugin } from './rules/react.js';
 import { defineConfig, globalIgnores } from './config.js';
-import { GLOBAL_SCRIPTS_SCOPE } from './constants.js';
+import {
+    GLOBAL_SCRIPTS_SCOPE,
+    REACT_SCRIPTS_SCOPE,
+    TYPESCRIPT_SCRIPTS_SCOPE,
+} from './constants.js';
 import {
     bestPracticesConfig,
     checkFileConfig,
@@ -101,6 +105,15 @@ export const eslintConfig: Linter.Config[] = defineConfig([
     nodeRulesConfig,
     reactHooksConfig,
     reactConfig,
+    {
+        // Правило проверяет JSX и требует данных о типах, которых нет в JS-конфиге.
+        files: [[REACT_SCRIPTS_SCOPE, TYPESCRIPT_SCRIPTS_SCOPE]],
+        rules: {
+            // Предотвращает рендеринг 0 и NaN при проверке чисел через && в JSX
+            // https://eslint-react.xyz/docs/rules/no-leaked-conditional-rendering
+            'react-x/no-leaked-conditional-rendering': 'error',
+        },
+    },
     reactA11yConfig,
     variablesConfig,
     testsConfig,

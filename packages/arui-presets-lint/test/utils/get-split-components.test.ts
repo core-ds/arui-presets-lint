@@ -35,7 +35,7 @@ const createPackage = (root: string, entries: Record<string, EntryKind>): void =
                 fs.writeFileSync(path.join(componentDir, 'Component.desktop.js'), '');
                 fs.writeFileSync(path.join(componentDir, 'Component.mobile.js'), '');
                 break;
-            default:
+            case 'none':
                 break;
         }
     }
@@ -62,7 +62,8 @@ const createStandalonePackage = (
             fs.writeFileSync(path.join(pkgDir, 'desktop.js'), '');
             fs.writeFileSync(path.join(pkgDir, 'mobile.js'), '');
             break;
-        default:
+        case 'component-file':
+        case 'none':
             break;
     }
 

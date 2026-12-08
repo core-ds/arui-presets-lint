@@ -3238,6 +3238,9 @@ exports[`итоговый резолв конфига eslint > src/components/so
   "@typescript-eslint/restrict-template-expressions": [
     2,
   ],
+  "@typescript-eslint/switch-exhaustiveness-check": [
+    2,
+  ],
   "@typescript-eslint/triple-slash-reference": [
     2,
   ],
@@ -4678,6 +4681,9 @@ exports[`итоговый резолв конфига eslint > src/components/so
     2,
   ],
   "react-x/no-component-will-update": [
+    2,
+  ],
+  "react-x/no-leaked-conditional-rendering": [
     2,
   ],
   "react-x/no-nested-component-definitions": [
@@ -6653,6 +6659,9 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
     2,
   ],
   "@typescript-eslint/restrict-template-expressions": [
+    2,
+  ],
+  "@typescript-eslint/switch-exhaustiveness-check": [
     2,
   ],
   "@typescript-eslint/triple-slash-reference": [
@@ -9638,6 +9647,9 @@ exports[`итоговый резолв конфига eslint > src/utils/helpers
     2,
   ],
   "@typescript-eslint/restrict-template-expressions": [
+    2,
+  ],
+  "@typescript-eslint/switch-exhaustiveness-check": [
     2,
   ],
   "@typescript-eslint/triple-slash-reference": [
@@ -12950,6 +12962,7 @@ exports[`статические конфиги > stylelint 1`] = `
         ],
       },
     ],
+    "selector-no-invalid": true,
     "selector-pseudo-class-no-unknown": [
       true,
       {

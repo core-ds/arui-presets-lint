@@ -108,6 +108,10 @@ export default {
         // https://stylelint.io/user-guide/rules/property-no-unknown
         'property-no-unknown': true,
 
+        // Запрещает синтаксически некорректные селекторы
+        // https://stylelint.io/user-guide/rules/selector-no-invalid
+        'selector-no-invalid': true,
+
         // Запрещает неизвестные псевдоклассы
         // https://stylelint.io/user-guide/rules/selector-pseudo-class-no-unknown
         'selector-pseudo-class-no-unknown': [
