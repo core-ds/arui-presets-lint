@@ -238,6 +238,31 @@ describe('React и доступность в итоговом пресете', (
         expect(result.messages).toEqual([]);
     });
 
+    it.each([
+        { filePath: 'test/js-input.jsx', errors: 0 },
+        { filePath: 'test/ts-input.tsx', errors: 1 },
+    ])(
+        'проверяет условный рендеринг с учетом типов в $filePath',
+        async ({ filePath, errors }) => {
+            const typedEslint = new ESLint({
+                ...options,
+                overrideConfig: defineConfig(eslintConfig),
+                ruleFilter: ({ ruleId }) => ruleId === 'react-x/no-leaked-conditional-rendering',
+            });
+            const [result] = await typedEslint.lintText(
+                `const items = ['value'];
+            export const Example = () => (
+                <div>{items.length && <span />}{items.length > 0 && <span />}</div>
+            );`,
+                { filePath },
+            );
+
+            expect(result.fatalErrorCount).toBe(0);
+            expect(result.errorCount).toBe(errors);
+        },
+        30_000,
+    );
+
     it('считает компоненты из settings jsx-a11y-x нативными элементами', async () => {
         const lintRuleIds = async (code: string) => {
             const [result] = await eslint.lintText(code, { filePath: 'test/js-input.jsx' });

@@ -62,6 +62,10 @@ export const typescriptConfig: Linter.Config = {
         // https://typescript-eslint.io/rules/require-array-sort-compare
         '@typescript-eslint/require-array-sort-compare': 'error',
 
+        // Требует явной обработки всех вариантов объединений и перечислений в switch
+        // https://typescript-eslint.io/rules/switch-exhaustiveness-check
+        '@typescript-eslint/switch-exhaustiveness-check': 'error',
+
         // Обеспечивает консистентное написание определения типов
         // https://typescript-eslint.io/rules/consistent-type-assertions
         '@typescript-eslint/consistent-type-assertions': 'error',
